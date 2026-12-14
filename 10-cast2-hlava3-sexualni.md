@@ -72,8 +72,6 @@ Viz § 119a TZ — viz komentář v souboru 07. Bezbranný je:
 - V překvapení nebo z jiného obdobného důvodu.
 
 ### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 1192/2017** — znásilnění zneužitím bezbrannosti (intoxikovaná oběť).
-- **ÚS sp. zn. I. ÚS 1010/16** — k důkazům u znásilnění (princip *in dubio pro reo*).
 - **ESLP věc M.C. proti Bulharsku** — vyžaduje stíhání všech forem ne-konsenzuálního sexu, nejen ty s fyzickým odporem.
 
 ### F. Kazuistika
@@ -86,7 +84,7 @@ Viz § 119a TZ — viz komentář v souboru 07. Bezbranný je:
 - *Komentované ustanovení:* § 185 odst. 1 — znásilnění v modelu „proti seznatelné vůli"; klíčové, že souhlas musí být aktivní, dobrovolný a vědomý, mlčení/pasivita souhlasem není.
 - *Související ustanovení téhož zákona:* § 185a (sexuální útok — pokud nedošlo k souloži/penetraci); § 119a (definice bezbrannosti — relevantní u varianty C); § 12 odst. 2 (subsidiarita trestní represe — zde nepoužitelná pro závažnost); § 43 a násl. (postavení poškozené).
 - *Související předpisy:* Istanbulská úmluva (CETS 210, 2011) — čl. 36 vyžaduje kriminalizaci veškerého ne-konsenzuálního sexu; trestní řád (§ 102, § 102a — výslech zvlášť zranitelné oběti); zákon č. 45/2013 Sb., o obětech trestných činů.
-- *Judikatura:* **ESLP M.C. proti Bulharsku** — stát musí stíhat všechny formy ne-konsenzuálního sexu, nikoli jen ty s prokázaným fyzickým odporem (nosný argument pro nový model). **ÚS I. ÚS 1010/16** — k dokazování u znásilnění a uplatnění *in dubio pro reo*.
+- *Judikatura:* **ESLP M.C. proti Bulharsku** — stát musí stíhat všechny formy ne-konsenzuálního sexu, nikoli jen ty s prokázaným fyzickým odporem (nosný argument pro nový model).
 
 **4. Subsumpce.** Znak „jiný" (osoba odlišná od pachatele) splněn. Znak „soulož" splněn. Sporný znak „proti seznatelné vůli": vůle byla projevena verbálně („ne") i konkludentně (odvracení, odtahování) — to je seznatelný nesouhlas, který pachatel objektivně mohl a měl rozpoznat. Absence fyzického odporu po novele není rozhodná. Subjektivní stránka: úmysl (alespoň eventuální) ve vztahu k seznatelnosti nesouhlasu.
 

@@ -400,8 +400,8 @@ Identická konstrukce jako u § 198:
 - **5—12 let**: těžká újma 2+ osob nebo **smrt**.
 
 ### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 1280/2017** — k pojmu „týrání" u § 199.
-- **NS sp. zn. 8 Tdo 832/2016** — k odlišení týrání od jednotlivých skutků ublížení.
+- **NS sp. zn. 3 Tdo 440/2023** — k pojmu „týrání" u § 199.
+- **NS sp. zn. 8 Tdo 1094/2019** — k odlišení týrání od jednotlivých skutků ublížení.
 - **ESLP věc Kontrová proti SR** — povinnost státu chránit oběti domácího násilí.
 
 ### Vztah k institutu vykázání
@@ -421,7 +421,7 @@ Tyto **civilní/administrativní** nástroje se používají souběžně se stí
 - *Komentované ustanovení:* § 199 odst. 1 — týrání osoby blízké nebo jiné osoby žijící s pachatelem ve společném obydlí; sazba 6 měsíců — 4 roky; klíčový nástroj proti domácímu násilí.
 - *Související ustanovení téhož zákona:* § 198 (týrání svěřené — častá kumulace, týrá-li pachatel zároveň osobu ve své péči); § 145, § 146 (ublížení na zdraví); § 353, § 354 (nebezpečné vyhrožování a pronásledování); § 199 odst. 2, 3 (kvalifikace — surovost, delší doba, těžká újma, smrt).
 - *Související předpisy:* § 44 a násl. zákona č. 273/2008 Sb. o Policii ČR (vykázání na 10 dní); § 751—753 OZ (soudní vykázání pachatele domácího násilí); § 400 a násl. ZŘS (předběžná opatření ve věci ochrany proti domácímu násilí).
-- *Judikatura:* NS sp. zn. 7 Tdo 1280/2017 (pojem týrání u § 199) a NS 8 Tdo 832/2016 (odlišení týrání od jednotlivých skutků ublížení); ESLP věc Kontrová proti SR — pozitivní povinnost státu chránit oběti domácího násilí.
+- *Judikatura:* NS sp. zn. 3 Tdo 440/2023 (pojem týrání u § 199) a NS 8 Tdo 1094/2019 (odlišení týrání od jednotlivých skutků ublížení); ESLP věc Kontrová proti SR — pozitivní povinnost státu chránit oběti domácího násilí.
 
 **4. Subsumpce.** Společné obydlí / osoba blízká: manželé v jedné domácnosti — naplněno. Týrání: dlouhodobost (roky), opakovanost, kombinace fyzického a psychického násilí, kontrola a izolace — vyšší intenzita než jednotlivý skutek, znaky týrání naplněny. Kvalifikace odst. 2: „po delší dobu" naplněno; surovost dle konkrétní intenzity. Sporné: rozlišení dílčích útoků a jejich pojetí jako jednoho pokračujícího týrání.
 
@@ -431,7 +431,7 @@ Tyto **civilní/administrativní** nástroje se používají souběžně se stí
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Šlo o běžné manželské konflikty, ne o týrání." Neutralizace: judikatura (7 Tdo 1280/2017, 8 Tdo 832/2016) vymezuje týrání jako soustavné jednání vyšší intenzity; rozhoduje dlouhodobost, opakovanost a dopad na oběť.
+- *Protiargument:* „Šlo o běžné manželské konflikty, ne o týrání." Neutralizace: judikatura (3 Tdo 440/2023, 8 Tdo 1094/2019) vymezuje týrání jako soustavné jednání vyšší intenzity; rozhoduje dlouhodobost, opakovanost a dopad na oběť.
 - *Protiargument:* „Postačí civilní vykázání, trestní represe je nepřiměřená." Neutralizace: vykázání a trestní postih plní odlišné funkce a uplatňují se souběžně; stát má dle ESLP (Kontrová) pozitivní povinnost oběť chránit.
 - Slabé místo: důkazní nouze u násilí „za zavřenými dveřmi" — závislost na výpovědi oběti, riziko jejího odvolání; nutné komplexně dokumentovat eskalaci a opřít se o znalecké posouzení.
 

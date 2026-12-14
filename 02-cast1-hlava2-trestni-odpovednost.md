@@ -37,7 +37,7 @@ Jde o pozitivně vyjádřený princip *nullum crimen, nulla poena sine lege* z �
 
 **Typické situace, kdy je subsidiarita relevantní:**
 - **Bagatelní majetkové škody** — drobné krádeže, podvody nebo zpronevěry, kde existuje účinná civilní žaloba.
-- **Spory o splnění smluvních závazků** — nezaplacení faktury samo o sobě není podvod, není-li dán úmysl od počátku neplnit (§ 209 TZ — podvod, viz NS sp. zn. 7 Tdo 1230/2014).
+- **Spory o splnění smluvních závazků** — nezaplacení faktury samo o sobě není podvod, není-li dán úmysl od počátku neplnit (§ 209 TZ — podvod).
 - **Nevyžádaný komerční přechod** — drobné majetkové zásahy v rámci obchodních sporů.
 - **Některé „dluhové" případy** — neplacení výživného (§ 196 TZ) vyžaduje úmyslnou neschopnost, nikoli jen platební neschopnost.
 - **Spory o nemovitosti** — vlastnické spory primárně řešit civilní cestou (§ 1011 OZ), nikoli stíhání pro neoprávněný zásah do práva k cizí věci.
@@ -47,7 +47,6 @@ Jde o pozitivně vyjádřený princip *nullum crimen, nulla poena sine lege* z �
 #### Klíčová judikatura
 - **NS sp. zn. Tpjn 301/2012** — stanovisko velkého senátu trestního kolegia k aplikaci subsidiarity.
 - **ÚS sp. zn. I. ÚS 558/01** — zásada *ultima ratio* trestního práva.
-- **NS sp. zn. 7 Tdo 1230/2014** — rozhraničení trestního a civilního řešení sporu z neplnění smlouvy.
 - **ÚS sp. zn. II. ÚS 1098/10** — subsidiarita u hospodářských trestných činů.
 
 #### F. Kazuistika
@@ -60,7 +59,7 @@ Jde o pozitivně vyjádřený princip *nullum crimen, nulla poena sine lege* z �
 - *Komentované ustanovení:* § 12 odst. 1 (zásada zákonnosti — trestnost jen ze zákona) a odst. 2 (subsidiarita trestní represe, *ultima ratio*).
 - *Související ustanovení téhož zákona:* § 13 (formální pojem TČ — nejprve znaky skutkové podstaty), § 209 (podvod — vyžaduje úmysl uvést v omyl od počátku), § 110 (vymezení „trestního zákona").
 - *Související předpisy:* § 172 odst. 2 písm. c) TŘ (zastavení stíhání pro nedostatek společenské škodlivosti), § 1729 a násl. OZ (následky porušení smlouvy), § 2913 OZ (náhrada škody).
-- *Judikatura:* NS sp. zn. Tpjn 301/2012 (stanovisko k aplikaci subsidiarity); ÚS sp. zn. I. ÚS 558/01 (*ultima ratio*); NS sp. zn. 7 Tdo 1230/2014 (rozhraničení trestního a civilního řešení sporu z neplnění smlouvy).
+- *Judikatura:* NS sp. zn. Tpjn 301/2012 (stanovisko k aplikaci subsidiarity); ÚS sp. zn. I. ÚS 558/01 (*ultima ratio*).
 
 **4. Subsumpce.** Formální znaky podvodu vyžadují úmysl uvést jiného v omyl již v okamžiku vzniku závazku. Zde A. zboží převzal, existuje reálný spor o kvalitu, dosud platil — chybí prokázaný počáteční podvodný úmysl. I kdyby byly formální znaky sporně naplněny, druhý krok testu (NS Tpjn 301/2012) ukazuje na účinnou civilní žalobu a běžný obchodní spor; míra společenské škodlivosti nedosahuje úrovně vyžadující trestní postih.
 
@@ -187,7 +186,7 @@ Nově (oproti starému zákonu, který znal „trestný čin" a vedle něj přes
 - **Některé výhody** (mimořádné snížení trestu, podmíněné odsouzení) jsou pro ZZZ omezeny nebo vyloučeny.
 
 #### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 1010/2018** — definice ZZZ pro kvalifikaci recidivy.
+- **NS sp. zn. 11 Tdo 587/2010** — definice ZZZ pro kvalifikaci recidivy.
 
 #### F. Kazuistika
 
@@ -199,7 +198,7 @@ Nově (oproti starému zákonu, který znal „trestný čin" a vedle něj přes
 - *Komentované ustanovení:* § 14 odst. 2 (přečin — nedbalostní TČ + úmyslné s horní sazbou do 5 let), odst. 3 (zločin a zvlášť závažný zločin — horní sazba nejméně 10 let).
 - *Související ustanovení téhož zákona:* § 13 (TČ), § 205 (krádež a její sazby), § 20 (příprava jen u ZZZ), § 54 (výjimečný trest jen u ZZZ se sazbou nejméně 15 let), § 34 (delší promlčení u ZZZ).
 - *Související předpisy:* § 314e TŘ (trestní příkaz u přečinů), § 175a TŘ (dohoda o vině a trestu do horní sazby 10 let), §§ 307, 309 TŘ (podmíněné zastavení, narovnání — typicky přečiny).
-- *Judikatura:* NS sp. zn. 8 Tdo 1010/2018 (definice ZZZ pro kvalifikaci recidivy).
+- *Judikatura:* NS sp. zn. 11 Tdo 587/2010 (definice ZZZ pro kvalifikaci recidivy).
 
 **4. Subsumpce.** Krádež vloupáním podle § 205 odst. 1, odst. 2 má horní hranici tři roky odnětí svobody; jde o úmyslný TČ s horní sazbou do pěti let — tedy o **přečin** (§ 14 odst. 2). Není to zločin ani ZZZ. Rozhodující je vždy horní hranice **použité** kvalifikované skutkové podstaty, nikoli základní sazba.
 
@@ -210,7 +209,7 @@ Nově (oproti starému zákonu, který znal „trestný čin" a vedle něj přes
 #### G. Protiargumenty a rizika
 
 - *„Kategorie je dána typem deliktu, ne konkrétní sazbou."* Neutralizace: § 14 váže kategorii výhradně na **horní hranici trestní sazby** použité skutkové podstaty a na formu zavinění; rozhoduje sazba in abstracto u příslušného odstavce, nikoli uložený trest ani typ jednání.
-- *„Pro ZZZ stačí horní hranice nad osm let."* Neutralizace: ZZZ vyžaduje horní hranici **nejméně deset let** (§ 14 odst. 3 věta druhá) u úmyslného TČ; sazba 8 let zakládá „pouze" zločin. Záměna vede k chybnému závěru o trestnosti přípravy a o promlčení (NS 8 Tdo 1010/2018).
+- *„Pro ZZZ stačí horní hranice nad osm let."* Neutralizace: ZZZ vyžaduje horní hranici **nejméně deset let** (§ 14 odst. 3 věta druhá; NS 11 Tdo 587/2010) u úmyslného TČ; sazba 8 let zakládá „pouze" zločin. Záměna vede k chybnému závěru o trestnosti přípravy a o promlčení.
 - Slabé místo: u dílčích útoků pokračujícího TČ a u souběhu je třeba pečlivě určit rozhodnou sazbu; chybná kvalifikace mění celý procesní režim.
 
 #### H. Praktický závěr
@@ -260,14 +259,14 @@ Zavinění (subjektivní stránka TČ) je **psychický vztah pachatele k jednán
 - *Dolus eventualis*: pachatel je smířen s následkem („tak ať se stane, co se stane").
 - *Culpa luxuria* (vědomá nedbalost): pachatel věděl, že může způsobit následek, ale spoléhal (bez přiměřených důvodů), že se tak nestane („určitě to dobře dopadne").
 
-Posouzení **se opírá o objektivní okolnosti** — jak vysoké bylo riziko následku, jak jednání nutně k němu vedlo, jaké předběžné opatření pachatel učinil. Soud zde dovozuje subjektivní stav z objektivních faktů (NS sp. zn. 8 Tdo 1075/2013).
+Posouzení **se opírá o objektivní okolnosti** — jak vysoké bylo riziko následku, jak jednání nutně k němu vedlo, jaké předběžné opatření pachatel učinil. Soud zde dovozuje subjektivní stav z objektivních faktů (NS sp. zn. 6 Tdo 827/2017).
 
 #### Odst. 2 — definice srozumění
 Srozumění obsahuje i **smíření** s následkem. Pachatel nemusí následek explicitně chtít, stačí, že ho **rezignovaně přijímá**. Tato definice byla vložena, aby odstranila výklad, podle kterého „srozumění" vyžadovalo aktivní vůli — nestačila pouhá lhostejnost.
 
 #### Klíčová judikatura
 - **NS sp. zn. Tpjn 301/2002** — k rozdílu mezi nepřímým úmyslem a vědomou nedbalostí.
-- **NS sp. zn. 8 Tdo 1075/2013** — dovozování úmyslu z objektivních okolností.
+- **NS sp. zn. 6 Tdo 827/2017** — dovozování úmyslu z objektivních okolností.
 
 #### F. Kazuistika
 
@@ -279,9 +278,9 @@ Srozumění obsahuje i **smíření** s následkem. Pachatel nemusí následek e
 - *Komentované ustanovení:* § 15 odst. 1 písm. a) (přímý úmysl — chtění), písm. b) (nepřímý úmysl — vědomost + srozumění), odst. 2 (srozumění zahrnuje smíření).
 - *Související ustanovení téhož zákona:* § 16 (nedbalost — pro odlišení od dolus eventualis), § 140 (vražda — úmyslné usmrcení), § 143 (usmrcení z nedbalosti), § 13 odst. 2 (default úmyslu).
 - *Související předpisy:* zák. č. 361/2000 Sb. (pravidla provozu — porušení důležité povinnosti).
-- *Judikatura:* NS sp. zn. Tpjn 301/2002 (rozdíl mezi nepřímým úmyslem a vědomou nedbalostí); NS sp. zn. 8 Tdo 1075/2013 (dovozování úmyslu z objektivních okolností); NS sp. zn. 23 Cdo 1016/2019 (i extrémní rychlost a vědomé porušení předpisů může představovat nepřímý úmysl, byť v trestním řízení byl shledán nedbalostní TČ).
+- *Judikatura:* NS sp. zn. Tpjn 301/2002 (rozdíl mezi nepřímým úmyslem a vědomou nedbalostí); NS sp. zn. 6 Tdo 827/2017 (dovozování úmyslu z objektivních okolností); NS sp. zn. 23 Cdo 1016/2019 (i extrémní rychlost a vědomé porušení předpisů může představovat nepřímý úmysl, byť v trestním řízení byl shledán nedbalostní TČ).
 
-**4. Subsumpce.** Volní složka rozhoduje: u dolus eventualis je pachatel **smířen** s následkem („ať se stane, co se stane"), u vědomé nedbalosti **bez přiměřených důvodů spoléhá**, že se nestane. R. věděl o riziku (rozumová složka je u obou stejná). Klíč je, zda byl s usmrcením srozuměn, nebo zda — byť lehkomyslně — spoléhal, že chodce nezasáhne. Soud dovozuje vnitřní vztah z objektivních faktů (NS 8 Tdo 1075/2013): konkrétní hustota chodců, manévrování, zda R. brzdil či uhýbal.
+**4. Subsumpce.** Volní složka rozhoduje: u dolus eventualis je pachatel **smířen** s následkem („ať se stane, co se stane"), u vědomé nedbalosti **bez přiměřených důvodů spoléhá**, že se nestane. R. věděl o riziku (rozumová složka je u obou stejná). Klíč je, zda byl s usmrcením srozuměn, nebo zda — byť lehkomyslně — spoléhal, že chodce nezasáhne. Soud dovozuje vnitřní vztah z objektivních faktů (NS 6 Tdo 827/2017): konkrétní hustota chodců, manévrování, zda R. brzdil či uhýbal.
 
 **5. Řešení.** Pokud R. v prázdné ulici spoléhal na vlastní schopnosti a snažil se chodci vyhnout, půjde zpravidla o usmrcení z nedbalosti (§ 143). Pokud však vjel vysokou rychlostí do prostoru s pohybem chodců a bylo mu lhostejné, koho zasáhne (nebrzdil, neuhýbal), lze dovodit srozumění a kvalifikovat jako vraždu v nepřímém úmyslu (§ 140). Procesní krok: znalecké posouzení reakce a možnosti vyhnutí. Riziko: hranice je v praxi nejobtížnější; nedostatečně odůvodněný závěr o srozumění bývá v dovolání zpochybněn.
 
@@ -290,7 +289,7 @@ Srozumění obsahuje i **smíření** s následkem. Pachatel nemusí následek e
 #### G. Protiargumenty a rizika
 
 - *„Vědomost o riziku už sama stačí pro úmysl."* Neutralizace: vědomost (rozumová složka) je společná úmyslu i vědomé nedbalosti; rozlišuje teprve **volní** složka — srozumění/smíření (§ 15 odst. 2) vs. nepřiměřené spoléhání (§ 16 odst. 1 písm. a). NS Tpjn 301/2002 toto rozlišení vyžaduje výslovně.
-- *„Srozumění nelze prokázat, jde-li o vnitřní postoj."* Neutralizace: subjektivní stránka se dovozuje z objektivních okolností (NS 8 Tdo 1075/2013) — z míry rizika, nutnosti následku, opatření pachatele; není třeba doznání.
+- *„Srozumění nelze prokázat, jde-li o vnitřní postoj."* Neutralizace: subjektivní stránka se dovozuje z objektivních okolností (NS 6 Tdo 827/2017) — z míry rizika, nutnosti následku, opatření pachatele; není třeba doznání.
 - Slabé místo: dovození srozumění z pouhé vysoké míry rizika je sporné — automatika „čím vyšší riziko, tím spíše úmysl" neplatí; vždy je třeba individuálního posouzení, jinak hrozí záměna s nedbalostí.
 
 #### H. Praktický závěr
@@ -346,7 +345,7 @@ Nový institut zavedený TZ 2009. **Hrubá nedbalost** je kvalifikovaná forma n
 
 #### Klíčová judikatura
 - **NS sp. zn. 5 Tdo 1138/2010** — k rozhraničení vědomé a nevědomé nedbalosti u dopravních TČ.
-- **NS sp. zn. 8 Tdo 1192/2017** — hrubá nedbalost u § 224 (správa cizího majetku).
+- **NS sp. zn. 5 Tdo 903/2023** — hrubá nedbalost u § 221 (správa cizího majetku z nedbalosti).
 
 #### F. Kazuistika
 
@@ -358,11 +357,11 @@ Nový institut zavedený TZ 2009. **Hrubá nedbalost** je kvalifikovaná forma n
 - *Komentované ustanovení:* § 16 odst. 1 písm. a) (vědomá nedbalost), písm. b) (nevědomá nedbalost — kritéria „měl a mohl"), odst. 2 (hrubá nedbalost — zřejmá bezohlednost).
 - *Související ustanovení téhož zákona:* § 15 (úmysl — pro odlišení), § 220 (porušení povinnosti při správě cizího majetku — úmyslné), § 221/§ 224 (z hrubé nedbalosti), § 13 odst. 2.
 - *Související předpisy:* zák. č. 240/2013 Sb. (ZISIF) a interní compliance pravidla správce.
-- *Judikatura:* NS sp. zn. 5 Tdo 1138/2010 (rozhraničení vědomé a nevědomé nedbalosti u dopravních TČ — analogicky kritéria); NS sp. zn. 8 Tdo 1192/2017 (hrubá nedbalost u § 224, správa cizího majetku).
+- *Judikatura:* NS sp. zn. 5 Tdo 1138/2010 (rozhraničení vědomé a nevědomé nedbalosti u dopravních TČ — analogicky kritéria); NS sp. zn. 5 Tdo 903/2023 (hrubá nedbalost u § 221, správa cizího majetku z nedbalosti).
 
 **4. Subsumpce.** „Mohl" (subjektivní složka) — S. jako kvalifikovaný vedoucí měl odborné předpoklady riziko rozpoznat. „Měl" (objektivní složka) — obvyklá péče a interní pravidla v oboru vyžadovala ověření pokynu a identifikace příjemce. Pokud S. o riziku nepřemýšlel, ač přemýšlet měl a mohl, jde o nevědomou nedbalost. Naprosté pominutí elementární kontroly u 50 mil. Kč svědčí o zřejmé bezohlednosti k chráněnému zájmu — naplnění hrubé nedbalosti (§ 16 odst. 2).
 
-**5. Řešení.** Jelikož kvalifikovaná skutková podstata správy cizího majetku z nedbalosti (§ 221/§ 224) vyžaduje hrubou nedbalost, posoudí soud, zda S. projevil zřejmou bezohlednost. Vynechání základní identifikace a kontroly u mimořádné částky tomu nasvědčuje (srov. NS 8 Tdo 1192/2017). Procesní krok: znalecké posouzení obvyklého kontrolního standardu a důkaz o interních pravidlech. Riziko: pokud by existoval věrohodně se jevící pokyn nadřízeného a S. dodržel formálně platná pravidla, hrubá nedbalost by nebyla naplněna.
+**5. Řešení.** Jelikož kvalifikovaná skutková podstata správy cizího majetku z nedbalosti (§ 221/§ 224) vyžaduje hrubou nedbalost, posoudí soud, zda S. projevil zřejmou bezohlednost. Vynechání základní identifikace a kontroly u mimořádné částky tomu nasvědčuje (srov. NS 5 Tdo 903/2023). Procesní krok: znalecké posouzení obvyklého kontrolního standardu a důkaz o interních pravidlech. Riziko: pokud by existoval věrohodně se jevící pokyn nadřízeného a S. dodržel formálně platná pravidla, hrubá nedbalost by nebyla naplněna.
 
 **6. Varianty.** (a) S. by o podvodné povaze příjemce věděl a peníze přesto odeslal se srozuměním se škodou — jde o úmysl (§ 15), tedy úmyslné porušení povinnosti při správě cizího majetku (§ 220). (b) S. by dodržel veškerá interní kontrolní pravidla, a přesto došlo k sofistikovanému podvrhu, který nemohl odhalit — chybí i nevědomá nedbalost (nemohl rozpoznat), odpovědnost odpadá.
 
@@ -406,7 +405,7 @@ Mnohé skutkové podstaty mají **kvalifikované formy** s vyšší sazbou (nap�
 § 173 odst. 2 písm. b) TZ — loupež spáchaná na **dítěti**. Pachatel okrade osobu v podchodu, kterou považuje za dospělou. Pokud se ukáže, že šlo o dítě (do 18 let), bude pachatel odpovědný za kvalifikovanou loupež **i tehdy**, pokud o věku oběti nevěděl, ale s ohledem na okolnosti (vzhled, oblečení) měl a mohl vědět. To pomáhá obžalobě — pachatel se nemůže vyhnout přísnější sazbě tvrzením „nevěděl jsem, že je nezletilá".
 
 #### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 1136/2014** — aplikace § 17 u dopravních TČ s těžkým následkem.
+- **NS sp. zn. 8 Tdo 945/2018** — aplikace § 17 písm. a) u obecného ohrožení v silničním provozu s těžkým následkem (smrt, těžká újma) zaviněným z nedbalosti.
 
 #### F. Kazuistika
 
@@ -418,7 +417,7 @@ Mnohé skutkové podstaty mají **kvalifikované formy** s vyšší sazbou (nap�
 - *Komentované ustanovení:* § 17 písm. a) (těžší následek — postačí nedbalost, není-li vyžadován úmysl), písm. b) (jiná kvalifikační okolnost — postačí, že o ní pachatel měl a mohl vědět).
 - *Související ustanovení téhož zákona:* § 16 (nedbalost — kritéria „měl a mohl"), § 18 (skutkový omyl — vztah ke kvalifikaci), § 173 odst. 2 písm. b) (loupež na dítěti), § 145 odst. 3 (těžké ublížení s následkem smrti — příklad těžšího následku z nedbalosti).
 - *Související předpisy:* — (institut je vnitřní záležitostí TZ).
-- *Judikatura:* NS sp. zn. 8 Tdo 1136/2014 (aplikace § 17 u dopravních TČ s těžkým následkem).
+- *Judikatura:* NS sp. zn. 8 Tdo 945/2018 (aplikace § 17 písm. a) u obecného ohrožení v silničním provozu s těžkým následkem).
 
 **4. Subsumpce.** U kvalifikační okolnosti „dítě" jde o „jinou skutečnost" podle § 17 písm. b); zákon u ní výslovně nevyžaduje vědomost pachatele. Postačí proto, že o věku oběti P. **vědět měl a mohl** (nevědomá nedbalost). Posuzuje se vzhled, oblečení, chování oběti a prostředí. Pokud znaky nezletilosti byly rozpoznatelné, je kvalifikační okolnost pachateli přičitatelná i bez jeho skutečné vědomosti.
 
@@ -544,8 +543,7 @@ Pokud žádná z těchto podmínek neplatí (např. cizinec přijíždí do ČR 
 Velmi úzký prostor — v praxi se omluvitelný právní omyl objevuje **velmi vzácně**. Soudy ho typicky odmítají u standardních TČ (vražda, krádež, podvod). Připadá v úvahu zejména u **specifických technických přepisů**, kde lze rozumně argumentovat, že laik o nich nevěděl (např. specifické předpisy o ochraně ohrožených druhů, předpisy o vývozu kulturních památek, předpisy o sankčních seznamech).
 
 #### Klíčová judikatura
-- **NS sp. zn. 5 Tdo 1100/2013** — k omluvitelnosti právního omylu u specifických TČ.
-- **ÚS sp. zn. III. ÚS 1031/16** — limity přísné aplikace *ignorantia iuris non excusat*.
+- **NS sp. zn. 6 Tdo 1277/2014** — k omluvitelnosti právního omylu u pachatele povinného seznámit se s právní úpravou.
 
 #### F. Kazuistika
 
@@ -557,7 +555,7 @@ Velmi úzký prostor — v praxi se omluvitelný právní omyl objevuje **velmi 
 - *Komentované ustanovení:* § 19 odst. 1 (neví-li pachatel o protiprávnosti a nemohl-li se omylu vyvarovat, nejedná zaviněně), odst. 2 (kritéria vyhnutelnosti omylu).
 - *Související ustanovení téhož zákona:* § 18 (skutkový omyl — pro odlišení), § 13 (zavinění jako znak TČ), § 279 (nedovolené ozbrojování).
 - *Související předpisy:* zák. č. 119/2002 Sb., o zbraních (registrační a povolovací povinnost).
-- *Judikatura:* NS sp. zn. 5 Tdo 1100/2013 (omluvitelnost právního omylu u specifických TČ); ÚS sp. zn. III. ÚS 1031/16 (limity přísné aplikace *ignorantia iuris non excusat*).
+- *Judikatura:* NS sp. zn. 6 Tdo 1277/2014 (omluvitelnost právního omylu u pachatele povinného seznámit se s právní úpravou).
 
 **4. Subsumpce.** Test § 19 odst. 2: (1) plynula C. zákonná povinnost znát úpravu? (2) z postavení/povolání? (3) mohl protiprávnost rozpoznat bez zřejmých obtíží? Zákaz neregistrovaného držení zbraně patří k obecně předpokládaným regulacím; u zbraní lze požadovat zvýšenou obezřetnost. Pokud C. mohl bez zřejmých obtíží zjistit, že zbraně v ČR podléhají povolení (běžně dostupná informace), je omyl vyhnutelný a neomlouvá. Jen výjimečně — u zcela specifické, laikovi nedostupné normy — by byl omyl omluvitelný.
 
@@ -567,7 +565,7 @@ Velmi úzký prostor — v praxi se omluvitelný právní omyl objevuje **velmi 
 
 #### G. Protiargumenty a rizika
 
-- *„Neznalost zákona neomlouvá — § 19 je nadbytečný."* Neutralizace: § 19 zásadu *ignorantia iuris* změkčuje jen pro úzké pásmo nevyhnutelných omylů; ÚS III. ÚS 1031/16 a NS 5 Tdo 1100/2013 potvrzují, že přísná aplikace má ústavní limity. U běžných TČ omyl stejně neomlouvá.
+- *„Neznalost zákona neomlouvá — § 19 je nadbytečný."* Neutralizace: § 19 zásadu *ignorantia iuris* změkčuje jen pro úzké pásmo nevyhnutelných omylů; přísná aplikace má přitom ústavní limity. U běžných TČ omyl stejně neomlouvá.
 - *„Cizinec nemůže znát českou úpravu, proto je vždy omluven."* Neutralizace: odst. 2 stanoví objektivní kritéria; u běžně předpokládaných regulací (zbraně, drogy) lze rozpoznání bez zřejmých obtíží požadovat i po cizinci; omluva přichází v úvahu jen u skutečně specifických norem.
 - Slabé místo: hranice „bez zřejmých obtíží" je neostrá a kasuistická; chybí-li zjištění o konkrétních možnostech pachatele seznámit se s normou, je závěr o (ne)vyhnutelnosti omylu nedostatečně podložený.
 
@@ -631,7 +629,7 @@ Odst. 5 — pokud pachatel již „přípravným" jednáním spáchal jiný doko
 Typicky: vražda (§ 140), terorismus (§ 311), padělání peněz velkého rozsahu (§ 233 odst. 4), znásilnění s těžkou újmou (§ 185 odst. 4), únos letadla (§ 290), genocidium (§ 400).
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 145/2014** — odlišení přípravy a pokusu.
+- **NS sp. zn. 8 Tdo 1171/2014** — odlišení přípravy a pokusu.
 - **NS sp. zn. 8 Tdo 1280/2015** — k dobrovolnému upuštění od přípravy.
 
 #### F. Kazuistika
@@ -644,7 +642,7 @@ Typicky: vražda (§ 140), terorismus (§ 311), padělání peněz velkého rozs
 - *Komentované ustanovení:* § 20 odst. 1 (příprava ZZZ jen je-li výslovně stanovena a nedošlo-li k pokusu), odst. 2 (trestnost podle sazby ZZZ), odst. 3 (zánik odpovědnosti — dobrovolné upuštění + odstranění nebezpečí nebo oznámení), odst. 4 (více osob), odst. 5 (souběh s jiným dokonaným TČ).
 - *Související ustanovení téhož zákona:* § 14 odst. 3 (ZZZ), § 21 (pokus — má přednost), § 24 (účastenství — návod/pomoc), § 140 (vražda — výslovná trestnost přípravy), § 279 (nedovolené ozbrojování — možný dokonaný TČ z opatření zbraně).
 - *Související předpisy:* § 158 a násl. TŘ (oznámení a postup OČTŘ).
-- *Judikatura:* NS sp. zn. 7 Tdo 145/2014 (odlišení přípravy a pokusu); NS sp. zn. 8 Tdo 1280/2015 (dobrovolné upuštění od přípravy).
+- *Judikatura:* NS sp. zn. 8 Tdo 1171/2014 (odlišení přípravy a pokusu); NS sp. zn. 8 Tdo 1280/2015 (dobrovolné upuštění od přípravy).
 
 **4. Subsumpce.** Vražda je ZZZ (sazba 10—18 let) a trestnost přípravy je u ní výslovně stanovena. Opatření zbraně, plánu a klíčů je úmyslným vytvářením podmínek (§ 20 odst. 1) — typické přípravné jednání, dosud bez fáze pokusu. A. dobrovolně (ze strachu, nikoli z odhalení) upustil, odstranil nebezpečí (zlikvidoval zbraň) i učinil včasné oznámení → zánik jeho odpovědnosti za přípravu (odst. 3). Odst. 4: zánik se týká jen A.; B. zůstává odpovědný za přípravu, pokračoval-li nezávisle.
 
@@ -656,7 +654,7 @@ Typicky: vražda (§ 140), terorismus (§ 311), padělání peněz velkého rozs
 
 - *„Příprava je trestná u každého závažnějšího TČ."* Neutralizace: § 20 odst. 1 omezuje trestnost přípravy výhradně na ZZZ a navíc jen tam, kde je u konkrétní skutkové podstaty **výslovně** stanovena; jinak je beztrestná.
 - *„Oznámení policii vždy zbavuje odpovědnosti všechny pachatele."* Neutralizace: odst. 4 zužuje účinek zániku jen na toho, kdo upustil/oznámil; ostatní odpovídají, je-li čin dokonán nezávisle na jeho dřívějším přispění nebo přes jeho oznámení.
-- Slabé místo: „dobrovolnost" upuštění a „včasnost" oznámení jsou skutkově sporné (NS 8 Tdo 1280/2015); upuštění z obavy z odhalení dobrovolné není. Rovněž odlišení přípravy od pokusu (NS 7 Tdo 145/2014) bývá hraniční.
+- Slabé místo: „dobrovolnost" upuštění a „včasnost" oznámení jsou skutkově sporné (NS 8 Tdo 1280/2015); upuštění z obavy z odhalení dobrovolné není. Rovněž odlišení přípravy od pokusu (NS 8 Tdo 1171/2014) bývá hraniční.
 
 #### H. Praktický závěr
 
@@ -704,9 +702,9 @@ Analogická úprava jako u přípravy: dobrovolné upuštění + odstranění ne
 **Specifika pokusu:** dobrovolné upuštění od pokusu je obvykle nazýváno **zánikem odpovědnosti za pokus** (zatímco v právní teorii se mluví o „dobrovolném upuštění" nebo „aktivním projevení lítosti"). V praxi: po čásřečně dokončeném jednání pachatel zastaví a snaží se zabránit následku. Klasický příklad: pachatel podává oběti jed, pak se zlekne a sám oběti zavolá záchranku, čímž zachrání život. → Zánik odpovědnosti za pokus vraždy. (Ale odpovídá za ublížení na zdraví, pokud k němu zatím došlo — § 21 odst. 5.)
 
 #### Klíčová judikatura
-- **NS sp. zn. 5 Tdo 1145/2014** — odlišení pokusu od přípravy.
-- **NS sp. zn. 7 Tdo 1010/2017** — dobrovolné upuštění od pokusu vraždy.
-- **NS sp. zn. 8 Tdo 1192/2019** — nezpůsobilý pokus.
+- **NS sp. zn. 8 Tdo 1171/2014** — odlišení pokusu od přípravy.
+- **NS sp. zn. 4 Tdo 1517/2010** — dobrovolné upuštění od ukončeného pokusu vyžaduje aktivní odvrácení nebezpečí.
+- **NS sp. zn. 5 Tdo 1220/2003** — nezpůsobilý pokus není zásadně beztrestný.
 
 #### F. Kazuistika
 
@@ -718,19 +716,19 @@ Analogická úprava jako u přípravy: dobrovolné upuštění + odstranění ne
 - *Komentované ustanovení:* § 21 odst. 1 (pokus — bezprostřední směřování k dokonání v úmyslu TČ spáchat, nedošlo-li k dokonání), odst. 2 (trestnost podle sazby dokonaného TČ), zánik odpovědnosti (dobrovolné upuštění + odvrácení následku), odst. 5 (souběh s jiným dokonaným TČ).
 - *Související ustanovení téhož zákona:* § 20 (příprava — pro odlišení), § 140 (vražda), § 145/§ 146 (ublížení na zdraví — již způsobená újma), § 15 (úmysl).
 - *Související předpisy:* § 158 a násl. TŘ.
-- *Judikatura:* NSS sp. zn. 4 A 44/2015-48 (trestnost pokusu je dána vždy podle § 21 odst. 2, na rozdíl od přestupků); NS sp. zn. 5 Tdo 1145/2014 (odlišení pokusu od přípravy); NS sp. zn. 7 Tdo 1010/2017 (dobrovolné upuštění od pokusu vraždy); NS sp. zn. 8 Tdo 1192/2019 (nezpůsobilý pokus).
+- *Judikatura:* NSS sp. zn. 4 A 44/2015-48 (trestnost pokusu je dána vždy podle § 21 odst. 2, na rozdíl od přestupků); NS sp. zn. 8 Tdo 1171/2014 (odlišení pokusu od přípravy); NS sp. zn. 4 Tdo 1517/2010 (dobrovolné upuštění od ukončeného pokusu — aktivní odvrácení nebezpečí); NS sp. zn. 5 Tdo 1220/2003 (nezpůsobilý pokus).
 
 **4. Subsumpce.** Podání jedu v úmyslu usmrtit je jednáním bezprostředně směřujícím k dokonání — P. už začal uskutečňovat objektivní stránku vraždy (nikoli pouze vytvářel podmínky), jde tedy o pokus (§ 21 odst. 1), nikoli přípravu. Úmysl usmrtit je dán. K dokonání (smrti) nedošlo. P. následně dobrovolně (z vlastních výčitek, nikoli pod tlakem odhalení) upustil a aktivně odvrátil následek (přivolal pomoc, sdělil druh jedu) → zánik odpovědnosti za pokus vraždy. Podle odst. 5 však odpovídá za újmu na zdraví, kterou již skutečně způsobil.
 
-**5. Řešení.** Trestní odpovědnost za pokus vraždy (§ 140) zaniká pro dobrovolné upuštění a účinné odvrácení smrti (NS 7 Tdo 1010/2017). P. však odpovídá za dokonané ublížení na zdraví podle závažnosti skutečné újmy (§ 145 nebo § 146). Procesní krok: prokázat dobrovolnost upuštění a kauzální účinnost zásahu P. na záchranu. Riziko: kdyby V. zachránila jen nezávislá náhoda (např. cizí osoba) a zásah P. nebyl účinný, zánik odpovědnosti za pokus by nenastal a P. by odpovídal za pokus vraždy.
+**5. Řešení.** Trestní odpovědnost za pokus vraždy (§ 140) zaniká pro dobrovolné upuštění a účinné odvrácení smrti (NS 4 Tdo 1517/2010). P. však odpovídá za dokonané ublížení na zdraví podle závažnosti skutečné újmy (§ 145 nebo § 146). Procesní krok: prokázat dobrovolnost upuštění a kauzální účinnost zásahu P. na záchranu. Riziko: kdyby V. zachránila jen nezávislá náhoda (např. cizí osoba) a zásah P. nebyl účinný, zánik odpovědnosti za pokus by nenastal a P. by odpovídal za pokus vraždy.
 
-**6. Varianty.** (a) Jed by byl neúčinný a k usmrcení nemohlo nikdy dojít (např. neškodná látka, kterou P. pokládal za smrtelnou) — jde o nezpůsobilý pokus, který se podle § 21 a NS 8 Tdo 1192/2019 trestá jako pokus. (b) P. by jed teprve nakupoval a chystal plán, aniž jej podal — nešlo by o pokus, nýbrž o přípravu (§ 20), trestnou jen proto, že vražda je ZZZ s výslovnou trestností přípravy.
+**6. Varianty.** (a) Jed by byl neúčinný a k usmrcení nemohlo nikdy dojít (např. neškodná látka, kterou P. pokládal za smrtelnou) — jde o nezpůsobilý pokus, který se podle § 21 a NS 5 Tdo 1220/2003 trestá jako pokus. (b) P. by jed teprve nakupoval a chystal plán, aniž jej podal — nešlo by o pokus, nýbrž o přípravu (§ 20), trestnou jen proto, že vražda je ZZZ s výslovnou trestností přípravy.
 
 #### G. Protiargumenty a rizika
 
 - *„Když oběť přežila, jde nejvýše o ublížení na zdraví, ne o pokus vraždy."* Neutralizace: rozhodující je úmysl a bezprostřední směřování k usmrcení, nikoli skutečně způsobený následek; pokus se trestá podle sazby dokonaného TČ (§ 21 odst. 2, NSS 4 A 44/2015-48).
-- *„Přivolání pomoci je jen polehčující okolnost, ne zánik odpovědnosti."* Neutralizace: dobrovolné upuštění spojené s účinným odvrácením následku je zákonným důvodem **zániku** trestní odpovědnosti za pokus (NS 7 Tdo 1010/2017), nikoli pouhou polehčující okolností; účinnost a dobrovolnost je však třeba prokázat.
-- Slabé místo: hranice příprava/pokus (NS 5 Tdo 1145/2014) a posouzení „dobrovolnosti" jsou skutkově citlivé; nezpůsobilý pokus je předmětem sporů o jeho trestnost a o rozsah srozumění pachatele.
+- *„Přivolání pomoci je jen polehčující okolnost, ne zánik odpovědnosti."* Neutralizace: dobrovolné upuštění spojené s účinným odvrácením následku je zákonným důvodem **zániku** trestní odpovědnosti za pokus (NS 4 Tdo 1517/2010), nikoli pouhou polehčující okolností; účinnost a dobrovolnost je však třeba prokázat.
+- Slabé místo: hranice příprava/pokus (NS 8 Tdo 1171/2014) a posouzení „dobrovolnosti" jsou skutkově citlivé; nezpůsobilý pokus je předmětem sporů o jeho trestnost a o rozsah srozumění pachatele.
 
 #### H. Praktický závěr
 
@@ -821,7 +819,7 @@ Analogická úprava jako u přípravy: dobrovolné upuštění + odstranění ne
 **Není spolupachatelstvím** pouhé „uskutečnění" společného plánu, pokud chybí dohoda nebo úmysl spolupracovat — tehdy by každý mohl odpovídat samostatně za vlastní TČ.
 
 #### Vícestrannost odpovědnosti
-Spolupachatel odpovídá za **celý** spáchaný TČ, ne jen za svůj přínos. Pokud tedy jeden ze spolupachatelů přidá kvalifikační znak (např. použije zbraň v rámci loupeže), odpovídají všichni za kvalifikovanou loupež — pokud o tom **věděli** nebo s tím byli **srozuměni** (excess je výjimkou: spolupachatel neodpovídá za jednání, které šlo mimo společný úmysl — viz NS sp. zn. 8 Tdo 1278/2009).
+Spolupachatel odpovídá za **celý** spáchaný TČ, ne jen za svůj přínos. Pokud tedy jeden ze spolupachatelů přidá kvalifikační znak (např. použije zbraň v rámci loupeže), odpovídají všichni za kvalifikovanou loupež — pokud o tom **věděli** nebo s tím byli **srozuměni** (excess je výjimkou: spolupachatel neodpovídá za jednání, které šlo mimo společný úmysl — viz NS sp. zn. 4 Tdo 516/2025).
 
 #### F. Kazuistika
 
@@ -833,18 +831,18 @@ Spolupachatel odpovídá za **celý** spáchaný TČ, ne jen za svůj přínos. 
 - *Komentované ustanovení:* § 23 (spolupachatel — úmyslné společné jednání dvou nebo více osob; každý odpovídá, jako by čin spáchal sám).
 - *Související ustanovení téhož zákona:* § 15 (úmysl — společný úmysl a srozumění), § 22 (pachatel — odlišení od pachatelství skrze jiného), § 24 (účastník — odlišení), § 173 (loupež a její kvalifikace), § 145 (těžké ublížení na zdraví).
 - *Související předpisy:* — (institut je vnitřní záležitostí TZ).
-- *Judikatura:* NS sp. zn. 8 Tdo 1278/2009 (exces spolupachatele — neodpovědnost za jednání mimo společný úmysl); NS sp. zn. 5 Tdo 1027/2016 (rozhraničení spolupachatelství a pomoci u loupeže).
+- *Judikatura:* NS sp. zn. 4 Tdo 516/2025 (exces spolupachatele — neodpovědnost za jednání mimo společný úmysl); NS sp. zn. 11 Tdo 1336/2018 (rozhraničení spolupachatelství a pomoci u loupeže).
 
-**4. Subsumpce.** G. i H. jednají úmyslně a společně (rozdělené role, společný cíl — odcizení věcí pod pohrůžkou) → spolupachatelé loupeže (§ 23), oba odpovídají za celý TČ loupeže, byť dílčí přínos každého sám o sobě nestačí. Pokud jde o kvalifikační znak (těžká újma způsobená H.), odpovídá za něj i G. jen tehdy, pokud o něm věděl nebo s ním byl srozuměn. Šlo-li o exces H. mimo společný úmysl (dohoda zněla pouze na pohrůžku), G. za těžkou újmu neodpovídá (NS 8 Tdo 1278/2009).
+**4. Subsumpce.** G. i H. jednají úmyslně a společně (rozdělené role, společný cíl — odcizení věcí pod pohrůžkou) → spolupachatelé loupeže (§ 23), oba odpovídají za celý TČ loupeže, byť dílčí přínos každého sám o sobě nestačí. Pokud jde o kvalifikační znak (těžká újma způsobená H.), odpovídá za něj i G. jen tehdy, pokud o něm věděl nebo s ním byl srozuměn. Šlo-li o exces H. mimo společný úmysl (dohoda zněla pouze na pohrůžku), G. za těžkou újmu neodpovídá (NS 4 Tdo 516/2025).
 
 **5. Řešení.** Oba odpovídají jako spolupachatelé základní (popř. jinak kvalifikované) loupeže. Za těžké ublížení na zdraví odpovídá H.; G. pouze tehdy, byl-li s tímto následkem srozuměn — jinak jde o exces, za nějž G. neodpovídá. Procesní krok: prokázat obsah a rozsah společné dohody a srozumění G. s eskalací násilí. Riziko: hranice mezi srozuměním s možnou eskalací (odpovědnost i G.) a excesem (neodpovědnost G.) je skutkově citlivá a rozhoduje o kvalifikaci.
 
-**6. Varianty.** (a) G. by H. předem věděl, že H. je ozbrojen a připraven použít násilí nad rámec pohrůžky, a byl s tím srozuměn — pak odpovídají oba i za kvalifikovanou loupež (těžká újma). (b) H. by jen čekal venku ve voze a sám nerealizoval žádnou část objektivní stránky loupeže — pak by nešlo o spolupachatelství, ale podle okolností o pomoc či spolupachatelství dle míry zapojení (NS 5 Tdo 1027/2016).
+**6. Varianty.** (a) G. by H. předem věděl, že H. je ozbrojen a připraven použít násilí nad rámec pohrůžky, a byl s tím srozuměn — pak odpovídají oba i za kvalifikovanou loupež (těžká újma). (b) H. by jen čekal venku ve voze a sám nerealizoval žádnou část objektivní stránky loupeže — pak by nešlo o spolupachatelství, ale podle okolností o pomoc či spolupachatelství dle míry zapojení (NS 11 Tdo 1336/2018).
 
 #### G. Protiargumenty a rizika
 
 - *„Každý odpovídá jen za to, co sám vykonal."* Neutralizace: u spolupachatelství podle § 23 odpovídá každý za **celý** TČ, jako by jej spáchal sám, i když jeho dílčí přínos sám o sobě nestačí; rozhodující je úmyslné společné jednání, nikoli izolovaný příspěvek.
-- *„Za zranění způsobené společníkem odpovídají vždy všichni."* Neutralizace: za exces (jednání mimo společný úmysl) ostatní spolupachatelé neodpovídají (NS 8 Tdo 1278/2009); odpovědnost za kvalifikační znak vyžaduje vědomost nebo srozumění.
+- *„Za zranění způsobené společníkem odpovídají vždy všichni."* Neutralizace: za exces (jednání mimo společný úmysl) ostatní spolupachatelé neodpovídají (NS 4 Tdo 516/2025); odpovědnost za kvalifikační znak vyžaduje vědomost nebo srozumění.
 - Slabé místo: prokázání společné dohody (často konkludentní) a rozsahu společného úmyslu je důkazně náročné; chybí-li jasný důkaz o srozumění s eskalací, je kvalifikace u „nejednajícího" spolupachatele sporná.
 
 #### H. Praktický závěr
@@ -900,12 +898,11 @@ Analogie s přípravou a pokusem: dobrovolné upuštění + odstranění nebezpe
 - **Spolupachatel** = sám realizuje (alespoň částečně) objektivní stránku skutkové podstaty.
 - **Účastník** = nerealizuje objektivní stránku, jen umožní pachateli (organizátor, návodce, pomocník).
 
-V praxi často sporné — např. řidič vozu při loupeži: spolupachatel (pokud čekal na pachatele jako součást plánu — viz NS sp. zn. 5 Tdo 1027/2016), nebo pomocník (pokud byl mimo provedení vlastního jednání).
+V praxi často sporné — např. řidič vozu při loupeži: spolupachatel (pokud čekal na pachatele jako součást plánu — viz NS sp. zn. 11 Tdo 1336/2018), nebo pomocník (pokud byl mimo provedení vlastního jednání).
 
 #### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 1278/2009** — excess spolupachatele.
-- **NS sp. zn. 5 Tdo 1027/2016** — rozhraničení spolupachatelství a pomoci u loupeže.
-- **NS sp. zn. 7 Tdo 1124/2013** — odlišení návodu a pomoci.
+- **NS sp. zn. 4 Tdo 516/2025** — excess spolupachatele.
+- **NS sp. zn. 11 Tdo 1336/2018** — rozhraničení spolupachatelství a pomoci u loupeže.
 
 #### F. Kazuistika
 
@@ -917,19 +914,19 @@ V praxi často sporné — např. řidič vozu při loupeži: spolupachatel (pok
 - *Komentované ustanovení:* § 24 odst. 1 písm. a) (organizátor — zosnoval/řídil), písm. b) (návodce — vzbudil rozhodnutí), písm. c) (pomocník — umožnil/usnadnil), odst. 2 (trestnost účastníka jako pachatele).
 - *Související ustanovení téhož zákona:* § 22 (pachatel), § 23 (spolupachatel — odlišení), § 20 (příprava — uplatní se, nedošlo-li ani k pokusu), § 21 (pokus — práh akcesority), § 205 (krádež vloupáním).
 - *Související předpisy:* — (institut je vnitřní záležitostí TZ).
-- *Judikatura:* NS sp. zn. 7 Tdo 1124/2013 (odlišení návodu a pomoci); NS sp. zn. 5 Tdo 1027/2016 (rozhraničení spolupachatelství a pomoci u loupeže); NS sp. zn. 8 Tdo 1278/2009 (excess — limity odpovědnosti).
+- *Judikatura:* NS sp. zn. 11 Tdo 1336/2018 (rozhraničení spolupachatelství a pomoci u loupeže); NS sp. zn. 4 Tdo 516/2025 (excess — limity odpovědnosti).
 
 **4. Subsumpce.** O. zosnoval a řídil → organizátor (písm. a). A. vzbudil v dosud nerozhodnutém B. rozhodnutí spáchat čin → návodce (písm. b); kdyby B. už byl rozhodnut a A. jej jen utvrdil, šlo by o pomoc. C. opatřil prostředek (páčidlo) a hlídal → pomocník (písm. c). Všichni jednali úmyslně. Akcesorita: B. se vloupal (dosáhl alespoň pokusu, zde dokonání) → účastenství je trestné. Sazba účastníků = sazba pachatele (odst. 2).
 
-**5. Řešení.** O., A. i C. odpovídají za účastenství na krádeži vloupáním podle sazby § 205, B. jako pachatel. Při výměře trestu soud zohlední postavení v hierarchii (organizátor zpravidla přísněji než pomocník). Procesní krok: pečlivě odlišit návod od pomoci (NS 7 Tdo 1124/2013) a doložit úmysl každého účastníka. Riziko: nedosáhl-li by B. ani fáze pokusu (od činu upustil dříve), účastenství by pro nedostatek akcesority nebylo trestné; přicházela by v úvahu jen příprava, a to jen u ZZZ s výslovnou trestností (u krádeže nikoli).
+**5. Řešení.** O., A. i C. odpovídají za účastenství na krádeži vloupáním podle sazby § 205, B. jako pachatel. Při výměře trestu soud zohlední postavení v hierarchii (organizátor zpravidla přísněji než pomocník). Procesní krok: pečlivě odlišit návod od pomoci a doložit úmysl každého účastníka. Riziko: nedosáhl-li by B. ani fáze pokusu (od činu upustil dříve), účastenství by pro nedostatek akcesority nebylo trestné; přicházela by v úvahu jen příprava, a to jen u ZZZ s výslovnou trestností (u krádeže nikoli).
 
-**6. Varianty.** (a) B. by od činu upustil ještě před pokusem — účastníci za účastenství neodpovídají (chybí akcesorický základ); u běžné krádeže není trestná ani příprava. (b) C. by sám vstoupil dovnitř a podílel se na odnášení zboží — překročil by roli pomocníka a stal se spolupachatelem (§ 23), neboť realizoval objektivní stránku (NS 5 Tdo 1027/2016).
+**6. Varianty.** (a) B. by od činu upustil ještě před pokusem — účastníci za účastenství neodpovídají (chybí akcesorický základ); u běžné krádeže není trestná ani příprava. (b) C. by sám vstoupil dovnitř a podílel se na odnášení zboží — překročil by roli pomocníka a stal se spolupachatelem (§ 23), neboť realizoval objektivní stránku (NS 11 Tdo 1336/2018).
 
 #### G. Protiargumenty a rizika
 
 - *„Kdo čin fyzicky nevykonal, nemůže nést stejnou sazbu jako pachatel."* Neutralizace: § 24 odst. 2 výslovně podřizuje účastníka trestnosti pachatele; postavení v hierarchii se promítne až do výměry trestu, nikoli do trestní sazby.
 - *„Účastenství je trestné i bez jednání pachatele."* Neutralizace: účastenství je akcesorické — vyžaduje, aby pachatel TČ alespoň pokusil; bez dosažení fáze pokusu účastník za účastenství neodpovídá (může jít nanejvýš o přípravu u ZZZ).
-- Slabé místo: hranice návod/pomoc (NS 7 Tdo 1124/2013) a pomoc/spolupachatelství (NS 5 Tdo 1027/2016) je v praxi sporná; rovněž za exces pachatele účastník neodpovídá (NS 8 Tdo 1278/2009), což je třeba při kvalifikaci zohlednit.
+- Slabé místo: hranice návod/pomoc a pomoc/spolupachatelství (NS 11 Tdo 1336/2018) je v praxi sporná; rovněž za exces pachatele účastník neodpovídá, což je třeba při kvalifikaci zohlednit.
 
 #### H. Praktický závěr
 
@@ -1028,8 +1025,7 @@ Sebenavození nepříčetnosti **nevylučuje** trestní odpovědnost (§ 360 TZ 
 - Ale soud může uložit **ochranné léčení** (§ 99 TZ) nebo **zabezpečovací detenci** (§ 100 TZ), je-li to třeba pro ochranu společnosti.
 
 #### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 783/2013** — k posuzování nepříčetnosti znalcem.
-- **ÚS sp. zn. III. ÚS 924/03** — k zabezpečovací detenci u nepříčetných pachatelů.
+- **NS sp. zn. 8 Tdo 86/2023** — k posuzování nepříčetnosti znalcem.
 
 #### F. Kazuistika
 
@@ -1041,18 +1037,18 @@ Sebenavození nepříčetnosti **nevylučuje** trestní odpovědnost (§ 360 TZ 
 - *Komentované ustanovení:* § 26 (kdo pro duševní poruchu v době spáchání činu nemohl rozpoznat protiprávnost nebo ovládat své jednání, není trestně odpovědný — postačí jedna z podmínek).
 - *Související ustanovení téhož zákona:* § 27 (zmenšená příčetnost — mezistupeň), § 99 (ochranné léčení), § 100 (zabezpečovací detence), § 360 (opilství — *actio libera in causa* při sebenavození).
 - *Související předpisy:* § 105 TŘ (důkaz znaleckým posudkem), § 116 TŘ (vyšetření duševního stavu), § 173 odst. 1 písm. b) TŘ (přerušení řízení při onemocnění po činu).
-- *Judikatura:* NS sp. zn. 8 Tdo 783/2013 (posuzování nepříčetnosti znalcem); ÚS sp. zn. III. ÚS 924/03 (zabezpečovací detence u nepříčetných pachatelů).
+- *Judikatura:* NS sp. zn. 8 Tdo 86/2023 (posuzování nepříčetnosti znalcem).
 
 **4. Subsumpce.** Nepříčetnost vyžaduje (1) duševní poruchu (2) v době spáchání činu, která (3) způsobila nemožnost rozpoznat protiprávnost (rozumová složka) **nebo** ovládat jednání (volní složka) — stačí jedna z těchto alternativ. U N. akutní psychotický stav (schizofrenie) v době činu vyloučil rozpoznávací i ovládací schopnost. Nejde o sebenavození. Podmínky § 26 jsou naplněny → trestní odpovědnost vyloučena.
 
-**5. Řešení.** N. není za čin trestně odpovědný; trestní stíhání bude zastaveno (pro nepříčetnost). Soud však může uložit ochranné léčení (§ 99), je-li pobyt N. na svobodě pro jeho stav nebezpečný, případně zabezpečovací detenci (§ 100), nepostačuje-li ochranné léčení (ÚS III. ÚS 924/03). Procesní krok: vyšetření duševního stavu znalcem (§ 116 TŘ); soud posudek hodnotí, není jím však vázán (§ 105 TŘ, NS 8 Tdo 783/2013). Riziko: zaměnit nepříčetnost s pouhou zmenšenou příčetností (§ 27) — při „pouze podstatně snížené" schopnosti trestní odpovědnost zůstává.
+**5. Řešení.** N. není za čin trestně odpovědný; trestní stíhání bude zastaveno (pro nepříčetnost). Soud však může uložit ochranné léčení (§ 99), je-li pobyt N. na svobodě pro jeho stav nebezpečný, případně zabezpečovací detenci (§ 100), nepostačuje-li ochranné léčení. Procesní krok: vyšetření duševního stavu znalcem (§ 116 TŘ); soud posudek hodnotí, není jím však vázán (§ 105 TŘ, NS 8 Tdo 86/2023). Riziko: zaměnit nepříčetnost s pouhou zmenšenou příčetností (§ 27) — při „pouze podstatně snížené" schopnosti trestní odpovědnost zůstává.
 
 **6. Varianty.** (a) Schopnosti N. by byly jen **podstatně sníženy**, nikoli vyloučeny — šlo by o zmenšenou příčetnost (§ 27), N. by byl trestně odpovědný, byť se zohledněním při výměře trestu. (b) N. by se do psychotického stavu uvedl sám požitím drog (sebenavození) — nepříčetnost by jej neomlouvala; uplatnila by se konstrukce *actio libera in causa*, resp. trestnost opilství (§ 360).
 
 #### G. Protiargumenty a rizika
 
 - *„Nebezpečný pachatel nesmí uniknout postihu jen kvůli diagnóze."* Neutralizace: nepříčetný pachatel sice není trestně odpovědný, ochrana společnosti je však zajištěna ochranným léčením (§ 99) či zabezpečovací detencí (§ 100); nejde o beztrestné propuštění.
-- *„Soud je vázán závěrem znalce o nepříčetnosti."* Neutralizace: znalecký posudek je důkazem, který soud hodnotí jako každý jiný (§ 105 TŘ, NS 8 Tdo 783/2013); právní závěr o (ne)příčetnosti činí soud, nikoli znalec.
+- *„Soud je vázán závěrem znalce o nepříčetnosti."* Neutralizace: znalecký posudek je důkazem, který soud hodnotí jako každý jiný (§ 105 TŘ, NS 8 Tdo 86/2023); právní závěr o (ne)příčetnosti činí soud, nikoli znalec.
 - Slabé místo: časové vymezení (porucha musí být **v době činu**) a odlišení nepříčetnosti od zmenšené příčetnosti je znalecky i právně náročné; u sebenavození hrozí nesprávné vyloučení odpovědnosti, ač se uplatní § 360.
 
 #### H. Praktický závěr
@@ -1088,7 +1084,7 @@ Mezi plně příčetným pachatelem a zcela nepříčetným existuje **mezistupe
 Posouzení nepříčetnosti a zmenšené příčetnosti vyžaduje znalecký posudek z oboru zdravotnictví, odvětví psychiatrie. Soud na něj v praxi spoléhá, ale není jím vázán — sám hodnotí, zda znalecké závěry odpovídají vyšetřeným skutečnostem (§ 105 TŘ — důkaz znaleckým posudkem).
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 1136/2016** — k aplikaci § 40 a § 27 (mimořádné snížení u zmenšeně příčetného).
+- **NS sp. zn. 11 Tdo 106/2025** — k aplikaci § 40 a § 27 (mimořádné snížení u zmenšeně příčetného).
 
 #### F. Kazuistika
 
@@ -1100,9 +1096,9 @@ Posouzení nepříčetnosti a zmenšené příčetnosti vyžaduje znalecký posu
 - *Komentované ustanovení:* § 27 (kdo měl pro duševní poruchu v době spáchání činu **podstatně sníženou** schopnost rozpoznat protiprávnost nebo ovládat jednání, je zmenšeně příčetný).
 - *Související ustanovení téhož zákona:* § 26 (nepříčetnost — pro odlišení), § 40 odst. 1 (mimořádné snížení trestu u zmenšené příčetnosti), § 40 odst. 2 (vyloučení snížení při sebenavození), § 99 (ochranné léčení), § 100 (zabezpečovací detence).
 - *Související předpisy:* § 105 TŘ (důkaz znaleckým posudkem), § 116 TŘ (vyšetření duševního stavu).
-- *Judikatura:* NS sp. zn. 7 Tdo 1136/2016 (aplikace § 40 a § 27 — mimořádné snížení u zmenšeně příčetného).
+- *Judikatura:* NS sp. zn. 11 Tdo 106/2025 (aplikace § 40 a § 27 — mimořádné snížení u zmenšeně příčetného).
 
-**4. Subsumpce.** Zmenšená příčetnost (§ 27) je mezistupeň mezi plnou příčetností a nepříčetností (§ 26): schopnost rozpoznat protiprávnost nebo ovládat jednání je **podstatně snížena**, nikoli vyloučena. Z. tuto podmínku splňuje (podstatné snížení ovládací schopnosti), je tedy **trestně odpovědný**. Jelikož porucha vznikla nezaviněně a šlo o ovládací schopnost, jsou splněny předpoklady úvahy o mimořádném snížení trestu (§ 40 odst. 1, NS 7 Tdo 1136/2016).
+**4. Subsumpce.** Zmenšená příčetnost (§ 27) je mezistupeň mezi plnou příčetností a nepříčetností (§ 26): schopnost rozpoznat protiprávnost nebo ovládat jednání je **podstatně snížena**, nikoli vyloučena. Z. tuto podmínku splňuje (podstatné snížení ovládací schopnosti), je tedy **trestně odpovědný**. Jelikož porucha vznikla nezaviněně a šlo o ovládací schopnost, jsou splněny předpoklady úvahy o mimořádném snížení trestu (§ 40 odst. 1, NS 11 Tdo 106/2025).
 
 **5. Řešení.** Z. je trestně odpovědný za ublížení na zdraví; soud má povinnost zmenšenou příčetnost zohlednit a může uložit mimořádné snížení trestu pod dolní hranici sazby (§ 40 odst. 1). Je-li pobyt Z. na svobodě pro jeho stav nebezpečný, uloží soud i ochranné léčení (§ 99). Procesní krok: znalecké vyšetření duševního stavu (§ 116 TŘ), které soud hodnotí, ale není jím vázán (§ 105 TŘ). Riziko: pokud by porucha byla sebenavozená, mimořádné snížení podle § 40 nelze uložit (§ 40 odst. 2).
 
@@ -1111,7 +1107,7 @@ Posouzení nepříčetnosti a zmenšené příčetnosti vyžaduje znalecký posu
 #### G. Protiargumenty a rizika
 
 - *„Zmenšená příčetnost má vést k beztrestnosti jako nepříčetnost."* Neutralizace: § 27 je mezistupněm — pachatel **zůstává trestně odpovědný**; zmenšená příčetnost se promítá do výměry trestu (možné mimořádné snížení, § 40), nikoli do viny.
-- *„Mimořádné snížení trestu je při zmenšené příčetnosti automatické."* Neutralizace: snížení je fakultativní a podmíněné (§ 40 odst. 1) — váže se zejména na podstatně sníženou ovládací schopnost a nezaviněnost poruchy; při sebenavození je vyloučeno (§ 40 odst. 2, NS 7 Tdo 1136/2016).
+- *„Mimořádné snížení trestu je při zmenšené příčetnosti automatické."* Neutralizace: snížení je fakultativní a podmíněné (§ 40 odst. 1) — váže se zejména na podstatně sníženou ovládací schopnost a nezaviněnost poruchy; při sebenavození je vyloučeno (§ 40 odst. 2, NS 11 Tdo 106/2025).
 - Slabé místo: hranice mezi „podstatným snížením" (§ 27) a úplným vyloučením schopnosti (§ 26), jakož i posouzení zaviněnosti vzniku poruchy, jsou znalecky i právně sporné; chybné zařazení mění jak otázku viny, tak možnost mírnějšího trestu.
 
 #### H. Praktický závěr

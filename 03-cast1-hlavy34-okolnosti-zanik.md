@@ -85,9 +85,7 @@ Krajní nouze (*Notstand*) je institut, který opravňuje jednotlivce **obětova
 Specifická varianta krajní nouze, kdy pachatel je v situaci, ve které **musí porušit jednu povinnost, aby splnil jinou** (např. lékař ve štítu pacientů musí rozhodnout, kterým z nich vystačí lůžek a kterým ne). Doktrína a judikatura ji posuzují podobně jako krajní nouzi, ale s důrazem na to, že obě hodnoty jsou zde právem chráněny — a pachatel jedná podle pravidla **zachránit větší hodnotu**.
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 132/2008** — k mezím krajní nouze při útěku z místa nehody.
-- **NS sp. zn. 8 Tdo 1029/2014** — k subsidiární povaze krajní nouze (kdo mohl jednat jinak).
-- **ÚS sp. zn. III. ÚS 1031/16** — krajní nouze a omluvitelnost.
+- **NS sp. zn. 3 Tdo 59/2018** — k subsidiární povaze krajní nouze (kdo mohl jednat jinak).
 
 #### F. Kazuistika
 
@@ -99,7 +97,7 @@ Specifická varianta krajní nouze, kdy pachatel je v situaci, ve které **musí
 - *Komentované ustanovení:* § 28 — čin odvracející přímo hrozící nebezpečí zájmu chráněnému TZ není TČ, není-li možné je odvrátit jinak a není-li způsobený následek zřejmě stejně závažný nebo závažnější.
 - *Související ustanovení téhož zákona:* § 178 (porušení domovní svobody) a § 228 (poškození cizí věci) — skutkové podstaty, jejichž znaky jednání A formálně naplňuje; § 13 odst. 1 (protiprávnost jako definiční znak TČ), kterou krajní nouze vylučuje; § 29 (nutná obrana) pro odlišení zdroje nebezpečí.
 - *Související předpisy:* § 14 OZ (svépomoc) a § 2906 a násl. OZ (povinnost k náhradě škody — krajní nouze nevylučuje automaticky civilní náhradu vůči vlastníkovi věci); zákon o IZS / krizový zákon pro postavení dobrovolného zachránce.
-- *Judikatura:* NS sp. zn. 8 Tdo 1029/2014 (subsidiární povaha — kdo mohl jednat jinak, krajní nouzi nepoužije); NS sp. zn. 7 Tdo 132/2008 (meze krajní nouze); ÚS sp. zn. III. ÚS 1031/16 (omluvitelnost). Nosný závěr: krajní nouze je ultima ratio a zachraňovaný zájem musí převažovat.
+- *Judikatura:* NS sp. zn. 3 Tdo 59/2018 (subsidiární povaha — kdo mohl jednat jinak, krajní nouzi nepoužije). Nosný závěr: krajní nouze je ultima ratio a zachraňovaný zájem musí převažovat.
 
 **4. Subsumpce.** Znak „nebezpečí přímo hrozící" — splněn (stoupající voda, bezprostřední ohrožení života dítěte). Znak „zájem chráněný TZ" — splněn (život dítěte). „Odvracení nebezpečí" — splněno (záchrana dítěte). „Nelze odvrátit jinak" — splněno, jen pokud A neměl reálnou mírnější cestu (klíč u B, nezamčený vchod, čas přivolat hasiče); je-li prokázáno, že hasiči by nedorazili včas, subsidiarita je dodržena. Proporcionalita — splněna výrazně (škoda na dveřích a okně je zanedbatelná oproti životu). Sporné/neprokázané může být, zda skutečně neexistovala mírnější cesta a zda A nepřecenil bezprostřednost nebezpečí.
 
@@ -163,7 +161,7 @@ Nutná obrana (*Notwehr*) je **klasická OVP**, kořeny už v římském právu 
 - Obrana proti dítěti — typicky vyžaduje volbu **nejmírnější** dostupné možnosti.
 - Obrana proti opilému, který *jen* nadává — fyzický útok není přiměřený (tzv. *putativní* obrana).
 
-**Princip:** soud posuzuje obranu **z pohledu obránce** v okamžiku obrany, ne ex post. Strach, časová tíseň a stres jsou relevantní okolnosti — viz NS sp. zn. 7 Tdo 1095/2017.
+**Princip:** soud posuzuje obranu **z pohledu obránce** v okamžiku obrany, ne ex post. Strach, časová tíseň a stres jsou relevantní okolnosti — viz NS sp. zn. 6 Tdo 277/2025.
 
 #### Putativní nutná obrana
 Pachatel se mylně domnívá, že je napaden — vystřeluje na osobu, kterou považuje za vetřelce, ve skutečnosti je to soused. → § 18 odst. 4 TZ: nejedná úmyslně. Pokud byl omyl výsledkem nedbalosti, odpovídá za nedbalostní TČ.
@@ -182,9 +180,8 @@ Pachatel se mylně domnívá, že je napaden — vystřeluje na osobu, kterou po
 | Komu lze pomoci | Sobě i třetímu (Nothilfe) | Sobě i třetímu |
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 1095/2017** — posuzování přiměřenosti z pohledu obránce.
-- **NS sp. zn. 8 Tdo 1278/2009** — exces v nutné obraně.
-- **NS sp. zn. 5 Tdo 1043/2015** — obrana před útokem nepříčetné osoby.
+- **NS sp. zn. 6 Tdo 277/2025** — posuzování přiměřenosti z pohledu obránce.
+- **NS sp. zn. 5 Tdo 162/2007** — exces v nutné obraně.
 - **ÚS sp. zn. I. ÚS 4/04** — ústavní rozměr nutné obrany.
 
 #### F. Kazuistika
@@ -197,7 +194,7 @@ Pachatel se mylně domnívá, že je napaden — vystřeluje na osobu, kterou po
 - *Komentované ustanovení:* § 29 — čin odvracející přímo hrozící nebo trvající útok na zájem chráněný TZ není TČ; vyloučen je až exces „zcela zjevně nepřiměřený způsobu útoku".
 - *Související ustanovení téhož zákona:* § 140/§ 141 (vražda/zabití) jako podstaty, jejichž znaky jednání formálně naplňuje; § 41 písm. g) (silné rozrušení jako polehčující okolnost při excesu); § 18 odst. 4 (putativní obrana — omyl o útoku); § 28 (krajní nouze) pro odlišení.
 - *Související předpisy:* zákon č. 119/2002 Sb. o zbraních (legální držba a podmínky použití zbraně civilistou — neposkytuje samostatné oprávnění nad rámec § 29); čl. 7 LZPS (ochrana osobní integrity), čl. 11 (ochrana obydlí).
-- *Judikatura:* NS sp. zn. 7 Tdo 1095/2017 (přiměřenost se posuzuje z pohledu obránce, relevantní jsou strach a tíseň); NS sp. zn. 8 Tdo 1278/2009 (exces); NS sp. zn. 5 Tdo 1043/2015 (obrana proti nepříčetné osobě); ÚS sp. zn. I. ÚS 4/04 (ústavní rozměr). Citovaný rozsudek NS 30 Cdo 3094/2014 zdůrazňuje, že čelil-li poškozený protiprávnímu útoku v mezích nutné obrany, nejde mu to k tíži.
+- *Judikatura:* NS sp. zn. 6 Tdo 277/2025 (přiměřenost se posuzuje z pohledu obránce, relevantní jsou strach a tíseň); NS sp. zn. 5 Tdo 162/2007 (exces); ÚS sp. zn. I. ÚS 4/04 (ústavní rozměr). Citovaný rozsudek NS 30 Cdo 3094/2014 zdůrazňuje, že čelil-li poškozený protiprávnímu útoku v mezích nutné obrany, nejde mu to k tíži.
 
 **4. Subsumpce.** „Útok" — splněn (úmyslné protiprávní jednání ozbrojeného B). „Přímo hrozící nebo trvající" — splněno, vedl-li A ránu za postupu/útoku B, nikoli poté, co B utíkal. „Zájem chráněný TZ" — život a zdraví A i domácích. Negativní podmínka (proporcionalita): klíč je, zda obrana byla „zcela zjevně nepřiměřená" — vzhledem k nožnímu útoku, fyzické převaze útočníka a slabosti seniora použití palné zbraně zpravidla zjevně nepřiměřené není. Sporné/neprokázané: okamžik výstřelu vůči fázi útoku (rozhodující pro vyloučení extenzivního excesu), zda A nemohl útok odvrátit méně razantně bez ohrožení vlastního života.
 
@@ -269,10 +266,6 @@ Klíčová formulace: „**zájmy, o nichž tato osoba může bez omezení oprá
 
 **Eutanazie** v ČR **není dovolena** — § 30 odst. 3 výslovně vyjímá. Aktivní usmrcení pacienta i s jeho souhlasem zakládá TČ vraždy (§ 140) nebo zabití (§ 141 — privilegovaná skutková podstata, je-li jednání pachatele motivováno omluvitelným hnutím mysli, např. soucitem s trpícím).
 
-#### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 1188/2016** — k platnosti svolení k zásahu do osobní integrity.
-- **NS sp. zn. 8 Tdo 1232/2014** — k lékařskému zákroku a souhlasu.
-
 #### F. Kazuistika
 
 **1. Modelová situace.** Tetovací studio: zákazník A (zletilý, střízlivý) podepíše písemný souhlas a nechá si tatérem B zhotovit rozsáhlé tetování přes celá záda, při němž nutně dochází k narušení kožní integrity (drobné poranění, krvácení). Po výkonu A lituje a podá trestní oznámení na B za ublížení na zdraví (§ 146). Variantně: A požádá B, aby mu jako součást „body-modifikace" amputoval část ucha (tj. způsobil těžkou újmu na zdraví, § 145). Účastníci: A (nositel dotčeného zájmu — tělesná integrita), B (jednající na základě svolení). Důkazy k obstarání: písemný souhlas a jeho rozsah, doklady o zletilosti a střízlivosti A, povaha a závažnost zásahu (lékařský posudek), zda šlo o běžné tetování, nebo o zákrok působící těžkou újmu.
@@ -283,7 +276,7 @@ Klíčová formulace: „**zájmy, o nichž tato osoba může bez omezení oprá
 - *Komentované ustanovení:* § 30 — TČ nespáchá, kdo jedná na základě platného svolení osoby ohledně zájmů, o nichž může bez omezení rozhodovat; odst. 3 však z dosahu svolení vyjímá souhlas s ublížením na zdraví nebo usmrcením (s výjimkou lékařských zákroků lege artis).
 - *Související ustanovení téhož zákona:* § 146/§ 145 (ublížení/těžká újma na zdraví), § 178 (domovní svoboda), § 205 (krádež) jako podstaty typicky vylučované svolením; § 31 (přípustné riziko), který může působit kumulativně u lékařských zákroků.
 - *Související předpisy:* zákon č. 372/2011 Sb. o zdravotních službách (informovaný souhlas); § 91 a násl. OZ (ochrana osobnosti, nakládání s vlastním tělem); novela č. 173/2024 Sb. k afirmativnímu souhlasu u § 185.
-- *Judikatura:* NS sp. zn. 7 Tdo 1188/2016 (platnost svolení k zásahu do osobní integrity); NS sp. zn. 8 Tdo 1232/2014 (lékařský zákrok a souhlas). Nosný závěr: svolení musí být dobrovolné, určité, vážné a srozumitelné a nesmí překračovat meze odst. 3.
+- *Judikatura:* Nosný závěr: svolení musí být dobrovolné, určité, vážné a srozumitelné a nesmí překračovat meze odst. 3.
 
 **4. Subsumpce.** U běžného tetování: zásah do integrity je drobné poranění typicky nedosahující intenzity „ublížení na zdraví" ve smyslu § 122; svolení A (dobrovolné, předem, určité, vážné, srozumitelné, A zletilý a střízlivý) protiprávnost vylučuje — TČ nevzniká. U amputace části ucha: jde o těžkou újmu na zdraví, na kterou se podle odst. 3 svolení nevztahuje (nejde o lékařský zákrok lege artis), takže svolení neúčinkuje a B naplňuje § 145. Sporné/neprokázané: zda konkrétní následek tetování dosáhl intenzity ublížení na zdraví; platnost souhlasu (střízlivost, srozumitelnost, absence nátlaku).
 
@@ -357,8 +350,7 @@ Riziko **přestává být přípustným**, pokud:
 - Riziková investice — pokud byla učiněna se znalostí věci a v zájmu společnosti. Pozor: § 220 TZ (porušení povinnosti při správě cizího majetku) — manažer nesmí podstupovat **bezohlednou** spekulaci s majetkem společnosti.
 
 #### Klíčová judikatura
-- **NS sp. zn. 5 Tdo 432/2013** — k aplikaci § 31 u manažerských rozhodnutí.
-- **NS sp. zn. 7 Tdo 994/2018** — sportovní zranění a hranice přípustného rizika.
+- **NS sp. zn. 3 Tdo 1355/2006** — sportovní zranění a hranice, za níž nastupuje trestní odpovědnost (zaviněný exces z pravidel hry).
 
 #### F. Kazuistika
 
@@ -370,7 +362,7 @@ Riziko **přestává být přípustným**, pokud:
 - *Komentované ustanovení:* § 31 — TČ nespáchá, kdo v souladu s dosaženým stavem poznání vykonává v rámci povolání společensky prospěšnou činnost ohrožující chráněný zájem, nelze-li výsledku dosáhnout jinak; odst. 2 vylučuje riziko mj. při ohrožení zdraví bez souhlasu podle zvláštního předpisu nebo při zjevné disproporci.
 - *Související ustanovení téhož zákona:* § 147/§ 148 (těžké ublížení na zdraví z nedbalosti), § 143 (usmrcení z nedbalosti) jako podstaty v sázce; § 30 (svolení poškozeného), který u zákroků na člověku působí kumulativně; § 16 (nedbalost) pro posouzení zavinění při excesu.
 - *Související předpisy:* zákon č. 378/2007 Sb. o léčivech a nařízení (EU) č. 536/2014 o klinických hodnoceních (souhlas subjektu, schválení etickou komisí a SÚKL); zákon č. 372/2011 Sb. (informovaný souhlas); u jiných aplikací z. č. 246/1992 Sb. (pokusy na zvířatech), § 220 (správa cizího majetku) u rizikových podnikatelských rozhodnutí.
-- *Judikatura:* NSS sp. zn. 4 As 6/2024 (riziko jako stav nejistoty o následku; dodržení podmínek a pravidel vylučuje protiprávnost — výklad přebírá z § 31 TZ); NS sp. zn. 5 Tdo 432/2013 (§ 31 u manažerských rozhodnutí); NS sp. zn. 7 Tdo 994/2018 (sportovní zranění a meze rizika).
+- *Judikatura:* NSS sp. zn. 4 As 6/2024 (riziko jako stav nejistoty o následku; dodržení podmínek a pravidel vylučuje protiprávnost — výklad přebírá z § 31 TZ); NS sp. zn. 3 Tdo 1355/2006 (sportovní zranění a meze rizika — trestní odpovědnost při zaviněném excesu z pravidel hry).
 
 **4. Subsumpce.** „Společensky prospěšná činnost" — splněna (klinické hodnocení rozvíjející léčbu). „V rámci povolání" — splněno (A jako zkoušející). „V souladu s dosaženým stavem poznání" — splněno, byl-li dodržen protokol a standardy oboru (lege artis). „Subsidiarita" — splněna, nelze-li poznatek získat bez podání přípravku člověku. Negativní podmínky (odst. 2): ohrožení zdraví je kryto souhlasem B podle zvláštního předpisu; přínos studie není zjevně disproporční k riziku; postup neodporuje veřejnému zájmu ani dobrým mravům. Sporné/neprokázané: zda byl protokol skutečně dodržen a souhlas B platný a informovaný.
 
@@ -427,10 +419,6 @@ Překročení mezí stanovených zákonem = pachatel přestává být chráněn 
 #### Vztah k § 29
 Civilní občan, který se brání útokem zbraní, **nečerpá z § 32** (zákon mu nedává zvláštní oprávnění k použití zbraně), ale z **§ 29** (nutná obrana). § 32 tedy primárně pro **úřední osoby a uniformované složky**.
 
-#### Klíčová judikatura
-- **NS sp. zn. 5 Tdo 825/2014** — k posouzení použití zbraně policistou.
-- **NS sp. zn. 8 Tdo 1456/2010** — meze použití zbraně vojenskou stráží.
-
 #### F. Kazuistika
 
 **1. Modelová situace.** Policista A při zákroku proti ozbrojenému pachateli B, který právě střílel po kolemjdoucích a prchá s nabitou zbraní v ruce, po předchozí výzvě a varovném výstřelu (jež situace umožnila) použije služební zbraň a B postřelí do nohy, čímž ho zadrží. B je zraněn (formálně ublížení na zdraví, § 146). Pachatel B následně namítá, že policista neměl právo střílet. Účastníci: A (policista — úřední osoba s oprávněním podle zvláštního zákona), B (nebezpečný pachatel, ohrožující životy jiných). Důkazy k obstarání: služební záznam o zákroku, kamerový záznam, výpovědi svědků a zasahujících, doklad o předchozí výzvě a varování, posouzení bezprostřednosti ohrožení životů jiných, zda nebyla možná mírnější varianta.
@@ -441,7 +429,7 @@ Civilní občan, který se brání útokem zbraní, **nečerpá z § 32** (záko
 - *Komentované ustanovení:* § 32 — TČ nespáchá, kdo použije zbraně v mezích stanovených jiným právním předpisem; jde o odkazovou (blanketní) OVP pro úřední osoby a uniformované složky.
 - *Související ustanovení téhož zákona:* § 146/§ 145/§ 140 (ublížení na zdraví, těžká újma, vražda) jako podstaty, jejichž znaky použití zbraně formálně naplní; § 29 (nutná obrana), z níž čerpá civilista a která policistovi zbývá při překročení mezí § 32; § 127 (úřední osoba).
 - *Související předpisy:* zákon č. 273/2008 Sb. o Policii ČR, §§ 51—58 (oprávnění a podmínky použití zbraně, výzva, varovný výstřel, vyloučení vůči dětem/těhotným/invalidům); dále z. č. 553/1991 Sb. (obecní policie), z. č. 555/1992 Sb. (vězeňská a justiční stráž), z. č. 219/1999 Sb. (ozbrojené síly), z. č. 119/2002 Sb. (zbraně — neposkytuje samostatné oprávnění nad rámec § 28/§ 29).
-- *Judikatura:* NS sp. zn. 5 Tdo 825/2014 (posouzení použití zbraně policistou); NS sp. zn. 8 Tdo 1456/2010 (meze použití zbraně vojenskou stráží). Nosný závěr: ochrana podle § 32 platí jen v mezích zvláštního zákona; jejich překročení vede k odpovědnosti, byť se subsidiárně uplatní § 29.
+- *Judikatura:* Nosný závěr: ochrana podle § 32 platí jen v mezích zvláštního zákona; jejich překročení vede k odpovědnosti, byť se subsidiárně uplatní § 29.
 
 **4. Subsumpce.** „Použití zbraně" — splněno (služební střelba). „V mezích stanovených jiným právním předpisem" — splněno, byl-li dán zákonný důvod podle § 51 a násl. zákona o Policii ČR (odvrácení útoku ohrožujícího životy jiných, zadržení nebezpečného pachatele), dodržena subsidiarita (nebylo lze zadržet jinak), přiměřenost (mířeno na končetinu, nikoli k usmrcení) a předchozí varování (umožňovala-li to situace). Sporné/neprokázané: zda existovala reálná mírnější možnost zadržení, zda bylo varování za daných okolností možné, zda nebyl B v okamžiku výstřelu již neškodný.
 
@@ -580,8 +568,7 @@ Vedle § 33 (obecná účinná lítost) existují i **zvláštní instituty úč
 
 #### Klíčová judikatura
 - **NS sp. zn. Tpjn 304/2010** — stanovisko velkého senátu k účinné lítosti u § 240 (zkrácení daně) — zaplacení v plné výši včetně sankce a penále.
-- **NS sp. zn. 5 Tdo 1252/2017** — dobrovolnost u účinné lítosti.
-- **NS sp. zn. 7 Tdo 1029/2014** — meze účinné lítosti u § 348 (padělání veřejné listiny — pozn.: ten v § 33 výčtu není; účinnou lítost zde neuplatnit).
+- **NS sp. zn. 6 Tdo 944/2021** — dobrovolnost u účinné lítosti.
 
 #### F. Kazuistika
 
@@ -593,7 +580,7 @@ Vedle § 33 (obecná účinná lítost) existují i **zvláštní instituty úč
 - *Komentované ustanovení:* § 33 — trestní odpovědnost za taxativně vyjmenované TČ zaniká, jestliže pachatel dobrovolně škodlivému následku zamezil nebo jej napravil [písm. a)], nebo TČ včas oznámil [písm. b)].
 - *Související ustanovení téhož zákona:* § 240 (zkrácení daně) — TČ uvedený ve výčtu § 33, u nějž je účinná lítost klíčová; § 34 (promlčení) jako jiný důvod zániku; § 363 a § 369 odst. 4 jako zvláštní formy účinné lítosti.
 - *Související předpisy:* daňový řád (z. č. 280/2009 Sb. — dodatečné přiznání, příslušenství daně); zákon o DPH (z. č. 235/2004 Sb.); TŘ pro vymezení okamžiku zahájení trestního stíhání (§ 160 TŘ).
-- *Judikatura:* NS sp. zn. Tpjn 304/2010 (stanovisko velkého senátu — u § 240 vede zaplacení v plné výši včetně sankce/penále k zániku trestní odpovědnosti); NS sp. zn. 5 Tdo 1252/2017 (dobrovolnost účinné lítosti). Nosný závěr: rozhodující je úplnost nápravy a dobrovolnost.
+- *Judikatura:* NS sp. zn. Tpjn 304/2010 (stanovisko velkého senátu — u § 240 vede zaplacení v plné výši včetně sankce/penále k zániku trestní odpovědnosti); NS sp. zn. 6 Tdo 944/2021 (dobrovolnost účinné lítosti). Nosný závěr: rozhodující je úplnost nápravy a dobrovolnost.
 
 **4. Subsumpce.** TČ § 240 je ve výčtu § 33 — podmínka taxativity splněna. Varianta a) „napravení následku" — splněna úhradou celé dlužné daně včetně penále a úroku (nikoli jen části). „Dobrovolnost" — splněna, rozhodl-li se A z vlastní vůle a dříve, než byl předvolán k trestnímu řízení; zahájení daňové kontroly samo o sobě dobrovolnost dle judikatury nevylučuje, doplatil-li pachatel ještě před úkony trestního řízení. Sporné/neprokázané: zda úhrada byla úplná (i příslušenství), a zda A nejednal až pod bezprostředním tlakem hrozícího trestního postihu.
 
@@ -689,7 +676,6 @@ Praktický důsledek: aktivní procesní úkony státu významně **prodlužují
 
 #### Klíčová judikatura
 - **NS sp. zn. Tpjn 305/2014** — k počátku promlčecí doby u TČ s pokračujícím jednáním.
-- **NS sp. zn. 7 Tdo 1100/2018** — k aplikaci § 34 odst. 3 písm. c) — promlčení sexuálních TČ proti nezletilým.
 - **ÚS sp. zn. III. ÚS 2461/15** — ústavní rozměr promlčení.
 
 #### F. Kazuistika
@@ -702,7 +688,7 @@ Praktický důsledek: aktivní procesní úkony státu významně **prodlužují
 - *Komentované ustanovení:* § 34 — promlčecí doby (3 až 30 let podle horní hranice sazby, odst. 1); počátek běhu (odst. 2); suspenze, do níž patří doba, po kterou byla oběť u vyjmenovaných (zejm. sexuálních) TČ mladší 18 let [odst. 3 písm. c)]; přerušení (odst. 4—5).
 - *Související ustanovení téhož zákona:* § 187 (pohlavní zneužití) — TČ určující délku doby; § 35 (vyloučení z promlčení) pro odlišení nepromlčitelných TČ; § 33 (účinná lítost) jako jiný důvod zániku.
 - *Související předpisy:* TŘ — § 160 (zahájení trestního stíhání jako úkon přerušující dobu), § 173 (přerušení stíhání), § 159b (dočasné odložení); pro suspenzi imunit čl. 27, 65 Ústavy.
-- *Judikatura:* NS sp. zn. 7 Tdo 1100/2018 (aplikace § 34 odst. 3 písm. c) — promlčení sexuálních TČ proti nezletilým); NS sp. zn. Tpjn 305/2014 (počátek doby u pokračujícího jednání); ÚS sp. zn. III. ÚS 2461/15 (ústavní rozměr promlčení).
+- *Judikatura:* NS sp. zn. Tpjn 305/2014 (počátek doby u pokračujícího jednání); ÚS sp. zn. III. ÚS 2461/15 (ústavní rozměr promlčení).
 
 **4. Subsumpce.** Délka doby — určí se podle horní hranice sazby § 187 (odst. 1). Počátek běhu (odst. 2) — od ukončení jednání, resp. u pokračujícího TČ od posledního dílčího útoku. Suspenze [odst. 3 písm. c)] — splněna: po dobu, kdy byla C mladší 18 let, promlčecí doba neběžela; fakticky tak začala běžet až po dovršení 18 let oběti. Při výpočtu od dosažení 18 let C (cca 2016) plus zákonná délka doba k roku 2026 zpravidla neuplynula, takže k promlčení nedošlo. Sporné/neprokázané: přesné datum posledního útoku, případné další suspenze či přerušení.
 
@@ -785,7 +771,6 @@ Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovan�
 - **ÚS sp. zn. Pl. ÚS 14/94** — ústavnost nepromlčitelnosti TČ komunistického režimu.
 - **ÚS sp. zn. Pl. ÚS 6/99** — k aplikaci § 35.
 - **ESLP věc Kolk a Kislyiy proti Estonsku** — mezinárodní obyčejové právo a čl. 7 EÚLP.
-- **NS sp. zn. 7 Tz 16/2003** — stíhání bývalého prokurátora za politické procesy 50. let.
 
 #### F. Kazuistika
 
@@ -797,7 +782,7 @@ Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovan�
 - *Komentované ustanovení:* § 35 — uplynutím promlčecí doby nezaniká trestní odpovědnost za TČ uvedené v písm. a) (TČ proti lidskosti, válečné zločiny, Hlava XIII), písm. b) (vlastizrada, rozvracení republiky, terorismus, teror za okolností válečného zločinu) a písm. c) (TČ totalitního období 1948—1989 za stanovených podmínek).
 - *Související ustanovení téhož zákona:* § 34 (promlčení), jehož účinky § 35 pro vyjmenované TČ vylučuje; § 140 (vražda) jako podstata v sázce; §§ 400—418 (Hlava XIII) a §§ 309—312 pro písm. a) a b).
 - *Související předpisy:* Úmluva OSN o nepromlčitelnosti válečných zločinů a zločinů proti lidskosti (č. 53/1974 Sb.); čl. 29 Římského statutu MTS; čl. 7 EÚLP; zákon č. 198/1993 Sb. o protiprávnosti komunistického režimu (kontext pro písm. c)).
-- *Judikatura:* ÚS sp. zn. Pl. ÚS 14/94 (ústavnost nepromlčitelnosti TČ komunistického režimu); ÚS sp. zn. Pl. ÚS 6/99 (aplikace § 35); ESLP věc Kolk a Kislyiy proti Estonsku (mezinárodní obyčejové právo a čl. 7 EÚLP); NS sp. zn. 7 Tz 16/2003 (stíhání bývalého prokurátora za politické procesy 50. let).
+- *Judikatura:* ÚS sp. zn. Pl. ÚS 14/94 (ústavnost nepromlčitelnosti TČ komunistického režimu); ÚS sp. zn. Pl. ÚS 6/99 (aplikace § 35); ESLP věc Kolk a Kislyiy proti Estonsku (mezinárodní obyčejové právo a čl. 7 EÚLP).
 
 **4. Subsumpce.** Podmínka časového rozpětí — splněna (čin v roce 1985, tj. v období 25. 2. 1948 — 29. 12. 1989). Horní hranice sazby nejméně 10 let — splněna (úmyslné usmrcení). Spáchání veřejným činitelem — splněno (příslušník Pohraniční stráže) a/nebo v souvislosti s politickým pronásledováním (potlačení svobody pohybu, útěk z nesvobodného státu). Nedošlo k pravomocnému rozhodnutí z důvodů neslučitelných se zásadami demokratického právního řádu — splněno, bránil-li tomu dříve sám režim. Sporné/neprokázané: úmysl usmrtit (vs. jen zranit), totožnost a postavení B, a zda absence dřívějšího odsouzení měla onu kvalifikovanou příčinu.
 

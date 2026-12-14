@@ -61,7 +61,7 @@ Stačí **jedna z nich**:
 
 #### Klíčová judikatura
 - **NS sp. zn. Tpjn 304/2014** — k hranicím škody u krádeže.
-- **NS sp. zn. 7 Tdo 956/2017** — neoprávněný odběr elektřiny.
+- **NS sp. zn. 3 Tdo 841/2024** — neoprávněný odběr elektřiny.
 
 #### F. Kazuistika
 
@@ -127,7 +127,7 @@ Sazba: identická s krádeží — až 2 roky / 1—5 let / 2—8 let / 5—10 l
 - Daňový poradce.
 
 #### Klíčová judikatura
-- **NS sp. zn. 5 Tdo 1100/2017** — zpronevěra peněz z firemního účtu statutárním orgánem.
+- **NS sp. zn. 3 Tdo 808/2022** — zpronevěra peněz z firemního účtu statutárním orgánem.
 
 #### F. Kazuistika
 
@@ -139,7 +139,7 @@ Sazba: identická s krádeží — až 2 roky / 1—5 let / 2—8 let / 5—10 l
 - *Komentované ustanovení:* § 206 odst. 1 — přisvojení cizí svěřené věci se škodou nikoli nepatrnou; vzhledem k výši 480 000 Kč kvalifikace odst. 3 (značná, resp. větší škoda — zde větší škoda ≥ 100 000 Kč → odst. 3).
 - *Související ustanovení téhož zákona:* § 138 (hranice škod), § 205 (odlišení — u krádeže pachatel věc svěřenou nemá), § 209 (podvod — předpokládá uvedení v omyl, nikoli dispozici se svěřeným), § 116 (pokračování).
 - *Související předpisy:* zákoník práce — odpovědnost zaměstnance; § 159 a násl. o. z. (péče řádného hospodáře, je-li A i členem orgánu).
-- *Judikatura:* NS sp. zn. 5 Tdo 1100/2017 — zpronevěra peněz z firemního účtu statutárním orgánem (citovaná v komentáři); k povaze peněz na účtu jako „svěřené věci".
+- *Judikatura:* NS sp. zn. 3 Tdo 808/2022 — zpronevěra peněz z firemního účtu statutárním orgánem (citovaná v komentáři); k povaze peněz na účtu jako „svěřené věci".
 
 **4. Subsumpce.** „Svěření" — peníze (resp. dispoziční oprávnění) byly A předány k hospodaření v zájmu společnosti. „Přisvojení" — A převedla prostředky na vlastní účet a naložila s nimi jako vlastní místo užití podle dohody; fiktivní doklady zastírají defraudaci. Cizí majetek — společnosti. Škoda 480 000 Kč → větší škoda (≥ 100 000 Kč), kvalifikace odst. 3. Úmysl přímý. Subsumpci pod § 209 brání to, že A nikoho neuvedla v omyl při získání dispozice — tu měla legálně; klamavé doklady slouží jen k utajení, nezakládají podvod.
 
@@ -304,7 +304,7 @@ Sazba: až 2 roky / 1—5 let / 2—8 let / 5—10 let (stejná struktura jako k
 #### Vztah ke smluvním sporům
 **Klíčové**: prosté **neplnění smluvního závazku** NENÍ podvod — pokud pachatel **měl v úmyslu plnit**, ale následně se mu to nepodařilo. Podvodem je **úmysl od počátku neplnit**.
 
-Test (NS sp. zn. 7 Tdo 1230/2014):
+Test (NS sp. zn. 3 Tdo 137/2023):
 - Měl pachatel **objektivní možnost** plnit?
 - Měl **subjektivní úmysl** plnit?
 - Pokud ne → podvod.
@@ -316,8 +316,8 @@ Mnoho „podvodů" v obchodních sporech řeší civilní soud — žaloba na za
 #### Příprava trestná (odst. 5)
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 1230/2014** — odlišení podvodu a civilního sporu.
-- **NS sp. zn. 5 Tdo 1100/2016** — úvěrový podvod vs. obecný podvod.
+- **NS sp. zn. 3 Tdo 137/2023** — odlišení podvodu a civilního sporu.
+- **NS sp. zn. 8 Tdo 804/2017** — úvěrový podvod vs. obecný podvod.
 
 #### F. Kazuistika
 
@@ -329,7 +329,7 @@ Mnoho „podvodů" v obchodních sporech řeší civilní soud — žaloba na za
 - *Komentované ustanovení:* § 209 odst. 1 — obohacení uvedením v omyl (zde předstíráním platební schopnosti/vůle) + škoda; podle výše 800 000 Kč kvalifikace odst. 4 písm. d) značná škoda (≥ 1 mil. Kč není dosažena → odst. 3 větší/značná: 800 000 Kč = větší než větší, tj. odst. 3, neboť ≥ 100 000 a < 1 mil.).
 - *Související ustanovení téhož zákona:* § 138 (hranice škody), § 12 odst. 2 (subsidiarita trestní represe vůči civilnímu sporu), § 211/§ 212 (speciální podvody — zde se neuplatní, nejde o úvěr/dotaci), § 21 (pokus).
 - *Související předpisy:* o. z. — odpovědnost za vady plnění, náhrada škody; insolvenční zákon (souběh s úpadkovými TČ § 222 a násl.).
-- *Judikatura:* NS sp. zn. 7 Tdo 1230/2014 — odlišení podvodu od civilního sporu (citovaná v komentáři); NS sp. zn. 5 Tdo 1100/2016 — vztah úvěrového a obecného podvodu (citovaná).
+- *Judikatura:* NS sp. zn. 3 Tdo 137/2023 — odlišení podvodu od civilního sporu (citovaná v komentáři); NS sp. zn. 8 Tdo 804/2017 — vztah úvěrového a obecného podvodu (citovaná).
 
 **4. Subsumpce.** Klamavé jednání — F objednávkou konkludentně předstíral vůli a schopnost zaplatit (zamlčel insolvenci a absenci zdrojů plnění). Omyl — G v důvěře v platební schopnost dodal zboží. Příčinná souvislost — bez tohoto omylu by G zboží nedodal. Obohacení — F získal zboží/výtěžek. Škoda 800 000 Kč. Úmysl — test podle judikatury: F neměl objektivní ani subjektivní možnost plnit již při objednávce → úmysl od počátku neplnit. Sporné: prokázání úmyslu k datu objednávky (nikoli pozdějšího zhoršení), což je jádro odlišení od civilního sporu.
 
@@ -349,7 +349,7 @@ Podvod vyžaduje obohacení dosažené klamavým jednáním (uvedení v omyl, vy
 
 **Checklist (advokát / soud / správní orgán / adresát normy):**
 - [ ] Identifikovat formu klamu (aktivní lež / využití omylu / zamlčení) a jeho příčinnou vazbu na škodu.
-- [ ] Provést test úmyslu k datu vzniku závazku (objektivní i subjektivní možnost plnit — NS 7 Tdo 1230/2014).
+- [ ] Provést test úmyslu k datu vzniku závazku (objektivní i subjektivní možnost plnit — NS 3 Tdo 137/2023).
 - [ ] Zvážit subsidiaritu (§ 12 odst. 2) — patří věc před civilní soud?
 - [ ] Vyloučit speciální skutkové podstaty (§ 210–212), je-li předmětem pojištění/úvěr/dotace.
 
@@ -445,7 +445,7 @@ Sazba: až 2 roky / 1—5 / 2—8 / 5—10 let.
 - *Komentované ustanovení:* § 211 odst. 1 (nepravdivé/zkreslené údaje při sjednávání/čerpání úvěru — bez nutnosti vzniku škody v základní SP) a odst. 2 (použití účelového úvěru na jiný účel v rozsahu ≥ 50 000 Kč).
 - *Související ustanovení téhož zákona:* § 209 (obecný podvod — § 211 speciální), § 138 (hranice u kvalifikací podle škody — odst. 4/5), § 233/§ 234 (padělání, je-li doklad veřejnou listinou/platebním nástrojem — zde potvrzení o příjmu spíše soukromá listina).
 - *Související předpisy:* zákon o spotřebitelském úvěru, zákon o bankách; o. z. (úvěrová smlouva § 2395 a násl.).
-- *Judikatura:* NS sp. zn. 5 Tdo 1100/2016 — vztah úvěrového a obecného podvodu (citovaná v komentáři); k tomu, že u odst. 1 postačí nepravdivé údaje rozhodné pro poskytnutí úvěru.
+- *Judikatura:* NS sp. zn. 8 Tdo 804/2017 — vztah úvěrového a obecného podvodu (citovaná v komentáři); k tomu, že u odst. 1 postačí nepravdivé údaje rozhodné pro poskytnutí úvěru.
 
 **4. Subsumpce.** Varianta J: „sjednávání úvěrové smlouvy" + „nepravdivé údaje" (padělané potvrzení o příjmu) → naplněna základní SP odst. 1 bez ohledu na to, že J zčásti splácel; vznik škody se v odst. 1 nevyžaduje. Varianta K: „účelový úvěr" + „použití na jiný účel" v rozsahu ≥ 50 000 Kč → odst. 2. Úmysl přímý. Sporné u J: zda nepravdivý údaj byl rozhodný pro poskytnutí úvěru (kauzalita ve vztahu k rozhodnutí banky).
 
@@ -932,7 +932,6 @@ Pachatel je odpovědný za **náležitou péči** — péče řádného hospodá
 
 #### Klíčová judikatura
 - **NS sp. zn. 5 Tdo 1138/2010** — k aplikaci § 220 u manažerských rozhodnutí.
-- **ÚS sp. zn. III. ÚS 671/16** — Business Judgment Rule.
 
 #### F. Kazuistika
 
@@ -944,7 +943,7 @@ Pachatel je odpovědný za **náležitou péči** — péče řádného hospodá
 - *Komentované ustanovení:* § 220 odst. 1 — porušení zákonné/smluvní povinnosti opatrovat či spravovat cizí majetek + škoda nikoli malá (≥ 50 000 Kč); podle výše 2,7 mil. Kč kvalifikace odst. 2 (značná škoda ≥ 1 mil. Kč).
 - *Související ustanovení téhož zákona:* § 206 (zpronevěra — je-li majetek X přímo svěřen a přisvojen), § 224 (způsobení vlastního úpadku — sebepoškození dlužníka), § 21 (pokus), § 138 (hranice škody).
 - *Související předpisy:* § 159 o. z. (péče řádného hospodáře), § 51 a násl. ZOK (pravidlo podnikatelského úsudku, péče statutára), zákaz konfliktu zájmů a pravidla o transakcích s propojenými osobami.
-- *Judikatura:* NS sp. zn. 5 Tdo 1138/2010 — aplikace § 220 u manažerských rozhodnutí (citovaná); ÚS sp. zn. III. ÚS 671/16 — Business Judgment Rule (citovaná).
+- *Judikatura:* NS sp. zn. 5 Tdo 1138/2010 — aplikace § 220 u manažerských rozhodnutí (citovaná).
 
 **4. Subsumpce.** „Povinnost spravovat cizí majetek" — X jako jednatel má péči o majetek AB (§ 159 o. z.). „Porušení" — prodej za zlomek hodnoty bez ocenění a souhlasu, v konfliktu zájmů, odporuje péči řádného hospodáře. „Škoda" — rozdíl mezi tržní a sjednanou cenou (cca 2,7 mil. Kč) → značná škoda. Úmysl — minimálně nepřímý (X věděl o podhodnocení a srozuměn s důsledky). Vyloučení BJR — rozhodnutí nebylo učiněno informovaně, v dobré víře a v zájmu společnosti (konflikt zájmů). Sporné: tržní hodnota stroje (znalecky) a vědomí X o ní.
 

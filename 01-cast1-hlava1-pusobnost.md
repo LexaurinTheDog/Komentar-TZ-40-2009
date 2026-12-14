@@ -105,7 +105,7 @@ V praxi § 1 funguje jako vstupní filtr: dříve než se zkoumá vina, je nutn�
 1. Posoudit, zda je čin trestný podle obou zákonů.
 2. Pokud ano, určit konkrétní sankce, které by byly uloženy podle každého ze zákonů (s přihlédnutím ke všem polehčujícím a přitěžujícím okolnostem).
 3. Použít zákon, podle kterého vyjde **konkrétně mírnější výsledek**, **nikoli abstraktně** (např. abstraktní rozpětí 1—5 let může být v konkrétním případě méně příznivé než rozpětí 2—8 let, pokud podle prvního zákona spadá konkrétní jednání pod zostřující kvalifikovanou skutkovou podstatu).
-4. Zákony se aplikují jako celek — **nelze míchat** mírnější skutkovou podstatu z jednoho a mírnější sankci z druhého (princip „zákazu škatulkového výběru" — viz NS sp. zn. 5 Tdo 1264/2008).
+4. Zákony se aplikují jako celek — **nelze míchat** mírnější skutkovou podstatu z jednoho a mírnější sankci z druhého (princip „zákazu škatulkového výběru" — viz NS sp. zn. 8 Tdo 1430/2010).
 
 ### Změna zákona v průběhu páchání (odst. 2)
 Týká se zejména **pokračujících**, **hromadných** a **trvajících** trestných činů. Pokud k dokončení jednání došlo až po novelizaci, použije se nový zákon (i kdyby byl přísnější) — neboť pachatel se rozhodl pokračovat, aniž by své jednání přerušil. Pokud je však pozdější změna zákona ještě mírnější (odst. 3), použije se nejmírnější varianta.
@@ -122,9 +122,8 @@ To má dopad i na běh **promlčecích lhůt** (§ 34 TZ — počítá se od dok
 
 ### Klíčová judikatura
 - **NS sp. zn. Tpjn 301/2012** (stanovisko velkého senátu) — k aplikaci mírnějšího zákona po novele TZ.
-- **NS sp. zn. 5 Tdo 1264/2008** — zákaz „rozparcelovávání" zákonů (nelze kombinovat skutkovou podstatu jednoho a sankci jiného).
+- **NS sp. zn. 8 Tdo 1430/2010** — zákaz „rozparcelovávání" zákonů (nelze kombinovat skutkovou podstatu jednoho a sankci jiného).
 - **ÚS sp. zn. III. ÚS 1748/08** — ústavněprávní rozměr pravidla *lex mitior*.
-- **NS sp. zn. 6 Tdo 339/2020** — k pokračujícímu TČ a změně zákona v jeho průběhu.
 
 ### F. Kazuistika
 
@@ -136,7 +135,7 @@ To má dopad i na běh **promlčecích lhůt** (§ 34 TZ — počítá se od dok
 - *Komentované ustanovení:* § 2 odst. 1 TZ — trestnost se posuzuje podle zákona účinného v době činu; podle pozdějšího jen, je-li pro pachatele příznivější (*lex mitior*).
 - *Související ustanovení téhož zákona:* § 1 TZ (zákaz retroaktivity); § 3 TZ (druh trestu podle zákona účinného v době rozhodování); § 34 TZ (promlčení jako součást testu mírnosti).
 - *Související předpisy:* § 11 odst. 1 písm. b) TŘ (zastavení stíhání, není-li čin trestný); čl. 40 odst. 6 LZPS.
-- *Judikatura:* ÚS III. ÚS 1748/08 (test konkrétní mírnosti); NS 5 Tdo 1264/2008 (zákaz „škatulkového" míchání zákonů); NS Tpjn 301/2012 (stanovisko k aplikaci mírnějšího zákona po novele).
+- *Judikatura:* ÚS III. ÚS 1748/08 (test konkrétní mírnosti); NS 8 Tdo 1430/2010 (zákaz „škatulkového" míchání zákonů); NS Tpjn 301/2012 (stanovisko k aplikaci mírnějšího zákona po novele).
 
 **4. Subsumpce.** Čin je trestný podle obou zákonů (znak trestnosti splněn). Sporný je výběr příznivějšího zákona: nutno určit konkrétní sankci podle každého zákona jako celku. Snížená sazba nového zákona (1—5 let) hovoří ve prospěch jeho aplikace, avšak nově povinný peněžitý trest může konkrétní výsledek zhoršit. Rozhodující je celkové srovnání in concreto, nikoli izolované rozpětí.
 
@@ -147,7 +146,7 @@ To má dopad i na běh **promlčecích lhůt** (§ 34 TZ — počítá se od dok
 ### G. Protiargumenty a rizika
 
 - *Protiargument abstraktní mírnosti:* obhajoba může tvrdit, že nižší horní hranice nové sazby automaticky znamená příznivější zákon. Neutralizace: rozhodný je konkrétní výsledek in concreto včetně všech vedlejších trestů a ochranných opatření.
-- *Protiargument „výběru nejlepších částí":* pokušení zkombinovat mírnější skutkovou podstatu jednoho a mírnější sankci druhého zákona. Neutralizace: NS 5 Tdo 1264/2008 — zákony se užijí jako uzavřený celek.
+- *Protiargument „výběru nejlepších částí":* pokušení zkombinovat mírnější skutkovou podstatu jednoho a mírnější sankci druhého zákona. Neutralizace: NS 8 Tdo 1430/2010 — zákony se užijí jako uzavřený celek.
 - *Slabé místo:* výpočet konkrétní sankce podle „neúčinného" zákona je hypotetický a zatížený úvahou soudu; je vhodné jej co nejpřesněji odůvodnit, aby obstál v přezkumu.
 
 ### H. Praktický závěr
@@ -182,7 +181,6 @@ Konverze probíhá takto: pokud nový zákon stanoví jiný druh trestu pro tut�
 Pro **ochranná opatření** (ochranné léčení, zabezpečovací detence, zabrání věci, zabrání části majetku, ochranná výchova) platí **odlišné pravidlo** — rozhodne se podle zákona účinného v době rozhodování, **bez ohledu na to, jaký zákon platil v době činu**. Důvod: ochranná opatření **nejsou trestem**, jejich účelem není odplata, ale preventivní ochrana společnosti před nebezpečným pachatelem nebo nezbezpečnou věcí. Z hlediska čl. 7 EÚLP nejsou považována za „trest" v širokém smyslu (judikatura ESLP je však opatrná — viz věc M. proti Německu, č. 19359/04, kde zabezpečovací detence byla pojata jako trest).
 
 ### Klíčová judikatura
-- **ÚS sp. zn. III. ÚS 924/03** — k zabezpečovací detenci a § 3 odst. 2.
 - **ESLP věc M. proti Německu, č. 19359/04** — preventivní detence jako trest *de facto* a aplikace čl. 7 EÚLP.
 
 ### F. Kazuistika
@@ -195,7 +193,7 @@ Pro **ochranná opatření** (ochranné léčení, zabezpečovací detence, zabr
 - *Komentované ustanovení:* § 3 odst. 1 TZ (druh trestu jen ten, který připouští zákon účinný v době rozhodování); § 3 odst. 2 TZ (o ochranném opatření se rozhodne podle zákona účinného v době rozhodování).
 - *Související ustanovení téhož zákona:* § 2 odst. 1 TZ (trestnost a sazba podle zákona v době činu, s výjimkou mírnějšího); §§ 98 a 100 TZ (zabezpečovací detence jako ochranné opatření).
 - *Související předpisy:* čl. 7 EÚLP; čl. 39 LZPS.
-- *Judikatura:* ÚS III. ÚS 924/03 (zabezpečovací detence a § 3 odst. 2); nosný závěr ESLP M. proti Německu — preventivní detence může být *de facto* trestem podléhajícím čl. 7 EÚLP.
+- *Judikatura:* nosný závěr ESLP M. proti Německu — preventivní detence může být *de facto* trestem podléhajícím čl. 7 EÚLP.
 
 **4. Subsumpce.** Trest smrti: druh trestu, který zákon účinný v době rozhodování nepřipouští → podle § 3 odst. 1 jej uložit NELZE (zúžení katalogu trestů působí ve prospěch pachatele bez ohledu na § 2 odst. 1). Zabezpečovací detence: ochranné opatření → podle § 3 odst. 2 se rozhodne podle zákona účinného v době rozhodování, a to i tehdy, když ji zákon v době činu neznal, neboť nejde o trest, ale o preventivní ochranu společnosti.
 
@@ -251,8 +249,7 @@ Toto **dvojí kritérium** je důležité pro **kybernetické trestné činy**, 
 Zde se hodnotí pouze místní působnost; otázka, zda **jednání pachatele bylo dokončeno**, je řešena ve zvláštní části (zda jde o dokonaný TČ, pokus nebo přípravu — §§ 20—23 TZ).
 
 ### Klíčová judikatura
-- **NS sp. zn. 3 Tdo 1148/2017** — kybernetické útoky a místo spáchání.
-- **NS sp. zn. 11 Tdo 510/2014** — distribuce drog napříč hranicemi.
+- **NS sp. zn. 11 Tdo 1510/2015** — distribuce drog napříč hranicemi.
 
 ### F. Kazuistika
 
@@ -264,7 +261,7 @@ Zde se hodnotí pouze místní působnost; otázka, zda **jednání pachatele by
 - *Komentované ustanovení:* § 4 odst. 1 a 2 TZ — trestnost činu spáchaného na území ČR; čin je spáchán v ČR, jednal-li tu pachatel [písm. a)] nebo nastal-li (měl nastat) tu následek [písm. b)], byť zčásti.
 - *Související ustanovení téhož zákona:* § 4 odst. 3 a 4 TZ (místo účastenství); §§ 20—23 TZ (dokonání, pokus, příprava); skutkové podstaty zvláštní části (např. neoprávněný přístup k počítačovému systému).
 - *Související předpisy:* Úmluva o počítačové kriminalitě (Budapešťská úmluva); předpisy o mezinárodní justiční spolupráci (zák. č. 104/2013 Sb.).
-- *Judikatura:* NS 3 Tdo 1148/2017 (kybernetické útoky a místo spáchání); NS 11 Tdo 510/2014 (přeshraniční distribuce drog) — obojí citováno výše.
+- *Judikatura:* NS 11 Tdo 1510/2015 (přeshraniční distribuce drog) — citováno výše.
 
 **4. Subsumpce.** H.: jednání v cizině, ale následek (porušení/ohrožení chráněného zájmu) nastal v ČR → čin spáchán na území ČR podle § 4 odst. 2 písm. b), byť jednal v zahraničí. J.: jednal na území ČR (odeslání), byť následek měl nastat v cizině → čin spáchán v ČR podle § 4 odst. 2 písm. a). Postačuje, je-li alespoň jedna komponenta (jednání nebo následek), byť i jen zčásti, na území ČR.
 
@@ -362,7 +359,7 @@ Vraždu spáchanou na palubě letadla ČSA letícího nad Atlantikem soudí čes
 Pokud byl občan ČR za daný čin už pravomocně odsouzen v cizině, otevírá se otázka **ne bis in idem** — viz § 11 TZ a unijní pravidla (rámcové rozhodnutí 2008/675/SVV transponované do § 11 odst. 2 TZ).
 
 ### Klíčová judikatura
-- **NS sp. zn. 5 Tdo 850/2015** — k aplikaci § 6 na občana ČR, který v cizině spáchal hospodářský TČ ve prospěch zahraniční PO.
+- **NS sp. zn. 5 Tdo 834/2010** — k aplikaci § 6 (aktivní personalita) na občana ČR, který v cizině spáchal hospodářský TČ (porušení průmyslových práv).
 
 ### F. Kazuistika
 
@@ -374,7 +371,7 @@ Pokud byl občan ČR za daný čin už pravomocně odsouzen v cizině, otevírá
 - *Komentované ustanovení:* § 6 TZ — podle českého zákona se posuzuje i trestnost činu, který v cizině spáchal občan ČR nebo apatrida s povoleným trvalým pobytem v ČR (aktivní personalita).
 - *Související ustanovení téhož zákona:* § 11 TZ (účinky cizího rozsudku, *ne bis in idem*); § 7 TZ (ochrana a univerzalita); § 8 TZ (subsidiární univerzalita).
 - *Související předpisy:* zák. č. 186/2013 Sb. o státním občanství ČR; zák. č. 326/1999 Sb. o pobytu cizinců (apatridé); rámcové rozhodnutí 2008/675/SVV (zohlednění cizích odsouzení v EU).
-- *Judikatura:* NS 5 Tdo 850/2015 (citováno výše) — aplikace § 6 na občana ČR, jenž v cizině spáchal hospodářský TČ ve prospěch zahraniční PO.
+- *Judikatura:* NS 5 Tdo 834/2010 (citováno výše) — aplikace § 6 na občana ČR, jenž v cizině spáchal hospodářský TČ (porušení průmyslových práv).
 
 **4. Subsumpce.** G. je občanem ČR (znak splněn). Čin spáchal v cizině. Aktivní personalita podle § 6 zakládá jurisdikci ČR bez ohledu na to, kde a proti komu byl čin spáchán, a bez nutnosti žádosti cizího státu (na rozdíl od § 8). Protože G. dosud nebyl pro tentýž skutek pravomocně odsouzen, nestaví se *ne bis in idem*.
 
@@ -426,7 +423,6 @@ Univerzalitní princip vychází z **mezinárodněprávní povinnosti** (či mo�
 - **Mezinárodní úmluva o potlačování padělání peněz (1929)** — padělání měny.
 
 ### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 875/2017** — k aplikaci § 7 odst. 2 (TČ proti občanu ČR v cizině).
 - **NS sp. zn. 4 Tz 27/2008** — k zásadě univerzality při stíhání mučení.
 
 ### F. Kazuistika
@@ -439,7 +435,7 @@ Univerzalitní princip vychází z **mezinárodněprávní povinnosti** (či mo�
 - *Komentované ustanovení:* § 7 odst. 1 TZ (pravá univerzalita pro taxativně vyjmenované TČ — mj. mučení § 149, padělání peněz § 233, terorismus § 311, genocidium § 400, válečné zločiny) — bez podmínky oboustranné trestnosti; § 7 odst. 2 TZ (zásada ochrany — TČ proti občanu ČR, je-li trestný i v místě spáchání nebo místo nepodléhá žádné trestní pravomoci).
 - *Související ustanovení téhož zákona:* § 6 TZ (aktivní personalita); § 8 TZ (subsidiární univerzalita); § 9 TZ (mezinárodní smlouva); § 11 TZ.
 - *Související předpisy:* Úmluva OSN proti mučení (1984); Římský statut MTS; čl. 7 odst. 2 EÚLP.
-- *Judikatura:* NS 4 Tz 27/2008 (univerzalita při stíhání mučení); NS 7 Tdo 875/2017 (§ 7 odst. 2 — TČ proti občanu ČR v cizině) — obojí citováno výše.
+- *Judikatura:* NS 4 Tz 27/2008 (univerzalita při stíhání mučení) — citováno výše.
 
 **4. Subsumpce.** (a) Mučení je uvedeno ve výčtu § 7 odst. 1 → ČR jurisdikci má bez ohledu na občanství X, místo spáchání i oboustrannou trestnost; postačí, že jde o čin z taxativního katalogu. (b) Čin Y byl spáchán proti občanu ČR a je trestný i v místě spáchání → splněna podmínka § 7 odst. 2; jurisdikce ČR dána (alternativně by stačilo, že místo nepodléhá žádné trestní pravomoci).
 
@@ -609,7 +605,7 @@ Implementace **rámcového rozhodnutí Rady 2008/675/SVV** o zohledňování ods
 - Vystavení výpisu z **Rejstříku trestů** s rozšířením o cizí odsouzení v EU (ECRIS — Evropský informační systém Rejstříku trestů).
 
 ### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 1192/2017** — k aplikaci § 11 odst. 2 a započtení cizího odsouzení do recidivy.
+- **NS sp. zn. 4 Tdo 571/2025** — k aplikaci § 11 odst. 2 a započtení cizího odsouzení do recidivy.
 - **ESD věc Beshkov (C-171/16)** — zohledňování cizího rozsudku v jiných řízeních.
 
 ### F. Kazuistika
@@ -622,7 +618,7 @@ Implementace **rámcového rozhodnutí Rady 2008/675/SVV** o zohledňování ods
 - *Komentované ustanovení:* § 11 odst. 1 TZ (cizí trestní rozsudek nemá v ČR účinky, nestanoví-li zákon či mezinárodní smlouva jinak); § 11 odst. 2 TZ (na pravomocné odsouzení soudem jiného členského státu EU se hledí jako na odsouzení soudem ČR, byl-li čin trestný i podle práva ČR).
 - *Související ustanovení téhož zákona:* § 42 TZ (přitěžující okolnosti — recidiva); § 6 TZ (personalita); ustanovení o podmíněném odsouzení a propuštění.
 - *Související předpisy:* rámcové rozhodnutí 2008/675/SVV; zák. č. 104/2013 Sb. o MJS (převzetí výkonu, uznání rozsudku); zák. č. 269/1994 Sb. o Rejstříku trestů; ECRIS.
-- *Judikatura:* NS 8 Tdo 1192/2017 (§ 11 odst. 2 a započtení cizího odsouzení do recidivy); ESD C-171/16 Beshkov (zohledňování cizího rozsudku v jiných řízeních) — obojí citováno výše.
+- *Judikatura:* NS 4 Tdo 571/2025 (§ 11 odst. 2 a započtení cizího odsouzení do recidivy); ESD C-171/16 Beshkov (zohledňování cizího rozsudku v jiných řízeních) — obojí citováno výše.
 
 **4. Subsumpce.** Odsouzení soudem jiného členského státu EU + oboustranná trestnost (čin trestný i v ČR) → podle § 11 odst. 2 se na ně hledí jako na odsouzení soudem ČR; lze je zohlednit při recidivě (§ 42) i při podmínkách podmíněného odsouzení/propuštění. Mimounijní cizí rozsudek nemá podle § 11 odst. 1 v ČR účinky, nestanoví-li zákon nebo smlouva jinak; jeho výkon či uznání je možné jen v rámci MJS a příslušné smlouvy.
 

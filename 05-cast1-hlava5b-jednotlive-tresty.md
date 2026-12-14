@@ -471,7 +471,6 @@ Soud trest vyhoštění **neuloží**:
 
 #### Klíčová judikatura
 - **ESLP věc Boultif proti Švýcarsku** — kritéria proporcionality vyhoštění.
-- **NS sp. zn. 7 Tdo 1100/2018** — k aplikaci § 80 odst. 3 písm. c) (rodinné poměry).
 - **SDEU věc Tsakouridis** — vyhoštění občanů EU.
 
 #### F. Kazuistika
@@ -484,7 +483,7 @@ Soud trest vyhoštění **neuloží**:
 - *Komentované ustanovení:* § 80 odst. 1 (podmínky uložení, jen vůči osobě, která není občanem ČR), odst. 2 (1—10 let nebo na dobu neurčitou), odst. 3 písm. a)—g) (sedm „kotev" vylučujících vyhoštění, zejm. písm. c) rodinný život, písm. d) non-refoulement, písm. e) rezident).
 - *Související ustanovení téhož zákona:* § 173 (loupež), § 89 a násl. (řízení o výkonu trestu).
 - *Související předpisy:* zákon č. 326/1999 Sb., o pobytu cizinců; zákon č. 325/1999 Sb., o azylu; čl. 8 EÚLP a čl. 10 LZPS (soukromý a rodinný život); čl. 3 EÚLP (zákaz mučení — non-refoulement).
-- *Judikatura:* ESLP věc Boultif proti Švýcarsku (kritéria proporcionality vyhoštění — délka pobytu, rodinné vazby, závažnost činu, vazby na zemi původu); NS sp. zn. 7 Tdo 1100/2018 (k aplikaci § 80 odst. 3 písm. c — rodinné poměry); SDEU věc Tsakouridis (vyhoštění občanů EU). Tyto citace pocházejí z komentáře k tomuto ustanovení.
+- *Judikatura:* ESLP věc Boultif proti Švýcarsku (kritéria proporcionality vyhoštění — délka pobytu, rodinné vazby, závažnost činu, vazby na zemi původu); SDEU věc Tsakouridis (vyhoštění občanů EU). Tyto citace pocházejí z komentáře k tomuto ustanovení.
 
 **4. Subsumpce.** Osoba není občanem ČR — podmínka odst. 1 splněna. Závažný úmyslný TČ (loupež) — vyžaduje to bezpečnost lidí a majetku. Avšak písm. c): silné rodinné vazby (manželka-občanka, nezletilé děti, desetiletý pobyt) zakládají nepřiměřený zásah do rodinného života; písm. e): postavení dlouhodobě pobývajícího rezidenta vyžaduje vážné důvody ohrožení veřejného pořádku. Soud musí poměřit závažnost činu proti intenzitě rodinných vazeb (Boultifova kritéria).
 
@@ -495,7 +494,7 @@ Soud trest vyhoštění **neuloží**:
 #### G. Protiargumenty a rizika
 
 - Protiargument: „Závažnost loupeže převažuje, vyhoštění je namístě." Neutralizace: u rezidentů a osob se silnými rodinnými vazbami je nutný test proporcionality (Boultif); samotná závažnost činu nestačí, není-li dán vážný/naléhavý důvod podle písm. e)/f).
-- Protiargument: „Rodina může pachatele následovat do země původu." Neutralizace: judikatura (NS 7 Tdo 1100/2018, ESLP) zohledňuje reálnou možnost rodinného života jinde; u dětí integrovaných v ČR a manželky-občanky ČR to zpravidla nelze rozumně požadovat.
+- Protiargument: „Rodina může pachatele následovat do země původu." Neutralizace: judikatura ESLP zohledňuje reálnou možnost rodinného života jinde; u dětí integrovaných v ČR a manželky-občanky ČR to zpravidla nelze rozumně požadovat.
 - Slabé místo: skutkové zjištění intenzity rodinných vazeb a rizik v zemi původu vyžaduje pečlivé dokazování; non-refoulement (písm. d) je absolutní překážkou, kterou nelze poměřovat.
 
 #### H. Praktický závěr

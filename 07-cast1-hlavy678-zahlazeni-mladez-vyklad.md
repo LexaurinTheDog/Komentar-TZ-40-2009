@@ -783,7 +783,7 @@ Zbraní se rozumí **„cokoli, čím je možno učinit útok proti tělu důraz
 - Nůž, sekera, baseballová pálka, kámen, řetěz.
 - Pes (záměrně k útoku použitý).
 - Lahev (rozbitá pro útok).
-- Auto (jako zbraň útoku — viz NS sp. zn. 7 Tdo 956/2007).
+- Auto (jako zbraň útoku — viz NS sp. zn. 3 Tdo 315/2023).
 
 #### Důsledky
 „Se zbraní" je kvalifikační znak u mnoha TČ:
@@ -802,18 +802,18 @@ Zbraní se rozumí **„cokoli, čím je možno učinit útok proti tělu důraz
 - *Komentované ustanovení:* § 118 — TČ spáchán se zbraní, užije-li pachatel zbraně k útoku/překonání/zamezení odporu, nebo ji k tomu účelu má u sebe; široký pojem zbraně.
 - *Související ustanovení téhož zákona:* § 173 odst. 2 (loupež se zbraní); § 175 odst. 2 (vydírání se zbraní); § 145 odst. 2 (těžké ublížení se zbraní); § 358 odst. 2 (výtržnictví se zbraní); § 205 (krádež) a § 121 (vloupání) jako základ.
 - *Související předpisy:* zákon o zbraních (pro odlišení zbraní v technickém smyslu); pro pojem § 118 však postačí „cokoli, čím lze učinit útok proti tělu důraznějším".
-- *Judikatura:* NS 7 Tdo 956/2007 — i automobil může být zbraní; ustálené, že znak „se zbraní" je naplněn i pouhým držením předmětu způsobilého zesílit útok, je-li u sebe nošen k uvedenému účelu.
+- *Judikatura:* NS 3 Tdo 315/2023 — i automobil může být zbraní; ustálené, že znak „se zbraní" je naplněn i pouhým držením předmětu způsobilého zesílit útok, je-li u sebe nošen k uvedenému účelu.
 
 **4. Subsumpce.** Nůž je zbraní v širokém smyslu (předmět způsobilý zesílit útok proti tělu). (Varianta nošení) B měl nůž u sebe k účelu překonání/zamezení odporu → naplněn znak „se zbraní" i bez fyzického užití. (Varianta ohrožení ostrahy) B zbraně užil k zamezení zadržení → znak rovněž naplněn. Sporné u první varianty je prokázání účelu nošení (subjektivní vztah k zamýšlenému použití).
 
 **5. Řešení.** V obou variantách je naplněn kvalifikační znak „se zbraní"; aktivuje se kvalifikovaná sazba příslušného TČ. Procesně je klíčové prokázat účel, k němuž pachatel zbraň měl u sebe (nikoli jen náhodné nošení), a způsobilost předmětu zesílit útok. Riziko: pokud pachatel věrohodně doloží, že nůž nosil k jinému (běžnému) účelu bez vztahu k činu, znak „se zbraní" nemusí být naplněn.
 
-**6. Varianty.** (a) Kdyby B nosil v kapse běžný kapesní nůž jako nářadí bez jakéhokoli vztahu k případnému odporu, chyběl by účel a znak „se zbraní" by nebyl naplněn. (b) Kdyby B k zesílení útoku použil automobil (najetí), šlo by podle NS 7 Tdo 956/2007 rovněž o zbraň ve smyslu § 118.
+**6. Varianty.** (a) Kdyby B nosil v kapse běžný kapesní nůž jako nářadí bez jakéhokoli vztahu k případnému odporu, chyběl by účel a znak „se zbraní" by nebyl naplněn. (b) Kdyby B k zesílení útoku použil automobil (najetí), šlo by podle NS 3 Tdo 315/2023 rovněž o zbraň ve smyslu § 118.
 
 #### G. Protiargumenty a rizika
 
 - *Námitka, že zbraň nebyla použita.* Neutralizace: § 118 výslovně postačuje s držením zbraně u sebe k uvedenému účelu; fyzické užití není podmínkou.
-- *Námitka, že nůž není „zbraň".* Neutralizace: pojem je široký — zbraní je cokoli, čím lze útok proti tělu zesílit (NS 7 Tdo 956/2007 k automobilu).
+- *Námitka, že nůž není „zbraň".* Neutralizace: pojem je široký — zbraní je cokoli, čím lze útok proti tělu zesílit (NS 3 Tdo 315/2023 k automobilu).
 - Slabé místo: těžiště leží na prokázání účelu nošení; bez něj hrozí, že půjde jen o náhodné držení předmětu bez kvalifikačního významu.
 
 #### H. Praktický závěr

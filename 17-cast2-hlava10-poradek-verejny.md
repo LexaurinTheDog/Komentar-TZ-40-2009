@@ -297,7 +297,6 @@ Sazba: **1—5 let** + zákaz činnosti.
 - **Politici** v exekutivních funkcích.
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 1100/2018** — kritéria pro § 329 vs. pouhé pochybení.
 - **ÚS sp. zn. III. ÚS 1748/08** — meze § 329 vůči ochraně rozhodovací nezávislosti.
 
 #### F. Kazuistika
@@ -310,7 +309,7 @@ Sazba: **1—5 let** + zákaz činnosti.
 - *Komentované ustanovení:* § 329 odst. 1 písm. a) — výkon pravomoci v rozporu se zákonem v úmyslu opatřit sobě/jinému neoprávněný prospěch; kvalifikace dle odst. 2 (značný prospěch) a odst. 3 (velký rozsah).
 - *Související ustanovení téhož zákona:* § 220 (porušení povinnosti při správě cizího majetku — častý souběh), § 256 (zjednání výhody při zadání veřejné zakázky), § 331 (přijetí úplatku — kdyby vedoucí dostal provizi), § 127 (úřední osoba).
 - *Související předpisy:* zákon o zadávání veřejných zakázek (č. 134/2016 Sb.), zákon o obcích (č. 128/2000 Sb.) — povinnost hospodárnosti, zákon o střetu zájmů (č. 159/2006 Sb.).
-- *Judikatura:* **NS 7 Tdo 1100/2018** — kritéria odlišení § 329 od pouhého pochybení (vědomé a svévolné vybočení z pravomoci); **ÚS III. ÚS 1748/08** — meze § 329 vůči rozhodovací nezávislosti; pro úředníky platí, že trestné je svévolné porušení jasné povinnosti, nikoli sporný výklad.
+- *Judikatura:* **ÚS III. ÚS 1748/08** — meze § 329 vůči rozhodovací nezávislosti; pro úředníky platí, že trestné je svévolné porušení jasné povinnosti, nikoli sporný výklad.
 
 **4. Subsumpce.** Úřední osoba = vedoucí odboru. Výkon pravomoci v rozporu se zákonem = obejití zadávacího řízení a předražení. Úmysl opatřit jinému neoprávněný prospěch = zvýhodnění švagrovy firmy o 4 mil. Kč. Škoda velkého rozsahu (nad 10 mil. Kč) zde není dosažena, ale značný prospěch (statisíce/miliony) zakládá kvalifikaci odst. 2. Sporné: zda šlo o vědomou svévoli, či omluvitelné pochybení — rozhoduje skrytá vazba na švagra a obejití pravidel.
 

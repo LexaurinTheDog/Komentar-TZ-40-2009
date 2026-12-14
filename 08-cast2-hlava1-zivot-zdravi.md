@@ -67,7 +67,7 @@ Klíčové rozhodnutí: NS sp. zn. 7 Tdo 425/2014 — kritéria pro odlišení.
 **Klíčová judikatura:**
 - NS sp. zn. Tpjn 301/2002 — k rozlišení dolus eventualis a vědomá nedbalost.
 - NS sp. zn. 7 Tdo 425/2014 — vražda × těžké ublížení s nedbalostně způsobenou smrtí.
-- NS sp. zn. 8 Tdo 1075/2013 — premeditace u § 140 odst. 2.
+- NS sp. zn. 3 Tdo 193/2013 — premeditace u § 140 odst. 2.
 
 #### F. Kazuistika
 
@@ -79,7 +79,7 @@ Klíčové rozhodnutí: NS sp. zn. 7 Tdo 425/2014 — kritéria pro odlišení.
 - *Komentované ustanovení:* § 140 — kdo jiného úmyslně usmrtí; odst. 2 zostřuje za rozmysl/předchozí uvážení, odst. 3 za kvalifikované okolnosti.
 - *Související ustanovení téhož zákona:* § 15 (úmysl, vč. nepřímého), § 13 odst. 2 (k TČ je třeba úmyslného zavinění), § 141 (zabití v silném rozrušení / po zavrženíhodném jednání oběti), § 145 odst. 3 (těžké ublížení s nedbalostní smrtí), § 21 (pokus), § 20 + § 140 odst. 4 (trestnost přípravy), § 54 odst. 3 (výjimečný trest jen za odst. 3).
 - *Související předpisy:* tr. řád (č. 141/1961 Sb.) — dokazování, znalecké posudky; zákon o znalcích.
-- *Judikatura:* NS sp. zn. Tpjn 301/2002 (rozlišení dolus eventualis vs. vědomá nedbalost), NS sp. zn. 7 Tdo 425/2014 (vražda × § 145 odst. 3), NS sp. zn. 8 Tdo 1075/2013 (premeditace). Nosný závěr: o nepřímém úmyslu usmrtit svědčí bodnutí značnou silou nožem do míst, kde jsou uloženy životně důležité orgány.
+- *Judikatura:* NS sp. zn. Tpjn 301/2002 (rozlišení dolus eventualis vs. vědomá nedbalost), NS sp. zn. 7 Tdo 425/2014 (vražda × § 145 odst. 3), NS sp. zn. 3 Tdo 193/2013 (premeditace). Nosný závěr: o nepřímém úmyslu usmrtit svědčí bodnutí značnou silou nožem do míst, kde jsou uloženy životně důležité orgány.
 
 **4. Subsumpce.** Znak „jiného" — P. je jiná osoba. Znak „usmrtí" — nastala smrt, příčinná souvislost s bodnutím je dána (pitva). Sporný je znak zavinění: bodnutí nožem značnou silou do hrudníku v oblasti srdce zpravidla zakládá nejméně srozumění se smrtelným následkem (dolus eventualis) → § 140 odst. 1. Rozmysl/předchozí uvážení (odst. 2) zde chybí — útok vzešel z náhlé hádky. Kvalifikační okolnosti odst. 3 nejsou patrné.
 
@@ -135,7 +135,7 @@ Zabití je **mírnější forma vraždy** — pachatel jednal **úmyslně**, ale
   - b) Na těhotné ženě.
   - c) Na dítěti mladším 15 let.
 
-#### Klíčové rozhodnutí: NS sp. zn. 8 Tdo 575/2014 — kdy je „silné rozrušení" dostatečné pro kvalifikaci jako zabití místo vraždy.
+#### Klíčové rozhodnutí: NS sp. zn. 4 Tdo 1743/2016 — kdy je „silné rozrušení" dostatečné pro kvalifikaci jako zabití místo vraždy.
 
 #### F. Kazuistika
 
@@ -147,7 +147,7 @@ Zabití je **mírnější forma vraždy** — pachatel jednal **úmyslně**, ale
 - *Komentované ustanovení:* § 141 — úmyslné usmrcení v silném rozrušení ze strachu, úleku, zmatku nebo jiného omluvitelného hnutí mysli anebo v důsledku předchozího zavrženíhodného jednání poškozeného (3—10 let; kvalifikace 5—15 let).
 - *Související ustanovení téhož zákona:* § 140 (vražda jako základní typ), § 15 (úmysl), § 29 (nutná obrana), § 41 písm. g) (polehčující — spáchání pod vlivem tíživých osobních poměrů), § 122 odst. 2 (těžká újma — pro odlišení).
 - *Související předpisy:* zákon o obětech trestných činů (č. 45/2013 Sb.); tr. řád — znalecké dokazování.
-- *Judikatura:* ÚS IV.ÚS 3410/10 (silné rozrušení musí navazovat na vnější podněty mimořádné intenzity; mezi zavrženíhodným jednáním a usmrcením musí být zřejmá příčinná souvislost a přiměřený poměr k hodnotě života); NS sp. zn. 8 Tdo 575/2014 (kdy silné rozrušení postačuje pro zabití místo vraždy).
+- *Judikatura:* ÚS IV.ÚS 3410/10 (silné rozrušení musí navazovat na vnější podněty mimořádné intenzity; mezi zavrženíhodným jednáním a usmrcením musí být zřejmá příčinná souvislost a přiměřený poměr k hodnotě života); NS sp. zn. 4 Tdo 1743/2016 (kdy silné rozrušení postačuje pro zabití místo vraždy).
 
 **4. Subsumpce.** Znak „úmyslně usmrtí" — naplněn. Privilegující prvek: dlouhodobé týrání a bezprostřední škrcení představují závažné zavrženíhodné jednání poškozeného; stav M. po napadení může dosahovat silného rozrušení ze strachu/úleku. Sporné: zda v okamžiku činu trval bezprostřední útok (pak § 29), nebo již pominul (D. spal) — pak nejde o nutnou obranu, ale typicky o zabití podle § 141.
 

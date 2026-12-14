@@ -99,7 +99,6 @@ Limit „**ponížení lidské důstojnosti**" je relevantní pro:
 #### Klíčová judikatura
 - **ESLP věc Kudla proti Polsku** — důstojné podmínky výkonu trestu.
 - **ESLP věc Mursic proti Chorvatsku** — minimální plocha cely (cca 3 m²) jako kritérium.
-- **ÚS sp. zn. III. ÚS 1671/14** — podmínky výkonu trestu v ČR.
 
 #### F. Kazuistika
 
@@ -111,7 +110,7 @@ Limit „**ponížení lidské důstojnosti**" je relevantní pro:
 - *Komentované ustanovení:* § 37 odst. 2 — zákaz krutých a nepřiměřených sankcí, zákaz ponížení lidské důstojnosti výkonem trestu (princip humanity); odst. 1 — zákonnost sankcí.
 - *Související ustanovení téhož zákona:* § 36 (vymezení sankcí), § 52 a § 98 (katalogy), § 66 odst. 3 (ochrana majetkového minima u propadnutí majetku).
 - *Související předpisy:* čl. 7 odst. 2 a čl. 10 LZPS, čl. 3 EÚLP, zák. č. 169/1999 Sb. o výkonu trestu OS.
-- *Judikatura:* ESLP Kudła proti Polsku (důstojné podmínky), ESLP Muršić proti Chorvatsku (minimální plocha cely cca 3 m² jako kritérium), ÚS III. ÚS 1671/14 (podmínky výkonu trestu v ČR).
+- *Judikatura:* ESLP Kudła proti Polsku (důstojné podmínky), ESLP Muršić proti Chorvatsku (minimální plocha cely cca 3 m² jako kritérium).
 
 **4. Subsumpce.** Plocha pod 3 m² na osobu zakládá podle Muršić **silnou domněnku** porušení čl. 3 EÚLP; znaky „ponížení lidské důstojnosti" jsou naplněny kombinací přeplněnosti, nedostatku pohybu a hygieny. Sporné může být, zda šlo o přechodný stav (pak domněnku lze vyvrátit kompenzačními faktory).
 
@@ -166,7 +165,6 @@ Novější doplněk — soud musí přihlédnout k zájmům **obětí TČ**. Kon
 
 #### Klíčová judikatura
 - **ÚS sp. zn. III. ÚS 1748/08** — přiměřenost trestu jako ústavní požadavek.
-- **NS sp. zn. 7 Tdo 1100/2019** — zohlednění poměrů pachatele při výběru druhu trestu.
 
 #### F. Kazuistika
 
@@ -178,7 +176,7 @@ Novější doplněk — soud musí přihlédnout k zájmům **obětí TČ**. Kon
 - *Komentované ustanovení:* § 38 — tři dimenze přiměřenosti: k povaze a závažnosti TČ (odst. 1), k poměrům pachatele (odst. 1), princip minimální dostatečné sankce (odst. 2) a zájmy poškozeného (odst. 3).
 - *Související ustanovení téhož zákona:* § 12 odst. 2 (subsidiarita trestní represe), § 39 (stanovení druhu a výměry), § 68 (denní sazby peněžitého trestu — vázanost na majetkové poměry), § 41 (polehčující — náhrada škody).
 - *Související předpisy:* zák. č. 45/2013 Sb. o obětech (prohlášení o dopadu TČ), § 43 a násl. TŘ (adhezní řízení).
-- *Judikatura:* ÚS III. ÚS 2731/14 (proporcionalita zásahů do postavení obětí, § 38 odst. 3), ÚS III. ÚS 1748/08 (přiměřenost jako ústavní požadavek), NS 7 Tdo 1100/2019 (zohlednění poměrů pachatele).
+- *Judikatura:* ÚS III. ÚS 2731/14 (proporcionalita zásahů do postavení obětí, § 38 odst. 3), ÚS III. ÚS 1748/08 (přiměřenost jako ústavní požadavek).
 
 **4. Subsumpce.** Povaha činu (majetkový přečin nižší škody) je v dolním pásmu závažnosti. Poměry pachatele (nemajetnost, vyživovací povinnost) činí vysoký peněžitý trest **nedobytným**, tedy nepřiměřeným podle § 68. Polehčuje částečná náhrada škody (§ 41). Princip minimální dostatečné sankce (odst. 2) vyžaduje volbu mírnější účinné sankce.
 

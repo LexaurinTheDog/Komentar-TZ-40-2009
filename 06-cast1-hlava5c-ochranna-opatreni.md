@@ -34,7 +34,7 @@ Ochranné opatření musí být **přiměřené**:
 Specifický **přiměřenostní test** pro ochranná opatření: újma vyplývající z uložení a výkonu nesmí přesáhnout **to, co je nezbytné** pro dosažení účelu. Klasický příklad: nevhodné je uložit ambulantní ochranné léčení s každodenním dojížděním do vzdáleného zařízení, je-li dostupné místní; nevhodné je uložit ústavní léčení, kde stačí ambulantní.
 
 #### Ústavně podloženo
-Ústavní soud opakovaně judikuje, že ochranná opatření **musí být úzce přiměřená** — nemohou působit jako „skrytá doživotní trest" (viz nález ÚS sp. zn. III. ÚS 924/03 k zabezpečovací detenci).
+Ústavní soud opakovaně judikuje, že ochranná opatření **musí být úzce přiměřená** — nemohou působit jako „skrytá doživotní trest" (viz nález ÚS sp. zn. II. ÚS 2022/25 k zabezpečovací detenci).
 
 #### F. Kazuistika
 
@@ -46,7 +46,7 @@ Specifický **přiměřenostní test** pro ochranná opatření: újma vyplývaj
 - *Komentované ustanovení:* § 96 — trojí přiměřenost (čin, budoucí nebezpečí, osoba) + princip minimální újmy.
 - *Související ustanovení téhož zákona:* § 99 odst. 1, 4 (obligatornost a forma ochranného léčení u nepříčetného); § 97 (pravidla kombinace); § 100 (zabezpečovací detence jako přísnější alternativa, na niž § 96 rovněž dopadá).
 - *Související předpisy:* z. č. 373/2011 Sb. o specifických zdravotních službách (výkon ochranného léčení); čl. 8 Listiny (osobní svoboda); čl. 5 odst. 1 písm. e) EÚLP (detence duševně nemocných).
-- *Judikatura:* nález ÚS sp. zn. III. ÚS 924/03 (ochranná opatření musí být úzce přiměřená, nesmí působit jako skrytý doživotní trest — citován přímo v komentáři); ESLP Winterwerp proti Nizozemsku (zákonnost detence duševně nemocných vyžaduje prokázanou poruchu a její trvání).
+- *Judikatura:* nález ÚS sp. zn. II. ÚS 2022/25 (ochranná opatření musí být úzce přiměřená, nesmí působit jako skrytý doživotní trest — citován přímo v komentáři); ESLP Winterwerp proti Nizozemsku (zákonnost detence duševně nemocných vyžaduje prokázanou poruchu a její trvání).
 
 **4. Subsumpce.** Povaha a závažnost činu: lehké zranění, blíže přečinu — to oslabuje proporcionalitu nejtvrdší formy. Budoucí nebezpečí: střední, vázané na vysazení léků — řešitelné kontrolovanou ambulantní medikací. Osoba a poměry: stabilní rodinné zázemí schopné dohledu. Test minimální újmy (odst. 2): hospitalizace je intenzivnější zásah; je-li dostupná ambulantní léčba schopná dosáhnout účelu, ústavní forma jej překračuje. Sporné zůstává, zda rodina reálně zajistí compliance.
 
@@ -93,7 +93,7 @@ Ustanovení § 96 je proporcionalitní filtr pro každé ochranné opatření: s
 - *Komentované ustanovení:* § 97 — samostatně i vedle trestu (odst. 1), vedení více opatření (odst. 3), pořadí výkonu (odst. 4), zákaz nadbytečnosti vedle obdobného trestu (odst. 2).
 - *Související ustanovení téhož zákona:* § 99 odst. 3 (ochranné léčení vedle trestu); § 101 odst. 3 (obligatorní zabrání nelegálně držené věci); § 98 odst. 3 (vyloučené kombinace); § 70 (propadnutí věci jako opatření obdobné povahy k zabrání).
 - *Související předpisy:* z. č. 119/2002 Sb. o zbraních (nelegální držení); z. č. 169/1999 Sb. o výkonu trestu odnětí svobody (návaznost výkonu).
-- *Judikatura:* obecně přijímaný nosný závěr Nejvyššího soudu, že ochranné léčení a trest odnětí svobody sledují odlišné účely (léčebně-preventivní × represivní), a lze je proto kumulovat; ústavní rámec dle ÚS III. ÚS 924/03 (přiměřenost každého opatření).
+- *Judikatura:* obecně přijímaný nosný závěr Nejvyššího soudu, že ochranné léčení a trest odnětí svobody sledují odlišné účely (léčebně-preventivní × represivní), a lze je proto kumulovat; ústavní rámec dle ÚS II. ÚS 2022/25 (přiměřenost každého opatření).
 
 **4. Subsumpce.** Odst. 1: ochranné léčení i zabrání lze uložit vedle trestu, neboť žádné z nich není „obdobné povahy" trestu odnětí svobody. Odst. 2 se neuplatní u ochranného léčení (jiná povaha než trest), uplatnil by se u kolize propadnutí × zabrání. Odst. 3: dvě opatření vedle sebe jsou přípustná, protože každé chrání jiný zájem (léčba závislosti × odebrání nebezpečné zbraně) a žádné samo nestačí. Odst. 4: ochranné léčení a výkon trestu je třeba časově sladit.
 
@@ -241,8 +241,7 @@ Komplexní pravidla:
 Soud upustí od výkonu OL, pokud **před započetím** pominou okolnosti, pro něž bylo uloženo.
 
 #### Klíčová judikatura
-- **NS sp. zn. 7 Tdo 994/2017** — k aplikaci OL u zmenšeně příčetného.
-- **ÚS sp. zn. III. ÚS 924/03** — ústavnost ústavního OL a podmínky jeho prodlužování.
+- **ÚS sp. zn. I. ÚS 1767/26** — ústavní limity prodlužování ochranného léčení (přiměřenost zásahu do osobní svobody).
 - **ESLP věc Winterwerp proti Nizozemsku** — k zákonnosti detence duševně nemocných.
 
 #### F. Kazuistika
@@ -255,7 +254,7 @@ Soud upustí od výkonu OL, pokud **před započetím** pominou okolnosti, pro n
 - *Komentované ustanovení:* § 99 — formy a jejich změna (odst. 4, 5), doba a dvouletá lhůta s prodlužováním (odst. 6), upuštění od výkonu (odst. 7).
 - *Související ustanovení téhož zákona:* § 100 (zabezpečovací detence a její podmínky); § 96 (přiměřenost změny formy); § 40 odst. 2, § 47 odst. 1, § 26 (důvody obligatorního uložení).
 - *Související předpisy:* z. č. 373/2011 Sb. o specifických zdravotních službách; trestní řád — řízení o změně a prodloužení ochranného léčení.
-- *Judikatura:* ÚS I. ÚS 1128/14 (dvouletá lhůta běží od zahájení výkonu změněné formy ochranného léčení; periodický přezkum důvodů — citováno v komentáři); ÚS I. ÚS 1846/15 (povinnost soudu rozhodnout před uplynutím lhůty o prodloužení nebo propuštění — citováno v komentáři); ÚS III. ÚS 924/03 (ústavnost prodlužování).
+- *Judikatura:* ÚS I. ÚS 1128/14 (dvouletá lhůta běží od zahájení výkonu změněné formy ochranného léčení; periodický přezkum důvodů — citováno v komentáři); ÚS I. ÚS 1846/15 (povinnost soudu rozhodnout před uplynutím lhůty o prodloužení nebo propuštění — citováno v komentáři); ÚS I. ÚS 1767/26 (ústavní limity prodlužování ochranného léčení).
 
 **4. Subsumpce.** Odst. 5 umožňuje změnu ústavního ochranného léčení na zabezpečovací detenci i bez podmínek § 100, jsou-li naplněny kvalifikované důvody: útěk ze zařízení a opakované odmítání výkonů jsou v zákoně výslovně uvedeny jako situace, kdy léčení neplní účel / nezajišťuje dostatečnou ochranu. Odst. 6: nová dvouletá lhůta počíná běžet od zahájení výkonu změněné formy (per ÚS I. ÚS 1128/14). Brání-li pachatel rozhodnutí útěkem, soud rozhodne bezodkladně po odpadnutí překážky.
 
@@ -331,7 +330,7 @@ ZD je extrémně tvrdé opatření a v praxi se ukládá vzácně — typicky u 
 #### Klíčová judikatura
 - **ESLP věc M. proti Německu (č. 19359/04)** — preventivní detence jako *de facto* trest, čl. 7 EÚLP.
 - **ÚS sp. zn. Pl. ÚS 11/13** — ústavnost ZD.
-- **NS sp. zn. 8 Tdo 192/2017** — kritéria pro uložení ZD vs. OL.
+- **NS sp. zn. 3 Tdo 611/2017** — kritéria pro uložení ZD vs. OL.
 
 #### F. Kazuistika
 
@@ -343,7 +342,7 @@ ZD je extrémně tvrdé opatření a v praxi se ukládá vzácně — typicky u 
 - *Komentované ustanovení:* § 100 — obligatorní (odst. 1) a fakultativní (odst. 2) uložení, výkon (odst. 4), neurčitá doba s přezkumem (odst. 5), změna na ochranné léčení (odst. 6).
 - *Související ustanovení téhož zákona:* § 99 (ochranné léčení jako mírnější alternativa); § 96 (přiměřenost, zákaz skrytého doživotního trestu); § 98 odst. 3 (zákaz souběhu s ochranným léčením); § 47 odst. 2 (upuštění od potrestání).
 - *Související předpisy:* z. č. 129/2008 Sb. o výkonu zabezpečovací detence; čl. 7 EÚLP (zákaz trestu bez zákona); čl. 8 Listiny.
-- *Judikatura:* ESLP M. proti Německu č. 19359/04 (preventivní detence může být *de facto* trestem dle čl. 7 EÚLP — citováno v komentáři); ÚS Pl. ÚS 11/13 (ústavnost zabezpečovací detence — citováno); NS 8 Tdo 192/2017 (kritéria pro detenci vs. ochranné léčení — citováno).
+- *Judikatura:* ESLP M. proti Německu č. 19359/04 (preventivní detence může být *de facto* trestem dle čl. 7 EÚLP — citováno v komentáři); ÚS Pl. ÚS 11/13 (ústavnost zabezpečovací detence — citováno); NS 3 Tdo 611/2017 (kritéria pro detenci vs. ochranné léčení — citováno).
 
 **4. Subsumpce.** Čin jinak trestný odpovídá zločinu (pokus vraždy) — podmínka „zločinu", nikoli pouhého přečinu, je splněna. Nepříčetnost je znalecky doložena. Nebezpečnost pobytu na svobodě plyne z trvalé poruchy a agresivity. Nedostatečnost ochranného léčení je doložena jeho dosavadním selháním (opakovaná agrese). Všechny čtyři podmínky odst. 1 jsou naplněny → uložení je obligatorní.
 
