@@ -91,7 +91,7 @@ Trestat lze jen toho, kdo se TČ sám dopustil (pachatel, spolupachatel) nebo se
 Tresty nesmějí být nelidské či kruté (čl. 7 odst. 2 LZPS, § 37 odst. 2 TZ). Druh a výměra trestu musí odpovídat povaze a závažnosti TČ a poměrům pachatele (§§ 38, 39 TZ — obecné zásady ukládání trestů). Smyslem trestu je ochrana společnosti, individuální i generální prevence, výchovné působení (resocializace), a teprve sekundárně i odplata.
 
 ### 4.6 Zásada *ne bis in idem*
-Za týž skutek nelze pachatele dvakrát trestat. Klíčové ve vztahu mezi trestním a přestupkovým řízením (judikatura ESLP: Engel a další proti Nizozemsku, Zolotukhin proti Rusku; ústavněprávní rozměr: nález ÚS sp. zn. II. ÚS 1996/14).
+Za týž skutek nelze pachatele dvakrát trestat. Klíčové ve vztahu mezi trestním a přestupkovým řízením (judikatura ESLP: Engel a další proti Nizozemsku, Zolotukhin proti Rusku).
 
 ### 4.7 Presumpce neviny (čl. 40 odst. 2 LZPS)
 Pachatel je nevinen, dokud o jeho vině pravomocně nerozhodne soud. Důkazní břemeno nese stát (zásada *in dubio pro reo*) — ústavní rozměr.
