@@ -60,6 +60,9 @@ def audit(repo: Path):
     rows = []
     for fname, par, txt in sections(repo):
         sp = {norm(m.group(0)) for m in SPZN.finditer(txt)}
+        # citace uvnitř doslovně citovaných pasáží (řádky začínající „>“) nejsou vlastní citace komentáře
+        own = "\n".join(l for l in txt.split("\n") if not l.lstrip().startswith(">"))
+        sp_own = {norm(m.group(0)) for m in SPZN.finditer(own)}
         rows.append({
             "soubor": fname, "par": par,
             "words": len(txt.split()),
@@ -70,7 +73,7 @@ def audit(repo: Path):
             "F": bool(re.search(r"^#+ F\. ", txt, re.M)),
             "G": bool(re.search(r"^#+ G\. ", txt, re.M)),
             "H": bool(re.search(r"^#+ H\. ", txt, re.M)),
-            "bez_karty": sorted(s for s in sp if s not in have),
+            "bez_karty": sorted(s for s in sp_own if s not in have),
         })
     return rows, have
 
