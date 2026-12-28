@@ -1,768 +1,885 @@
 # Hlava IV — Trestné činy proti rodině a dětem (§ 194 — § 204)
 
-> Hlava chrání **rodinné vztahy** a **vývoj dětí**. Klíčové instituty: **týrání ve společném obydlí** (§ 199) — hlavní nástroj proti **domácímu násilí**; **týrání svěřené osoby** (§ 198) — ochrana institucionálně svěřených (děti v rodině, senioři v zařízeních); **zanedbání výživy** (§ 196) — nejčastěji stíhaný TČ této hlavy; **únos dítěte** (§ 200) — vč. rodičovských únosů; **grooming** doplňující ustanovení v § 202 a § 204.
+> Hlava chrání rodinné vztahy, vyživovací nároky a řádný vývoj dětí. Nejčastěji aplikovanými ustanoveními jsou zanedbání povinné výživy (§ 196), týrání svěřené osoby (§ 198) a týrání osoby žijící ve společném obydlí (§ 199).
+
+> **Stav textu.** Kapitola přepsána podle [REWRITE/STANDARD.md](REWRITE/STANDARD.md) dne 28. 12. 2026. Znění zákona: e-Sbírka, znění účinné od 1. 1. 2026 (č. 40/2009 Sb. ve znění novely č. 270/2025 Sb.). Judikatura: ověřena v plném textu přes SLV. Důvodové zprávy: sněmovní tisk 410/0 (PSP, 5. volební období) a sněmovní tisk 861/0 (PSP, 9. volební období).
+
+> **Novela č. 270/2025 Sb. (od 1. 1. 2026) v této hlavě:** § 196 zúžen na neplnění, které vydá oprávněnou osobu nebezpečí nouze; v § 198 a § 199 odst. 2 vloženo nové písm. c) (předsudečná pohnutka) a dosavadní písm. c), d) se staly písm. d), e); v § 200, § 201 odst. 2 a § 202 odst. 1 vypuštěna alternativa peněžitého trestu.
+
 
 ---
 
-## § 194 — Dvojí manželství a partnerství (bigamie)
+## § 194 — Dvojí manželství a partnerství
 
-### Pojem
-**Uzavření dalšího manželství** za trvání předchozího (nebo registrovaného partnerství). Sazba: až **2 roky**.
+### A. Znění
 
-#### Dva pachatelé (odst. 1 a 2)
-- Odst. 1: **kdo už je v manželství**, uzavře jiné.
-- Odst. 2: **kdo si vezme osobu**, která už je v manželství (i bez vlastního manželství).
+> (1) Kdo za trvání svého manželství nebo partnerství podle občanského zákoníku uzavře jiné manželství nebo jiné partnerství, bude potrestán odnětím svobody až na dvě léta.
+> (2) Stejně bude potrestán, kdo uzavře manželství nebo partnerství podle občanského zákoníku s osobou, která již je v jiném manželství nebo v jiném partnerství.
 
-### Klíčové
-- V ČR je **monogamie zákonný princip** (§ 660 a násl. OZ — manželství je vztah dvou).
-- Nadále je platná **jen první manželství** (§ 681 OZ — dvojí manželství je neplatné).
-- TČ chrání **monogamii i evidenci** rodinného stavu.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_194), ověřeno 28. 12. 2026.*
 
-### Praktická aplikace
-Vzácný TČ — typicky **cizinci** s polygamní tradicí, nebo zapomenuté předchozí manželství. Často **subsidiárně k civilněprávnímu řešení** (zrušení nového manželství).
+### B. Účel a chráněný zájem
+
+Ustanovení chrání monogamní uspořádání manželství a registrovaného partnerství (od 1. 1. 2025 „partnerství podle občanského zákoníku“) a právní jistotu o osobním stavu. Trestní právo zde navazuje na rodinné právo: překážka dřívějšího manželství nebo partnerství má být vynucena i trestní sankcí.
+
+### C. Výklad znaků
+
+**Odstavec 1.** Pachatelem je osoba, která je v době uzavření nového svazku stále vdaná, ženatá nebo v partnerství. Jednáním je uzavření dalšího manželství nebo partnerství; trestný čin je dokonán projevem vůle před oddávajícím nebo matrikářem. Nezáleží na tom, zda nový svazek uzavřený v cizině český orgán zapsal.
+
+**Odstavec 2.** Postihuje „druhou stranu“, tedy svobodnou osobu, která uzavře svazek s někým, o kom ví, že už v manželství nebo partnerství je.
+
+**Zavinění.** Úmysl (§ 15). Omyl o zániku dřívějšího svazku (např. pachatel se mylně domnívá, že rozvod nabyl právní moci) vylučuje úmysl, pokud je skutkový (§ 18).
+
+**Sazba.** Odnětí svobody až na dvě léta.
+
+### D. Vazby a vývoj
+
+- **Občanský zákoník:** překážka dřívějšího manželství nebo partnerství; svazek uzavřený přes tuto překážku soud prohlásí za neplatný.
+- **Novela č. 270/2025 Sb.:** beze změny.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 192 návrhu; § 192 návrhu = dnešní § 194):
+
+> Osnova přejímá zcela beze změny skutkovou podstatu trestného činu dvojího manželství (§ 192).
+
+### E. Judikatura
+
+V databázi SLV nebylo k 28. 12. 2026 nalezeno rozhodnutí Nejvyššího soudu, které by toto ustanovení nosně vykládalo.
+
 
 ### F. Kazuistika
 
-**1. Modelová situace.** A. uzavřel v ČR civilní sňatek s B. v roce 2015, manželství nebylo nikdy rozvedeno ani prohlášeno za neplatné. V roce 2024 A. uzavřel na matrice další manželství s C., přičemž v dotazníku k uzavření manželství zatajil existující svazek a předložil pravdivý rodný list, ale nepravdivé čestné prohlášení o rodinném stavu. Účastníci: A. (bigamista, odst. 1), B. (první manželka), C. (druhá „manželka", případně sama pachatelkou podle odst. 2, pokud o trvajícím manželství A. věděla), matrikář. Důkazy: výpis z matriky o obou sňatcích, oddací listy, dotazník k uzavření manželství, svědecké výpovědi o vědomosti C.
+**1. Skutkový stav.** A. uzavře v roce 2025 manželství s B. V roce 2026 odjede do ciziny a tam uzavře manželství s C., aniž by bylo první manželství rozvedeno.
 
-**2. Právní otázka.** Naplnil A. skutkovou podstatu § 194 odst. 1, ačkoli druhé manželství je podle § 681 OZ od počátku neplatné, a je trestnost vázána na platnost druhého sňatku?
+**2. Otázka.** Je dán trestný čin podle § 194 odst. 1, když bylo druhé manželství uzavřeno v cizině?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 194 odst. 1 — kdo za trvání manželství uzavře další manželství; ochrana monogamie a evidence rodinného stavu.
-- *Související ustanovení téhož zákona:* § 194 odst. 2 (pachatelem osoba, která uzavře manželství s vázanou osobou); § 13 (zavinění — vyžaduje se úmysl ohledně trvání předchozího manželství).
-- *Související předpisy:* § 660, § 681, § 754 OZ (monogamní princip, neplatnost dvojího manželství); zákon č. 301/2000 Sb. o matrikách (povinnost prokázat rodinný stav).
-- *Judikatura:* nosně se uplatní zásada, že trestnost bigamie není podmíněna platností druhého manželství — TČ je dokonán samotným formálním uzavřením dalšího sňatku před matričním orgánem; následné prohlášení neplatnosti trestnost neruší.
+**3. Úvaha.** Jde o čin spáchaný občanem ČR v cizině; použije se zásada personality (§ 6). Rozhoduje, že v okamžiku uzavření druhého svazku první trvalo.
 
-**4. Subsumpce.** Trvající manželství s B.: prokázáno matrikou. Uzavření „dalšího manželství": formální akt sňatku s C. naplněn. Úmysl: A. věděl o trvajícím svazku a zatajil jej — přímý úmysl. Sporné u C.: trestnost podle odst. 2 závisí na prokázání, že o manželství A. věděla; bez toho je beztrestná.
-
-**5. Řešení.** A. naplnil § 194 odst. 1. Neplatnost druhého manželství podle § 681 OZ je důsledkem, nikoli vyloučením trestnosti — chráněna je samotná evidence a monogamní princip. Procesně: souběžně probíhá civilní řízení o neplatnosti manželství a trestní stíhání. Vzhledem k sazbě do 2 let a zpravidla absenci újmy bývá namístě řešení odklonem (podmíněné zastavení) nebo trestem nespojeným s odnětím svobody. Riziko: nedbalostní bigamie (A. se mylně domníval, že je rozveden) — TČ je úmyslný, při omylu o trvání manželství chybí zavinění.
-
-**6. Varianty.** (a) A. se důvodně spoléhal na pravomocné rozhodnutí o rozvodu, které bylo později zrušeno — chybí úmysl, není TČ. (b) C. prokazatelně věděla, že A. je ženatý, a přesto sňatek uzavřela — sama je pachatelkou podle § 194 odst. 2.
+**4. Řešení.** Přečin dvojího manželství podle § 194 odst. 1. Jestliže C. věděla o trvajícím manželství A., odpovídá podle odst. 2.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Druhé manželství je neplatné, takže žádné ‚další manželství' nevzniklo." Neutralizace: skutková podstata trestá formální uzavření, nikoli platné založení svazku; opačný výklad by bigamii fakticky dekriminalizoval.
-- *Protiargument:* „Jde o cizince z polygamní tradice, který si neuvědomil rozpor s českým právem." Neutralizace: posuzuje se podle § 19 (právní omyl) — neznalost protiprávnosti zpravidla neomlouvá, lze však zohlednit při trestu; nutno prokázat úmysl k trvání prvního manželství.
-- Slabé místo: dokazování subjektivní stránky u odst. 2 (vědomost druhého snoubence) — bez ní hrozí zproštění.
+- **„Myslel jsem, že rozvod už platí.“** Neutralizace: listinný důkaz o datu právní moci rozsudku o rozvodu a o tom, kdy jej pachatel obdržel.
+- **„Druhé manželství je podle cizího práva neplatné.“** Neutralizace: trestnost nezávisí na platnosti druhého svazku; postačí jeho formální uzavření.
+- **Riziko:** u svazků uzavřených v cizině je třeba opatřit cizí oddací doklad s ověřením.
 
 ### H. Praktický závěr
 
-Bigamie je dokonána formálním uzavřením dalšího manželství za trvání předchozího; pozdější neplatnost druhého sňatku trestnost neruší. Jde o vzácný, převážně subsidiárně řešený TČ s nízkou sazbou.
+**Pro obhajobu:** prověřit časovou osu (právní moc rozvodu, doručení) a skutkový omyl.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit trvání prvního manželství k datu druhého sňatku (výpis z matriky, absence pravomocného rozvodu).
-- [ ] Zkoumat zavinění — věděl pachatel o trvajícím svazku? (vyloučit omyl o rozvodu).
-- [ ] U odst. 2 prokázat vědomost druhého snoubence o existujícím manželství.
-- [ ] Posoudit vhodnost odklonu vzhledem k nízké sazbě a absenci újmy.
+**Pro poškozeného:** podat návrh na prohlášení manželství za neplatné a podle potřeby trestní oznámení.
 
-**Typicky rozhodné důkazy / podklady:** oddací listy a výpisy z matriky, dotazník k uzavření manželství, čestné prohlášení o rodinném stavu, případné rozhodnutí o rozvodu, svědectví o vědomosti snoubenců.
+**Pro soud a státní zastupitelství:** opatřit matriční doklady o obou svazcích a doklad o právní moci případného rozvodu.
+
 
 ---
 
 ## § 195 — Opuštění dítěte nebo svěřené osoby
 
-### Pojem (odst. 1)
-**Opuštění dítěte** nebo jiné osoby, o kterou má pachatel **povinnost pečovat**, která si **sama nemůže opatřit pomoc** — + vystavení **nebezpečí smrti nebo ublížení na zdraví**.
+### A. Znění
 
-Sazba: **6 měsíců — 3 roky**.
+> (1) Kdo opustí dítě nebo jinou osobu, o kterou má povinnost pečovat a která si sama nemůže opatřit pomoc, a vystaví ji tím nebezpečí smrti nebo ublížení na zdraví, bude potrestán odnětím svobody na šest měsíců až tři léta.
+> (2) Odnětím svobody na jeden rok až pět let bude pachatel potrestán, spáchá-li čin uvedený v odstavci 1
+> a) na dítěti mladším tří let,
+> b) opětovně, nebo
+> c) na nejméně dvou osobách.
+> (3) Odnětím svobody na dvě léta až osm let bude pachatel potrestán, způsobí-li činem uvedeným v odstavci 1 těžkou újmu na zdraví.
+> (4) Odnětím svobody na tři léta až deset let bude pachatel potrestán, způsobí-li činem uvedeným v odstavci 1 smrt.
 
-### Konstrukce
-- **Pachatel** = osoba s pečovatelskou povinností (rodič, opatrovník, pečující, lékař, vychovatel).
-- **Oběť** = bezbranná osoba (dítě, senior, postižený).
-- **Jednání** = opuštění = aktivní odchod nebo nedostavení se k péči.
-- **Následek** = ohrožení smrti / ublížení na zdraví.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_195), ověřeno 28. 12. 2026.*
 
-### Kvalifikované formy
-- **1—5 let** (odst. 2): dítě < 3 roky, opětovně, 2+ osob.
-- **2—8 let** (odst. 3): těžká újma.
-- **3—10 let** (odst. 4): smrt.
+### B. Účel a chráněný zájem
 
-### Praktické příklady
-- Matka opustí novorozence v zimě v parku.
-- Pečovatel opustí imobilního seniora na několik dní bez jídla/léků.
-- Vychovatel opustí dítě bez dozoru v nebezpečném prostředí.
+Chráněným zájmem je život a zdraví dítěte nebo jiné bezmocné osoby, o kterou má pachatel povinnost pečovat. Jde o ohrožovací trestný čin: postačí vystavení nebezpečí smrti nebo ublížení na zdraví, poruchový následek je až okolností podmiňující vyšší sazbu (odst. 3 a 4).
+
+### C. Výklad znaků
+
+**Pachatel.** Osoba s povinností pečovat o dítě nebo jinou osobu, která si sama nemůže opatřit pomoc (rodič, pěstoun, opatrovník, osoba s převzatou péčí na základě smlouvy nebo faktického převzetí).
+
+**Opuštění.** Ponechání chráněné osoby bez potřebné péče za okolností, kdy si sama nemůže pomoci. Délka přerušení péče sama o sobě nerozhoduje; posuzuje se souhrn okolností, zejména věk a vývoj dítěte a povaha prostředí.
+
+**Nebezpečí.** Konkrétní nebezpečí smrti nebo ublížení na zdraví, tedy stav, kdy poruchu odvrátí jen náhoda nebo zásah třetí osoby.
+
+**Zavinění.** Úmysl musí pokrývat opuštění i vznik nebezpečí; k těžší následkům podle odst. 3 a 4 postačí nedbalost (§ 17 písm. a). Klíčové je odlišení nepřímého úmyslu od vědomé nedbalosti.
+
+**Kvalifikace.** Dítě mladší tří let, opětovnost nebo nejméně dvě osoby (odst. 2); těžká újma na zdraví (odst. 3); smrt (odst. 4).
+
+### D. Vazby a vývoj
+
+- **Vztah k § 150 (neposkytnutí pomoci) a § 143 (usmrcení z nedbalosti):** § 195 je speciální vůči § 150; při smrti zaviněné z nedbalosti a úmyslném opuštění se užije § 195 odst. 4.
+- **Novela č. 270/2025 Sb.:** beze změny.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 193 návrhu; § 193 návrhu = dnešní § 195):
+
+> Ve skutkové podstatě trestného činu opuštění dítěte (§ 193) je vedle opuštění dítěte také postihováno opuštění svěřené osoby, o kterou má povinnost pečovat a která si sama nemůže opatřit pomoc. Tím je zajišťována trestněprávní ochrana proti opuštění u dospělé osoby, která pro stáří, nemoc, těžkou invaliditu nebo opožděný vývoj není schopna se o sebe postarat a v dané situaci si sama pomoci. Zásadním způsobem jsou upraveny také okolnosti podmiňující použití vyšší trestní sazby, a to nejenom z hlediska těžších následků (těžké újmy na zdraví nebo smrti), ale i v případech opuštění dítěte mladšího tří let, které vyžaduje vždy zvláštní péči, anebo dopustí-li se takového činu pachatel opětovně nebo nejméně na dvou osobách.
+
+### E. Judikatura
+
+- *NS* [8 Tdo 506/2012](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7132876FE28286FDC12588AF004C488C/$file/8 tdo 506_2012.pdf?openElement) (ECLI:CZ:NS:2012:8.TDO.506.2012.1), usnesení ze dne 31. 5. 2012. NS převzal právní větu svého dřívějšího usnesení: délka přerušení péče sama nerozhoduje, rozhoduje souhrn okolností včetně věku dítěte a povahy prostředí. Karta: [judikatura/NS/NS-8-Tdo-506-2012.md](judikatura/NS/NS-8-Tdo-506-2012.md)
+  > **Z odůvodnění:** „Samotná délka přerušení péče o dítě nemusí být vždy rozhodná pro naplnění znaku opustí dítě, o které má povinnost pečovat ve smyslu § 212 odst. 1 tr. zák. (nyní § 195 odst. 1 trestního zákoníku). Rozhodující je totiž souhrn všech relevantních okolností, za jakých je dítě ponecháno bez odpovídající povinné péče. Proto je třeba vzít v úvahu věk dítěte, stupeň jeho tělesného a duševního rozvoje, povahu prostředí, v němž bylo ponecháno samotné, včetně okolností, které znamenaly objektivní existenci nebezpečí pro život a zdraví opuštěného dítěte. Došlo-li při opuštění dítěte ke smrti dítěte nebo k jeho ublížení na zdraví, může být takové jednání trestným činem opuštění dítěte podle § 212 odst. 1, 2 tr. zák. (nyní podle § 195 odst. 1, 4 trestního zákoníku) jen tehdy, jestliže je úmyslným zaviněním pachatele zahrnuta i skutečnost, že opuštěním dítěte ho vystavil nebezpečí smrti nebo ublížení na zdraví; vztahuje-li se k této skutečnosti zavinění pachatele pouze z nedbalosti, lze jeho jednání posoudit jen jako trestný čin ublížení na zdraví podle § 224 odst. 1, popřípadě i odst. 2 tr. zák. […]“
+- *NS* [8 Tdo 508/2014](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/400012F708CC9F1FC12588AF004C48AC/$file/8 tdo 508_2014.pdf?openElement) (ECLI:CZ:NS:2014:8.TDO.508.2014.1), usnesení ze dne 29. 4. 2014. Zavinění musí pokrývat jak opuštění, tak vystavení dítěte nebezpečí smrti nebo ublížení na zdraví; nutno odlišit nepřímý úmysl od vědomé nedbalosti. Karta: [judikatura/NS/NS-8-Tdo-508-2014.md](judikatura/NS/NS-8-Tdo-508-2014.md)
+  > **Z odůvodnění:** „[…] z hlediska argumentů uplatněných v dovolání je rozhodné posouzení především subjektivní stránky jednání obviněné (konkrétně toho, zda jednala s úmyslem opustit dítě a s vědomím toho, že takovým jednáním mu může vzniknout nebezpečí smrti nebo ublížení na zdraví), případně posouzení toho, zda mezi jejím jednáním a způsobeným následkem existuje příčinná souvislost. Přitom pro správné vyhodnocení otázky, zda obviněná jednala v nepřímém úmyslu či jen z vědomé nedbalosti, bylo třeba zhodnotit všechny okolnosti, na základě kterých bylo možné spolehlivě posoudit její zavinění ve vztahu ke všem zákonným znakům zvlášť závažného zločinu opuštění dítěte nebo svěřené osoby podle § 195 odst. 1, 2 písm. a), odst. 4 tr. zákoníku, tedy jak ke znaku „opuštění dítěte“, tak ke znaku „vystavení dítěte nebezpečí smrti nebo ublížení na zdraví“ (konkrétně ve vztahu k následku spočívajícímu ve způsobení smrti nezletilého poškozeného). Při zkoumání zavinění pachatele ve smyslu § 16 odst. 1 písm. a) tr. […]“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Matka M. v lednu za mrazu odložila tříměsíčního kojence v košíku na lavičku v parku na okraji města a odešla; dítě bylo nalezeno kolemjdoucím po cca 40 minutách podchlazené, ale bez trvalých následků. Účastníci: M. (matka s rodičovskou odpovědností a pečovatelskou povinností), kojenec (bezbranná oběť neschopná opatřit si pomoc), nálezce, lékař posuzující zdravotní stav. Důkazy: lékařská zpráva o podchlazení a prognóze, kamerové záznamy z parku, meteorologická data o teplotě, znalecký posudek k riziku ohrožení života.
+**1. Skutkový stav.** Matka nechá dvouleté dítě samotné ve vaně s napuštěnou vodou a odejde do jiné místnosti, kde usne. Dítě se utopí.
 
-**2. Právní otázka.** Naplnila M. § 195 odst. 1 (resp. kvalifikaci podle odst. 2 pro dítě mladší 3 let), nebo jde jen o nedbalostní ohrožení, případně o pokus vraždy podle § 140?
+**2. Otázka.** Jde o opuštění dítěte podle § 195 odst. 1, 2 písm. a), odst. 4, nebo o usmrcení z nedbalosti (§ 143)?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 195 odst. 1 — opuštění osoby, o niž má pachatel povinnost pečovat a která si nemůže sama opatřit pomoc, s vystavením nebezpečí smrti nebo ublížení na zdraví; odst. 2 (dítě < 3 roky) sazba 1—5 let.
-- *Související ustanovení téhož zákona:* § 196 (zanedbání výživy — odlišení od jednorázového opuštění); § 198, § 199 (týrání); § 140, § 141 (vražda/zabití při úmyslu usmrtit); § 15, § 16 (úmysl vs. nedbalost).
-- *Související předpisy:* § 855, § 858, § 880 OZ (rodičovská odpovědnost a povinnost pečovat); zákon č. 359/1999 Sb. o sociálně-právní ochraně dětí (možnost anonymního odložení do babyboxu jako beztrestná alternativa).
-- *Judikatura:* nosně — opuštění je dokonáno již vystavením oběti konkrétnímu nebezpečí, nezáleží na tom, že k újmě nakonec nedošlo; rozhodující je objektivní způsobilost jednání ohrozit život/zdraví.
+**3. Úvaha.** Rozhoduje, zda matka věděla, že dítě ponechává bez dohledu v nebezpečné situaci, a byla s tím srozuměna (nepřímý úmysl), nebo zda spoléhala bez přiměřených důvodů, že se nic nestane (vědomá nedbalost).
 
-**4. Subsumpce.** Pečovatelská povinnost: dána ze zákona (matka). Opuštění: aktivní odchod a ponechání bez dozoru naplněno. Neschopnost opatřit si pomoc: kojenec evidentně bezbranný. Nebezpečí smrti/ublížení: mráz + věk → konkrétní ohrožení prokázáno. Kvalifikace odst. 2 (dítě < 3 roky) naplněna. Sporné: hranice vůči pokusu vraždy — záleží na vnitřním vztahu M. k možnému následku smrti.
-
-**5. Řešení.** Při srozumění M. s možností smrti dítěte by šlo o pokus vraždy podle § 21, § 140; pokud M. spoléhala (byť nepřiměřeně) na brzké nalezení, jde o § 195 odst. 2. Procesně nutné znalecké zkoumání psychického stavu matky (poporodní deprese) a její představy o pravděpodobnosti nálezu. Alternativní výklad: existence babyboxu nevylučuje trestnost, pokud matka místo něj zvolila odložení na mráz. Riziko: nesprávná kvalifikace jako pouhé nedbalostní ohrožení (§ 195 je úmyslný — opuštění musí být chtěné).
-
-**6. Varianty.** (a) M. odložila dítě do babyboxu — beztrestné, jde o zákonem aprobovaný anonymní postup. (b) M. ponechala dítě v teple u dveří nemocnice a počkala opodál, dokud personál dítě nepřevzal — chybí vystavení nebezpečí, není TČ.
+**4. Řešení.** Při nepřímém úmyslu ve vztahu k opuštění a nebezpečí zvlášť závažný zločin podle § 195 odst. 1, 2 písm. a), odst. 4; při nedbalosti přečin usmrcení z nedbalosti podle § 143.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Šlo jen o nedbalost, matka nechtěla dítěti ublížit." Neutralizace: § 195 vyžaduje úmysl k samotnému opuštění, nikoli k následku; vystavení nebezpečí je objektivní znak — postačí úmysl ohledně opuštění.
-- *Protiargument:* „Dítě nebylo zraněno, následek nenastal." Neutralizace: jde o ohrožovací delikt — dokonán vystavením nebezpečí, nikoli způsobením újmy.
-- Slabé místo / riziko: odlišení od pokusu vraždy (§ 140) je skutkově náročné a závisí na prokázání subjektivního vztahu k smrti; znalecký posudek o psychickém stavu může výrazně změnit kvalifikaci.
+- **„Byla jsem jen ve vedlejší místnosti.“** Neutralizace: rozhoduje schopnost dítěte si samo pomoci a reálná možnost pachatele zasáhnout, ne vzdálenost.
+- **„Šlo o běžnou rutinu.“** Neutralizace: opakování nebezpečné praxe spíše svědčí o vědomí rizika.
+- **Riziko pro obžalobu:** neprokázaný úmysl vůči nebezpečí vede k nedbalostní kvalifikaci s nižší sazbou.
 
 ### H. Praktický závěr
 
-Opuštění je úmyslný ohrožovací delikt: pachatel s pečovatelskou povinností aktivně ponechá bezbrannou osobu a vystaví ji nebezpečí smrti/ublížení. Klíčové je odlišit jej od pokusu vraždy (vztah k následku smrti) a od beztrestného odložení do babyboxu.
+**Pro obhajobu:** soustředit se na subjektivní stránku a na odlišení od nedbalosti.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Doložit pečovatelskou povinnost pachatele (zákon, smlouva, rozhodnutí).
-- [ ] Prokázat bezbrannost oběti (neschopnost opatřit si pomoc).
-- [ ] Doložit konkrétní nebezpečí smrti/ublížení (znalecky, okolnosti místa a času).
-- [ ] Vyhodnotit subjektivní vztah k následku — hrozí překvalifikace na pokus vraždy?
-- [ ] Posoudit kvalifikační okolnosti (věk < 3 roky, opětovnost, více osob, těžká újma, smrt).
+**Pro státní zastupitelství:** zajistit důkazy o vědomí pachatele (předchozí upozornění, výpovědi svědků, znalecký posudek o vývoji dítěte).
 
-**Typicky rozhodné důkazy / podklady:** lékařské a znalecké zprávy o stavu oběti a riziku, meteo/místní podmínky, kamerové záznamy, doklad o pečovatelské povinnosti, posudek psychického stavu pachatele.
+**Pro soud:** výslovně zdůvodnit formu zavinění ke každému znaku.
+
 
 ---
 
-## § 196 — Zanedbání povinné výživy (nejčastější TČ proti rodině)
+## § 196 — Zanedbání povinné výživy
 
-### Pojem
-**Neplnění zákonné povinnosti** vyživovat nebo zaopatřovat jiného **po dobu delší než 4 měsíce** + **vydání oprávněné osoby v nebezpečí nouze**.
+### A. Znění
 
-Sazba: **až 2 roky**.
+> Kdo neplní, byť i z nedbalosti, svou zákonnou povinnost vyživovat nebo zaopatřovat jiného po dobu delší než čtyři měsíce a vydá tak oprávněnou osobu nebezpečí nouze, bude potrestán odnětím svobody až na dvě léta.
 
-### Klíčové prvky
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_196), ověřeno 28. 12. 2026.*
 
-**Subjekt:** osoba **s vyživovací povinností**:
-- Rodič vůči dítěti (§ 910 OZ).
-- Dítě vůči rodiči (§ 915 OZ).
-- Manžel/manželka mezi sebou (§ 760 OZ).
-- Bývalý manžel/ka (§ 760 OZ).
-- Rozvedený manžel/ka (§ 760 OZ).
-- Druh/družka v omezené míře (§ 920 OZ — výživné neprovdané matce).
+### B. Účel a chráněný zájem
 
-**Jednání:** „Neplnění" zahrnuje:
-- Úmyslné neplacení (skrývání příjmů, fingované hospodaření).
-- Nedbalostní opomenutí.
-- **Pasivní nezájem** (nepřispívat, byť mohl).
+Ustanovení chrání nárok na výživu podle § 910 a násl. o. z. Od 1. 1. 2026 (novela č. 270/2025 Sb.) je trestné jen takové neplnění vyživovací povinnosti, které vydá oprávněnou osobu nebezpečí nouze; dřívější základní skutkové podstaty (neplnění po dobu delší než čtyři měsíce a úmyslné vyhýbání se) byly zrušeny. Zákonodárce tím výslovně posílil subsidiaritu trestní represe vůči civilnímu vymáhání výživného.
 
-**Doba:** **více než 4 měsíce**. Kratší doba — typicky civilní řešení.
+### C. Výklad znaků
 
-**Nebezpečí nouze:** oprávněná osoba musí být reálně **v nouzi** — bez příjmů, závislá na výživném. **Pokud má vlastní zdroje** (např. dospělé dítě s vlastním platem), TČ obvykle nevznikne.
+**Jednání.** Neplnění zákonné povinnosti vyživovat nebo zaopatřovat jiného, tj. zaviněné neplacení výživného nebo neposkytování naturálního plnění. Neplněním je i plnění v podstatně nižším rozsahu, než stanovil soud nebo zákon.
 
-### Z nedbalosti
-Klíčové: TČ lze spáchat **i z nedbalosti** — pachatel **nevěděl**, ale **měl/mohl** vědět, že porušuje vyživovací povinnost.
+**Rozsah povinnosti.** Trestní soud jej posuzuje samostatně jako předběžnou otázku (§ 9 odst. 1 tr. ř.) podle § 913 o. z.: odůvodněné potřeby oprávněného a schopnosti, možnosti a majetkové poměry povinného, včetně toho, zda se povinný bez důležitého důvodu nevzdal výhodnějšího výdělku. Rozsudek opatrovnického soudu je jen podkladem.
 
-### Vztah k zavinění
-- **Úmyslné** neplacení (skrývání příjmů) — typicky kvalifikovaná závažnost při ukládání trestu.
-- **Nedbalostní** (zapomněl, ekonomické potíže bez snahy řešit) — stále trestné.
+**Doba.** Neplnění po dobu delší než čtyři měsíce (sčítají se i nesouvislá období v rámci jednoho skutku).
 
-### Subsidiarita
-Pokud existuje účinná **civilní cesta** (exekuce, srážky z mzdy podle § 282 EŘ), TČ se obvykle stíhá až po vyčerpání civilních prostředků. ALE: pokud pachatel **úmyslně mizí**, mění zaměstnání, předstírá nemajetnost — TČ vzniká i bez civilního řízení.
+**Nebezpečí nouze (nově znak základní skutkové podstaty).** Stav, kdy by si oprávněný bez pomoci jiných osob nebo státu nemohl opatřit ani základní prostředky k životu. Posuzuje se objektivně i subjektivně; je naplněno i tehdy, když nouzi odvrátil druhý rodič na úkor vlastních potřeb nebo stát dávkami.
+
+**Zavinění.** Postačí nedbalost („byť i z nedbalosti“), a to i ve vztahu k nebezpečí nouze.
+
+**Sazba.** Odnětí svobody až na dvě léta.
+
+**Časová působnost.** Na čin spáchaný do 31. 12. 2025 bez nebezpečí nouze se nová úprava použije jako příznivější (§ 2 odst. 1): takový čin už není trestným činem. Tresty uložené do 31. 12. 2025 za takový čin se podle čl. II bodu 1 zákona č. 270/2025 Sb. nevykonají; u úhrnných a souhrnných trestů soud trest poměrně zkrátí.
+
+### D. Vazby a vývoj
+
+- **Novela č. 270/2025 Sb.** (ST 861/0, účinná od 1. 1. 2026): zrušeny dosavadní odst. 1 a 2; dosavadní kvalifikovaná okolnost (nebezpečí nouze, odst. 3) se stala znakem jediné skutkové podstaty se sazbou až dvě léta. Odpovídajícím způsobem byl upraven § 5 odst. 1 zákona o obětech trestných činů.
+- **Přechodné ustanovení:** čl. II bod 1 zákona č. 270/2025 Sb. (nevykonání trestu, poměrné zkrácení úhrnného a souhrnného trestu).
+- **Vazby:** § 196a (zákaz řízení), § 197 (účinná lítost), § 910–923 o. z.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 194 a 195 návrhu; § 194 návrhu = dnešní § 196):
+
+> Zanedbání povinné výživy, včetně ustanovení o účinné lítosti (§ 194 a § 195) osnova upravuje v zásadě shodně s platným zněním, neboť judikatura v této oblasti je velmi stabilizovaná a v praxi tato ustanovení nečiní žádných podstatných potíží. S ohledem na četnější požadavky na zpřísnění postihu zanedbání povinné výživy, zejména též v případech opakovaného neplnění této povinnosti, dochází k mírnému navýšení trestních sazeb v míře odpovídající celkové koncepci nového trestního zákoníku a osnova doplňuje i nový znak v podobě zvlášť přitěžující okolnosti v odstavci 3, jenž zní: „byl-li za takový čin v posledních třech letech odsouzen nebo potrestán.“.
+
+**Důvodová zpráva k novele č. 270/2025 Sb.** ([sněmovní tisk 861/0, PSP 9. VO](https://www.psp.cz/sqw/historie.sqw?o=9&T=861), k bodu 57 (§ 196)):
+
+> Pokud je podáváno trestní oznámení primárně nikoli kvůli odsouzení pachatele a uložení mu trestu, ale hlavně kvůli tomu, aby došlo k zaplacení výživného (čemuž odpovídá vymezení zvláštního ustanovení o účinné lítosti v § 197 tr. zák. a institut upuštění od přiměřeného omezení spočívajícího ve zdržení se řízení motorových vozidel uloženého za tento trestný čin podle § 359 tr. řádu), je možné polemizovat s tím, zda stávající § 196 odst. 1 a 2 tr. zák. je plně v souladu s chápáním trestního práva jako krajního prostředku ochrany právních statků a zda k ochraně právních statků nejsou v tomto případě postačující prostředky jiných právních odvětví [v této souvislosti lze poukázat na zakotvení institutu náhradního výživného (zákon č. 588/2020 Sb. o náhradním výživném pro nezaopatřené dítě a o změně některých souvisejících zákonů)]. Navrhuje se proto v souladu se zásadou ultima ratio omezit kriminalizaci pouze na případy, kdy by oprávněná osoba byla vydána v nebezpečí nouze ať už neplněním vyživovací povinnosti nebo vyhýbáním se plnění vyživovací povinnosti (významově zůstává kvalifikovaná skutková podstata z třetího odstavce současného ustanovení § 196 tr. zák. – za trestný čin podle § 196 odst. 3 tr. zák. vykonávalo podle údajů Vězeňské služby k 15. […]
+
+### E. Judikatura
+
+- *NS* [7 Tdo 630/2019](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8E8B98CF17D95EB4C12588AF0047F2CC/$file/7 tdo 630_2019.pdf?openElement) (ECLI:CZ:NS:2019:7.TDO.630.2019.1), usnesení ze dne 17. 7. 2019. Neplněním je i plnění v podstatně nižších částkách, než stanovilo soudní rozhodnutí. Karta: [judikatura/NS/NS-7-Tdo-630-2019.md](judikatura/NS/NS-7-Tdo-630-2019.md)
+  > **Z odůvodnění:** „[…] neplněním povinnosti vyživovat nebo zaopatřovat jiného ve smyslu § 196 odst. 1 tr. zákoníku se rozumí zaviněné (v úmyslné nebo nedbalostní formě) neplacení výživného nebo neposkytování odpovídajícího plnění v naturální formě. O neplnění vyživovací povinnosti jde i tehdy, pokud není plněno v rozsahu stanoveném zákonem (srov. usnesení Nejvyššího soudu ze dne 27. 1. 2016, sp. zn. 8 Tdo 1525/2015), tedy pokud se oprávněné osobě nedostane všeho, co je obsahem vyživovací povinnosti (srov. usnesení Nejvyššího soudu ze dne 25. 7. 2018, sp. zn. 3 Tdo 848/2018). Plnění výživného v podstatně nižších částkách, než které byly pachateli stanoveny soudním rozhodnutím, nelze považovat za snahu plnit vyživovací povinnost (srov. usnesení Nejvyššího soudu ze dne 12. 11. 2014, sp. zn. 8 Tdo 1301/2014).“
+- *NS* [8 Tdo 968/2024](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F14D619D30D3818FC1258C190052B501/$file/8 Tdo 968_2024.pdf?openElement) (ECLI:CZ:NS:2024:8.TDO.968.2024.1), usnesení ze dne 17. 12. 2024. Rozsah vyživovací povinnosti trestní soud posuzuje sám podle § 913 o. z., včetně toho, zda se povinný bez důležitého důvodu nevzdal výhodnějšího výdělku. Karta: [judikatura/NS/NS-8-Tdo-968-2024.md](judikatura/NS/NS-8-Tdo-968-2024.md)
+  > **Z odůvodnění:** „Při hodnocení schopností, možností a majetkových poměrů povinného je třeba také zkoumat, zda se povinný nevzdal bez důležitého důvodu výhodnějšího zaměstnání či výdělečné činnosti nebo majetkového prospěchu, popřípadě zda nepodstupuje nepřiměřená majetková rizika. Dále je třeba přihlédnout k tomu, že povinný o oprávněného osobně pečuje, a k míře, v jaké tak činí; přihlédne se popřípadě i k péči o rodinnou domácnost (odst. 2). V § 914 obč. zákoníku je stanoveno, že je-li více osob povinných, které mají vůči oprávněnému stejné postavení, odpovídá rozsah vyživovací povinnosti každé z nich poměru jejích majetkových poměrů, schopností a možností k majetkovým poměrům, schopnostem a možnostem ostatních. Podle ustanovení § 923 odst. 1 obč. zákoníku platí, že změní-li se poměry, může soud změnit dohodu a rozhodnutí o výživném pro nezletilé dítě, které nenabylo plné svéprávnosti.“
+- *NS* [4 Tdo 983/2023](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/7606EDB2FE246EF5C1258AA500531D07/$file/4 Tdo 983_2023.pdf?openElement) (ECLI:CZ:NS:2023:4.TDO.983.2023.1), usnesení ze dne 31. 10. 2023. Nebezpečí nouze je dáno i tehdy, když ji odvrátila jen pomoc prarodičů a sociální dávky. Karta: [judikatura/NS/NS-4-Tdo-983-2023.md](judikatura/NS/NS-4-Tdo-983-2023.md)
+  > **Z odůvodnění:** „V daném případě byla nouze odvrácena pouze pomoci rodičů a sociálními dávkami, tedy znak nebezpečí nouze byl v daném případě zcela naplněn.“
+- *NS* [3 Tdo 577/2026](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/F9F8A3C2F85A8A5EC1258E50001C50DA/$file/3 Tdo 577_2026.pdf?openElement) (ECLI:CZ:NS:2026:3.TDO.577.2026.1), usnesení ze dne 22. 7. 2026. Po 1. 1. 2026 nelze ukládat souhrnný trest k odsouzení za „prosté“ zanedbání povinné výživy, které už není trestným činem. Karta: [judikatura/NS/NS-3-Tdo-577-2026.md](judikatura/NS/NS-3-Tdo-577-2026.md)
+  > **Z odůvodnění:** „Ustanovení části první, čl. II, bodu 1. přechodných ustanovení zákona č. 270/2025 Sb. (dále také jen „novela“) zní: „Trest uložený do 31. prosince 2025 za čin, který ode dne 1. ledna 2026 není trestným činem, popřípadě jeho nevykonaný zbytek, se nevykoná. Ustanovení o souhrnném trestu se v takovém případě neužije. Byl-li za takový čin a sbíhající se trestný čin uložen úhrnný nebo souhrnný trest, soud trest poměrně zkrátí; přitom přihlédne ke vzájemnému poměru závažnosti činů, které ode dne 1. ledna 2026 nejsou trestnými činy, a sbíhajících se trestných činů.“ Pokud se v jeho druhé větě (shodně jako u § 419 tr. zákoníku) hovoří o tom, že „ustanovení o souhrnném trestu se v takovém případě neužije“, ošetřil tím zákonodárce situace, v nichž soud kdykoli po datu 31. 12. 2025 rozhoduje o činu, který je nadále trestným činem podle trestního zákoníku (bez ohledu na to, zda k jeho spáchání došlo před 1. 1. […]“
+- *NS* [7 Tdo 804/2026](https://mcp.slv.cz/ECLI:CZ:NS:2026:7.TDO.804.2026.1) (ECLI:CZ:NS:2026:7.TDO.804.2026.1), usnesení ze dne 15. 9. 2026. Odvolací soud, který po 1. 1. 2026 nově ukládá souhrnný trest, musí odpadnutí zanedbání povinné výživy zohlednit, ale není povinen mechanicky snížit výměru. Karta: [judikatura/NS/NS-7-Tdo-804-2026.md](judikatura/NS/NS-7-Tdo-804-2026.md)
+  > **Z odůvodnění:** „Odvolací soud z okruhu sbíhajících se trestných činů vypustil přečin zanedbání povinné výživy a souhrnný trest ukládal pouze za trestné činy, jejichž trestnost zůstala zachována. Tím respektoval změnu právní úpravy i pravidlo, podle něhož nelze po nabytí její účinnosti trestně postihnout jednání, které již trestným činem není. Skutečnost, že odvolací soud následně stanovil trest odnětí svobody ve stejné výměře tří let, sama o sobě nedokládá, že by obviněného nadále trestal také za vypuštěný čin. Stejná výsledná výměra může být za rozdílného rozsahu souhrnu zákonná, jestliže vychází z nového posouzení závažnosti trestných činů, za něž je trest skutečně ukládán, a pohybuje se v mezích příslušné trestní sazby.“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Otec O. má soudem stanovené výživné 4 000 Kč měsíčně na nezletilou dceru D. (12 let), kterou má v péči matka. Od ledna O. přestal platit, ukončil pracovní poměr, příjmy nepřiznal a fakticky pracuje „na černo" jako řidič; v dubnu (4. měsíc neplnění) dluží 16 000 Kč. Matka pobírá nízký plat a bez výživného nepokryje základní potřeby dcery. Účastníci: O. (osoba s vyživovací povinností podle § 910 OZ), D. (oprávněná, ohrožená nouzí), matka jako zákonná zástupkyně. Důkazy: rozsudek o výživném, výpis plateb, evidence úřadu práce, svědectví o faktickém výdělku „na černo", rozpočet domácnosti matky.
+**1. Skutkový stav.** Otec od března do srpna 2026 neplatí výživné 4 000 Kč měsíčně na syna. Matka pracuje na plný úvazek, výdaje domácnosti pokryje sama, dávky nepobírá.
 
-**2. Právní otázka.** Naplnil O. § 196 odst. 1, ačkoli formálně nemá příjem, nebo brání trestnosti jeho tvrzená nemajetnost?
+**2. Otázka.** Je dán přečin podle § 196 ve znění od 1. 1. 2026?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 196 odst. 1 — neplnění zákonné vyživovací povinnosti po dobu delší než 4 měsíce + vydání oprávněné osoby v nebezpečí nouze.
-- *Související ustanovení téhož zákona:* § 196a (možnost zákazu řízení jako přiměřené omezení); § 197 (zánik trestnosti účinnou lítostí); § 16 (nedbalostní forma); § 12 odst. 2 (subsidiarita trestní represe).
-- *Související předpisy:* § 910—915, § 920 OZ (vyživovací povinnost rodičů, dětí, neprovdané matky); § 282 EŘ a § 276 o. s. ř. (srážky ze mzdy, exekuce); zákon č. 359/1999 Sb. (OSPOD).
-- *Judikatura:* nosně — schopnost platit se posuzuje podle reálných (i potenciálních) výdělkových možností pachatele, nikoli jen podle vykázaného příjmu; kdo se úmyslně zbavuje příjmu nebo pracuje načerno, neplní zaviněně.
+**3. Úvaha.** Doba neplnění je delší než čtyři měsíce, ale chybí nebezpečí nouze: matka zajistila základní potřeby dítěte bez mimořádného vypětí a bez pomoci státu. Podle dřívější úpravy by šlo o § 196 odst. 1; od 1. 1. 2026 tato skutková podstata neexistuje.
 
-**4. Subsumpce.** Vyživovací povinnost: dána zákonem i rozsudkem. Neplnění: prokázané nehrazení. Doba > 4 měsíce: naplněno (leden—duben). Nebezpečí nouze: matka s nízkým příjmem, dcera závislá na výživném — reálná nouze. Zavinění: O. mohl pracovat a platit, příjem zatajil — úmysl. Tvrzená nemajetnost je účelová, neboť O. fakticky vydělává.
-
-**5. Řešení.** O. naplnil § 196 odst. 1 v úmyslné formě. Tvrzená nemajetnost trestnost nevylučuje — rozhodují potenciální výdělkové možnosti a úmyslné vyhýbání se práci. Procesně: doložit faktický výdělek (svědci, zjištění o životní úrovni), vyčíslit dluh, prokázat nouzi oprávněné. Subsidiarita (§ 12 odst. 2): při úmyslném mizení a zastírání příjmů se neuplatní — TČ vzniká i bez vyčerpání exekuce. O. se může vyhnout trestu doplacením dluhu před rozsudkem (§ 197). Riziko: pokud by O. prokázal objektivní nemožnost platit (vážná nemoc bez nároku na dávky), zavinění by chybělo.
-
-**6. Varianty.** (a) O. ztratil práci pro vážný úraz, je v evidenci ÚP, dluh řeší a o situaci informoval — chybí zavinění/nouze, spíše civilní řešení. (b) Oprávněná D. je již zletilá s vlastním dostatečným příjmem — chybí znak nebezpečí nouze, TČ nevzniká.
+**4. Řešení.** Trestný čin není dán. Oprávněný musí výživné vymáhat exekučně, případně navrhnout zápis do evidence dlužníků; trestní oznámení má smysl až při nebezpečí nouze.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Nemám příjem, nemohu platit — chybí zavinění." Neutralizace: posuzují se reálné i potenciální výdělkové možnosti; úmyslné zbavení se příjmu nebo práce načerno znamená zaviněné neplnění.
-- *Protiargument:* „Mělo se nejdříve vyčerpat exekuční řízení (subsidiarita)." Neutralizace: subsidiarita ustupuje, jedná-li pachatel úmyslně — skrývá příjmy, mění zaměstnání, mizí; pak je trestní postih namístě i bez civilní cesty.
-- Slabé místo: prokázání „nebezpečí nouze" u oprávněného s vlastními zdroji; nutné doložit rozpočet domácnosti a závislost na výživném.
+- **„Neměl jsem příjem.“** Neutralizace: rozhoduje potenciální příjem podle § 913 odst. 2 o. z.; zkoumá se, zda se povinný nevzdal výdělku bez důležitého důvodu.
+- **„Dítě v nouzi nebylo, matka to zvládla.“** Neutralizace: nouze odvrácená pomocí příbuzných, dávkami nebo na úkor vlastních potřeb matky znak naplňuje. Obžaloba však musí nebezpečí nouze konkrétně prokázat (příjmy a výdaje domácnosti, dávky).
+- **Intertemporalita:** u skutků spáchaných do 31. 12. 2025 bez nebezpečí nouze je nutné zprostit obžaloby podle § 226 písm. b) tr. ř.; pravomocné tresty se nevykonají.
 
 ### H. Praktický závěr
 
-Nejčastěji stíhaný TČ hlavy. Klíčové znaky: zákonná vyživovací povinnost, neplnění déle než 4 měsíce a nebezpečí nouze oprávněného. Schopnost platit se měří podle reálných i potenciálních možností; účelová nemajetnost neomlouvá. Pachatel se může vyhnout trestu doplacením do rozsudku (§ 197).
+**Pro obhajobu:** prvně prověřit, zda je nebezpečí nouze tvrzeno a doloženo; u starších skutků uplatnit § 2 odst. 1 a čl. II bod 1 zákona č. 270/2025 Sb.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Doložit existenci a výši vyživovací povinnosti (zákon, rozsudek).
-- [ ] Prokázat dobu neplnění delší než 4 měsíce.
-- [ ] Zjistit reálné i potenciální výdělkové možnosti (vyloučit účelovou nemajetnost).
-- [ ] Doložit nebezpečí nouze oprávněného (rozpočet, závislost na výživném).
-- [ ] Posoudit formu zavinění (úmysl vs. nedbalost) a vhodnost subsidiarity.
-- [ ] Poučit pachatele o možnosti zániku trestnosti podle § 197.
+**Pro poškozeného:** doložit příjmy a výdaje domácnosti, pobírané dávky a pomoc příbuzných již v trestním oznámení.
 
-**Typicky rozhodné důkazy / podklady:** rozsudek o výživném, výpisy plateb a dluhu, evidence úřadu práce, doklady o příjmech a životní úrovni, svědectví o práci načerno, rozpočet domácnosti oprávněného.
+**Pro soud:** výrok musí výslovně popsat skutečnosti zakládající nebezpečí nouze; samotné uvedení dluhu nestačí.
+
 
 ---
 
-## § 196a — Zvláštní ustanovení o trestání (zákaz řízení)
+## § 196a — Zvláštní ustanovení o trestání
 
-### Pojem
-**Soud může uložit přiměřené omezení**, aby pachatel **§ 196** **se zdržel řízení motorových vozidel** — jako součást přiměřených omezení podle § 48 odst. 4 TZ.
+### A. Znění
 
-### Praktický dopad
-**Aktivní motivace** k placení výživného — pachateli, který má řidičský průkaz a kvůli němu si vydělává, hrozí jeho odejmutí. Soud uloží zejména, pokud je obava, že placení bude mařeno (např. „dlužník" žije bez příjmu, ale jezdí drahým autem).
+> Pachateli trestného činu zanedbání povinné výživy (§ 196) může soud uložit jako přiměřené omezení a přiměřené povinnosti uvedené v § 48 odst. 4 i přiměřené omezení, aby se zdržel řízení motorových vozidel. Toto přiměřené omezení soud uloží zejména tehdy, je-li důvodná obava, že povinnost uhradit dlužné výživné bude mařena nebo ztěžována.
 
-Pochází z **anglosaského pojetí** "no pay, no drive" — nutí povinného k plnění.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_196a), ověřeno 28. 12. 2026.*
+
+### B. Účel a chráněný zájem
+
+Zvláštní ustanovení o trestání rozšiřuje okruh přiměřených omezení, která lze pachateli zanedbání povinné výživy uložit, o zákaz řízení motorových vozidel. Účelem je vyvinout tlak na dobrovolné splnění vyživovací povinnosti.
+
+### C. Výklad znaků
+
+**Podmínky.** Omezení lze uložit tam, kde zákon s trestem spojuje přiměřená omezení (zejména podmíněné odsouzení podle § 82 odst. 2 a podmíněné odsouzení s dohledem podle § 85 odst. 2). Soud je uloží zejména tehdy, je-li důvodná obava, že povinnost uhradit dlužné výživné bude mařena nebo ztěžována.
+
+**Meze.** Omezení nesmí znemožnit výdělek, ze kterého má být výživné placeno. U řidiče z povolání je zpravidla nepřiměřené.
+
+**Upuštění.** Soud může od omezení upustit podle § 359 tr. ř., pokud pachatel dlužné výživné uhradil.
+
+**Sankce za porušení.** Řízení přes uložené omezení může zakládat přečin maření výkonu úředního rozhodnutí podle § 337 odst. 1 písm. a).
+
+### D. Vazby a vývoj
+
+- **Vznik:** ustanovení nebylo v původním návrhu (ST 410/0); bylo vloženo pozdější novelou [DOPLNIT — číslo novely ověřit v e-Sbírce].
+- **Novela č. 270/2025 Sb.:** text beze změny; po zúžení § 196 se uplatní jen u činů s nebezpečím nouze.
+
+### E. Judikatura
+
+- *NS* [6 Tz 74/2022](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8513397A774F9E10C12588DF00361433/$file/6 tz 74_2022.pdf?openElement) (ECLI:CZ:NS:2022:6.TZ.74.2022.1), rozsudek ze dne 27. 7. 2022. Zákaz řízení nesmí jít na úkor výdělkových možností pachatele; u řidiče z povolání je uložení omezení porušením zákona. Karta: [judikatura/NS/NS-6-Tz-74-2022.md](judikatura/NS/NS-6-Tz-74-2022.md)
+  > **Z odůvodnění:** „Skutková zjištění vyjádřená výše v bodě 14., odpovídající tvrzením obsaženým ve stížnosti pro porušení zákona, svědčí závěru, že okresní soud při vydání trestního příkazu vůbec nevzal v úvahu, že obviněný je zaměstnán jako řidič z povolání, z čehož plyne, že k výkonu svého zaměstnání, jež je zdrojem jeho příjmů a tedy potenciálních prostředků k hrazení výživného na nezletilé děti, potřebuje řidičský průkaz. Uložení přiměřeného omezení spočívajícího v tom, aby se v průběhu zkušení doby zdržel řízení motorových vozidel, jenž za jiných okolností může vést k pozitivnímu ovlivnění pachatele trestného činu zanedbání povinné výživy k plnění jeho zákonné povinnosti, bylo v posuzované věci zjevně kontraproduktivní, neboť ve své podstatě vytváří obviněnému překážku ve výkonu jeho zaměstnání a tudíž i dosahování odměny (mzdy) za tuto činnost. Přitom jak správně poukázal ministr spravedlnosti, u trestného činu zanedbání povinné výživy podle § 196 tr. […]“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** P. je opakovaně stíhán pro zanedbání výživného podle § 196, dluží na výživném 60 000 Kč. Formálně je veden jako nezaměstnaný a tvrdí nemajetnost, fakticky však provozuje neevidovanou autodopravu a po městě jezdí drahým vozem, který používá k výdělku. Soud zvažuje vedle podmíněného trestu uložit přiměřené omezení spočívající ve zdržení se řízení motorových vozidel. Účastníci: P. (odsouzený povinný), soud, oprávněné dítě. Důkazy: doklad o vlastnictví/užívání vozidla, zjištění o faktickém výdělku z dopravy, řidičské oprávnění P., výše dluhu.
+**1. Skutkový stav.** Pachatel zanedbání povinné výživy pracuje jako řidič kamionu. Soud mu při podmíněném odsouzení uloží, aby se ve zkušební době zdržel řízení motorových vozidel.
 
-**2. Právní otázka.** Lze P. uložit přiměřené omezení spočívající ve zdržení se řízení motorových vozidel podle § 196a ve spojení s § 48 odst. 4 TZ jako nástroj k vynucení placení výživného?
+**2. Otázka.** Je omezení přiměřené?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 196a — soud může pachateli § 196 uložit přiměřené omezení, aby se zdržel řízení motorových vozidel.
-- *Související ustanovení téhož zákona:* § 48 odst. 4 (přiměřená omezení a povinnosti u podmíněného odsouzení); § 196 (základní delikt); § 73 (trest zákazu činnosti — odlišení); § 82, § 85 (dohled, podmíněné propuštění).
-- *Související předpisy:* zákon č. 361/2000 Sb. o silničním provozu (řidičské oprávnění); § 910 OZ (vyživovací povinnost).
-- *Judikatura:* nosně — přiměřené omezení musí mít vztah k účelu (motivovat k plnění) a musí být přiměřené poměrům pachatele; nejde o trest zákazu činnosti, ale o omezení v rámci výchovného působení.
+**3. Úvaha.** Omezení připravuje pachatele o jediný zdroj příjmů, z něhož má výživné hradit; míjí se tedy účelem § 196a.
 
-**4. Subsumpce.** Pachatel § 196: dán (odsouzení). Vztah omezení k účelu: P. řízením vozidla vydělává a zároveň demonstruje schopnost platit — omezení cílí přímo na motivaci. Přiměřenost: omezení nesmí znemožnit legální obživu; zde je naopak namístě, protože výdělek je neevidovaný a slouží k vyhýbání se placení.
-
-**5. Řešení.** Soud může podle § 196a ve spojení s § 48 odst. 4 uložit P. přiměřené omezení zdržet se řízení motorových vozidel. Jde o pojetí „no pay, no drive" — tlak na povinného, jehož životní styl (drahé auto) kontrastuje s tvrzenou nemajetností. Omezení je vázáno na podmíněné odsouzení / dohled; jeho porušení může vést k výkonu trestu. Riziko/alternativa: pokud řízení tvoří jediný legální zdroj příjmu (profesionální řidič v zaměstnání), bylo by omezení kontraproduktivní a nepřiměřené — soud je neuloží.
-
-**6. Varianty.** (a) P. je řádně zaměstnaný řidič z povolání, výživné neplatí kvůli exekučně zatíženému příjmu — omezení by zničilo zdroj plnění, soud je neuloží. (b) P. po uložení omezení začne dluh splácet — účel je naplněn, omezení lze později zmírnit/zrušit.
+**4. Řešení.** Výrok o omezení je nezákonný; nápravu lze dosáhnout stížností pro porušení zákona nebo návrhem na upuštění podle § 359 tr. ř.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Zákaz řízení mě připraví o obživu a tím o možnost platit." Neutralizace: omezení se neukládá, je-li řízení jediným legálním zdrojem příjmu; míří na povinné, kteří řízením vydělávají načerno nebo demonstrují majetnost při tvrzené nemajetnosti.
-- *Protiargument:* „Jde o nepřípustný dvojí trest vedle zákazu činnosti." Neutralizace: § 196a není trest zákazu činnosti podle § 73, nýbrž přiměřené omezení podle § 48 odst. 4 s výchovně-motivačním účelem.
-- Slabé místo: vymahatelnost a kontrola dodržování omezení (faktické řízení i přes uložené omezení); nutná návaznost na dohled.
+- **Pro poškozeného:** omezení je účinné u pachatelů, kteří vozidlo potřebují k osobní potřebě, ne k výdělku.
+- **Pro obhajobu:** doložit pracovní smlouvu a závislost výdělku na řidičském oprávnění.
+- **Riziko:** porušení omezení vede k samostatnému trestnímu stíhání podle § 337.
 
 ### H. Praktický závěr
 
-§ 196a dává soudu nástroj „no pay, no drive": přiměřené omezení zdržet se řízení motorových vozidel jako tlak na pachatele zanedbání výživy. Ukládá se zejména tam, kde povinný demonstruje majetnost (drahé auto) nebo řízením vydělává načerno; neukládá se, je-li řízení jediným legálním zdrojem příjmu.
+**Pro obhajobu:** při hrozbě uložení omezení doložit profesní využití řidičského průkazu; po úhradě dluhu navrhnout upuštění.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit, zda je pachatel odsouzen/stíhán pro § 196.
-- [ ] Posoudit vztah omezení k účelu (motivace k placení) a jeho přiměřenost poměrům.
-- [ ] Zjistit, zda řízení není jediným legálním zdrojem příjmu pachatele.
-- [ ] Navázat omezení na podmíněné odsouzení / dohled a zajistit kontrolu.
+**Pro soud:** zdůvodnit obavu z maření úhrady a vliv omezení na příjem pachatele.
 
-**Typicky rozhodné důkazy / podklady:** rozhodnutí ve věci § 196, doklad o řidičském oprávnění a vozidle, zjištění o faktických výdělcích z řízení, výše dluhu, poměry pachatele.
 
 ---
 
-## § 197 — Účinná lítost u § 196
+## § 197 — Zvláštní ustanovení o účinné lítosti
 
-### Pojem
-**Trestní odpovědnost zaniká**, pokud:
-- TČ neměl **trvale nepříznivých následků**.
-- Pachatel **dodatečně splnil** svou povinnost.
-- Učinil tak **před vyhlášením rozsudku** soudem prvního stupně.
+### A. Znění
 
-### Specifika
-**Speciální účinná lítost** vedle obecné podle § 33 TZ:
-- Klíčový **motivační nástroj** — pachatel může se vyhnout trestu zaplacením dlužné částky před rozsudkem.
-- V praxi vysoký podíl případů, kde pachatel zaplatí dlužné výživné a OČTŘ zastavuje trestní stíhání podle § 172 odst. 1 písm. h) TŘ.
+> Trestní odpovědnost za trestný čin zanedbání povinné výživy (§ 196) zaniká, jestliže trestný čin neměl trvale nepříznivých následků a pachatel svou povinnost dodatečně splnil dříve, než soud prvního stupně počal vyhlašovat rozsudek.
+
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_197), ověřeno 28. 12. 2026.*
+
+### B. Účel a chráněný zájem
+
+Zvláštní účinná lítost vyjadřuje přednost uspokojení oprávněného před potrestáním povinného. Trestní odpovědnost zaniká, jestliže pachatel dluh dodatečně uhradí v zákonné lhůtě a čin neměl trvale nepříznivé následky.
+
+### C. Výklad znaků
+
+**Dodatečné splnění.** Pachatel musí uhradit celé výživné v rozsahu, v němž bylo jeho neplacení trestným činem; částečné splnění nestačí.
+
+**Lhůta.** Do doby, než soud prvního stupně počne vyhlašovat rozsudek. Úhrada po vyhlášení (i v odvolacím řízení) trestní odpovědnost neruší; může se projevit jen ve výměře trestu.
+
+**Trvale nepříznivé následky.** Nesmí jít o následky, které úhrada nenapraví (např. trvalé poškození zdraví nebo vývoje dítěte).
+
+**Kdo platí.** Rozhodující je, že plnění dorazí oprávněnému; může je za pachatele uhradit i třetí osoba. Plnění však musí být reálně doloženo (výpis z účtu, nikoli jen příkaz k úhradě).
+
+**Procesní důsledek.** Zastavení trestního stíhání [§ 172 odst. 1 písm. e) tr. ř.] nebo zproštění obžaloby [§ 226 písm. e) tr. ř.].
+
+### D. Vazby a vývoj
+
+- **Vztah k obecné účinné lítosti (§ 33):** § 197 je speciální.
+- **Novela č. 270/2025 Sb.:** text beze změny; nadále se vztahuje k § 196 v novém znění.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 194 a 195 návrhu; § 195 návrhu = dnešní § 197):
+
+> Zanedbání povinné výživy, včetně ustanovení o účinné lítosti (§ 194 a § 195) osnova upravuje v zásadě shodně s platným zněním, neboť judikatura v této oblasti je velmi stabilizovaná a v praxi tato ustanovení nečiní žádných podstatných potíží. S ohledem na četnější požadavky na zpřísnění postihu zanedbání povinné výživy, zejména též v případech opakovaného neplnění této povinnosti, dochází k mírnému navýšení trestních sazeb v míře odpovídající celkové koncepci nového trestního zákoníku a osnova doplňuje i nový znak v podobě zvlášť přitěžující okolnosti v odstavci 3, jenž zní: „byl-li za takový čin v posledních třech letech odsouzen nebo potrestán.“.
+
+### E. Judikatura
+
+- *NS* [7 Tdo 1079/2017](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/2DA0D85790D7F9FCC12588AF004602D2/$file/7 tdo 1079_2017.pdf?openElement) (ECLI:CZ:NS:2017:7.TDO.1079.2017.1), usnesení ze dne 11. 10. 2017. Účinnou lítost zakládá jen úplné dodatečné splnění vyživovací povinnosti v rozsahu, v němž bylo neplnění trestným činem. Karta: [judikatura/NS/NS-7-Tdo-1079-2017.md](judikatura/NS/NS-7-Tdo-1079-2017.md)
+  > **Z odůvodnění:** „Podmínka dodatečného splnění vyživovací povinnosti znamená, že pachatel musí dodatečně splnit vyživovací povinnost v tom rozsahu, v němž její neplnění bylo trestným činem, pro který je v dané věci stíhán. To znamená, že pokud byl trestný čin spáchán neplacením soudem stanoveného výživného, musí pachatel dodatečně zaplatit výživné ve výši, v jaké bylo jeho neplacení trestným činem. Podstatné přitom je, že uvažovanou podmínku účinné lítosti splňuje jen úplné dodatečné splnění vyživovací povinnosti. Dodatečným částečným splněním vyživovací povinnosti trestnost činu podle § 197 tr. zákoníku nezaniká.“
+- *NS* [8 Tdo 406/2022](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/3A32352E10D0B13CC12588AF004C9634/$file/8 tdo 406_2022.pdf?openElement) (ECLI:CZ:NS:2022:8.TDO.406.2022.1), usnesení ze dne 31. 5. 2022, kategorie B. Úhrada výživného až po vyhlášení rozsudku soudu prvního stupně trestní odpovědnost nezrušuje. Karta: [judikatura/NS/NS-8-Tdo-406-2022.md](judikatura/NS/NS-8-Tdo-406-2022.md)
+  > **Z odůvodnění:** „O takovou skutečnost nejde, zaplatil-li pachatel výživné až po vyhlášení rozsudku soudu prvního stupně, protože z hlediska trestní odpovědnosti pachatele trestného činu zanedbání povinné výživy podle § 196 tr. zákoníku má význam dodatečné splnění vyživovací povinnosti dříve, než soud prvního stupně počne vyhlašovat rozsudek, což vede za splnění dalších podmínek k trestní odpovědnosti pachatele k účinné lítosti podle § 197 tr. zákoníku. Takový důsledek nemá úhrada výživného před rozhodnutím soudu odvolacího o zamítnutí odvolání. Nejde proto o rozhodnou skutečnost, která je určující pro naplnění znaků trestného činu, a je bezpředmětná i s ohledem na znění dovolacího důvodu účinného do 31. 12. 2021.“
+- *NS* [8 Tdo 1009/2025](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/A1D995F618E26BE5C1258D4E0058F3CF/$file/8 Tdo 1009_2025.pdf?openElement) (ECLI:CZ:NS:2025:8.TDO.1009.2025.1), usnesení ze dne 12. 11. 2025. NS přisvědčil odvolacímu soudu, že úhradu je nutné reálně doložit (výpisem o připsání platby); pouhé potvrzení o zadání platby nestačí. Karta: [judikatura/NS/NS-8-Tdo-1009-2025.md](judikatura/NS/NS-8-Tdo-1009-2025.md)
+  > **Z odůvodnění:** „[…] do termínu prvního nařízeného veřejného zasedání o odvolání dne 8. 7. 2025 obviněný nedoložil jediný reálný doklad prokazující uhrazení dlužného výživného, k čemuž postačovalo v součinnosti s jeho rodiči předložení výpisu z účtu o tom, že platby reálně proběhly (nikoli pouhé potvrzení o provedení platby v internetovém bankovnictví). Dodal, že i v případě, že by zjistil, že dlužné výživné obviněný uhradil, nemohlo by to mít vliv na rozhodnutí o jeho vině, když účinnou lítost lze podle § 197 tr. zákoníku uplatnit do doby, než soud prvního stupně započne vyhlašovat rozsudek, pokud neměl čin trvale nepříznivých následků. Bylo plně v rukou obviněného a na jeho aktivitě, aby zajistil uhrazení výživného oprávněným osobám. Této své povinnosti se cíleně a dlouhodobě vyhýbal.“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Z. byl obžalován pro zanedbání výživy podle § 196 (dluh 45 000 Kč na výživném pro nezletilého syna). Po podání obžaloby, ale ještě před vyhlášením rozsudku soudu prvního stupně, Z. díky novému zaměstnání celý dluh i běžné výživné doplatil; oprávněný syn neutrpěl žádnou trvalou újmu (studuje, je zaopatřen). Účastníci: Z. (obžalovaný), oprávněný syn, matka, soud prvního stupně. Důkazy: doklad o úhradě celé dlužné částky, potvrzení matky o přijetí, datum platby ve vztahu k datu vyhlášení rozsudku, zjištění o absenci trvalých následků.
+**1. Skutkový stav.** Obviněný dluží 120 000 Kč. Den před hlavním líčením předloží potvrzení o zadání platby; peníze na účet matky dorazí až po vyhlášení rozsudku.
 
-**2. Právní otázka.** Zaniká trestní odpovědnost Z. podle § 197, doplatil-li dlužné výživné po podání obžaloby, avšak před vyhlášením odsuzujícího rozsudku soudem prvního stupně?
+**2. Otázka.** Zanikla trestní odpovědnost podle § 197?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 197 — zánik trestní odpovědnosti za § 196, neměl-li čin trvale nepříznivých následků a pachatel splnil povinnost dříve, než soud prvního stupně počal vyhlašovat rozsudek.
-- *Související ustanovení téhož zákona:* § 196 (delikt, na nějž se vztahuje); § 33 (obecná účinná lítost — odlišení); § 197 jako speciální (lex specialis).
-- *Související předpisy:* § 172 odst. 1 písm. h) a § 223 TŘ (zastavení trestního stíhání pro zánik trestnosti); § 910 OZ.
-- *Judikatura:* nosně — rozhodný okamžik je počátek vyhlašování rozsudku soudu prvního stupně; splnění povinnosti po tomto okamžiku (např. až v odvolacím řízení) účinky § 197 nevyvolá. Trvale nepříznivý následek je nutno posuzovat ve vztahu k oprávněné osobě.
+**3. Úvaha.** Rozhoduje, kdy bylo plnění oprávněnému poskytnuto a zda je doloženo před vyhlašováním rozsudku.
 
-**4. Subsumpce.** Trvale nepříznivý následek: nenastal (syn zaopatřen, studuje). Dodatečné splnění: celý dluh i běžné výživné uhrazen. Časová podmínka: platba proběhla před vyhlášením rozsudku prvního stupně — splněno. Všechny podmínky § 197 naplněny kumulativně.
-
-**5. Řešení.** Trestní odpovědnost Z. zaniká podle § 197. Soud (resp. již dříve OČTŘ) zastaví trestní stíhání podle § 172 odst. 1 písm. h) TŘ, popř. soud rozhodne o zastavení podle § 223 TŘ. § 197 je speciální vůči obecné účinné lítosti § 33 a má širší dosah — nevyžaduje dobrovolnost ani oznámení, postačí splnění povinnosti v zákonné lhůtě. Procesně klíčové je přesně doložit datum úhrady a vztah k vyhlášení rozsudku. Riziko: pokud by zůstal byť malý nedoplatek, nebo platba přišla po zahájení vyhlašování rozsudku, účinná lítost se neuplatní.
-
-**6. Varianty.** (a) Z. doplatil dluh až v odvolacím řízení — pozdě, § 197 se neuplatní (lhůta vázaná na první stupeň). (b) Dítě v důsledku dřívější nouze utrpělo trvalý nepříznivý následek (např. vážné zhoršení zdraví z podvýživy) — podmínka „bez trvale nepříznivých následků" není splněna, trestnost nezaniká.
+**4. Řešení.** Pokud úhrada před vyhlašováním rozsudku neproběhla nebo nebyla prokázána, účinná lítost nenastala. Obhajoba má předložit výpis o připsání platby.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Pachatel zaplatil jen účelově, aby unikl trestu — nejde o skutečnou lítost." Neutralizace: § 197 nevyžaduje vnitřní lítost ani dobrovolnost; je to objektivně koncipovaný motivační institut — postačí splnění povinnosti ve lhůtě a absence trvalých následků.
-- *Protiargument:* „Stačí obecná účinná lítost podle § 33." Neutralizace: § 197 je lex specialis s mírnějšími podmínkami (vázán na § 196), použije se přednostně.
-- Slabé místo: dokazování přesného data úhrady a úplnosti plnění; sporné posouzení „trvale nepříznivého následku" u dítěte.
+- **„Zaplatil jsem většinu.“** Neutralizace: částečné plnění účinnou lítost nezakládá.
+- **„Zaplatil jsem v odvolacím řízení.“** Neutralizace: lhůta končí počátkem vyhlašování rozsudku soudu prvního stupně.
+- **Riziko pro obhajobu:** spor o výši dluhu; doporučuje se uhradit částku podle obžaloby a výši sporovat civilně.
 
 ### H. Praktický závěr
 
-Speciální účinná lítost: trestnost zanedbání výživy zaniká, neměl-li čin trvale nepříznivý následek a pachatel dlužné výživné splnil před zahájením vyhlašování rozsudku soudu prvního stupně. Silný motivační nástroj vedoucí k zastavení stíhání podle § 172 odst. 1 písm. h) TŘ.
+**Pro obhajobu:** včas spočítat dluh podle obžaloby a doložit připsání celé částky.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit úplné splnění vyživovací povinnosti (dluh i běžné výživné).
-- [ ] Doložit datum úhrady ve vztahu k zahájení vyhlašování rozsudku prvního stupně.
-- [ ] Posoudit absenci trvale nepříznivých následků u oprávněného.
-- [ ] Navrhnout/rozhodnout o zastavení stíhání podle § 172 odst. 1 písm. h) TŘ.
+**Pro poškozeného:** potvrdit soudu přijetí plnění; zvážit, zda nevznikly trvale nepříznivé následky.
 
-**Typicky rozhodné důkazy / podklady:** doklad o úhradě a potvrzení oprávněného/matky, časový údaj o platbě a o vyhlášení rozsudku, zprávy o zdravotním a sociálním stavu oprávněného.
+**Pro soud:** v rozsudku výslovně uvést, proč účinná lítost nenastala.
+
 
 ---
 
 ## § 198 — Týrání svěřené osoby
 
-**Judikatura (z místních zdrojů):**
+### A. Znění
 
-- *NSS* [72 A 30/2022 - 28](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/721090) — 3. 4. 2024
-  > „Nejvyšší soud ve věci trestného činu týrání svěřené osoby podle § 198 zákona č. 40/2009 Sb., trestní zákoník, v usnesení ze dne 19. 7. 2022, sp. zn. 8 Tdo 564/2022, zdůraznil, že „ačkoliv v České republice nebylo dosud přikročeno k zákazu fyzických trestů na dětech, nelze zásadně takové metody tolerovat, poněvadž a priori představují zásah do tělesné integrity dítěte a ve svých důsledcích se nutně dotýkají lidské důstojnosti.“"
+> (1) Kdo týrá osobu, která je v jeho péči nebo výchově, bude potrestán odnětím svobody na jeden rok až pět let.
+> (2) Odnětím svobody na dvě léta až osm let bude pachatel potrestán,
+> a) spáchá-li čin uvedený v odstavci 1 zvlášť surovým nebo trýznivým způsobem,
+> b) způsobí-li takovým činem těžkou újmu na zdraví,
+> c) spáchá-li takový čin na jiném pro jeho skutečnou nebo domnělou rasu, příslušnost k etnické nebo sociální skupině, národnost, věk, pohlaví, sexuální orientaci, zdravotní postižení, politické přesvědčení, vyznání nebo proto, že je skutečně nebo domněle bez vyznání, anebo pro jeho skutečnou nebo domnělou příslušnost k jiné skupině osob,
+> d) spáchá-li takový čin nejméně na dvou osobách, nebo
+> e) páchá-li takový čin po delší dobu.
+> (3) Odnětím svobody na pět až dvanáct let bude pachatel potrestán, způsobí-li činem uvedeným v odstavci 1
+> a) těžkou újmu na zdraví nejméně dvou osob, nebo
+> b) smrt.
 
-### Pojem
-**Týrání osoby v péči nebo výchově** pachatele.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_198), ověřeno 28. 12. 2026.*
 
-Sazba: **1—5 let** (základ).
+### B. Účel a chráněný zájem
 
-### Pachatel = osoba s institucionální pečovatelskou rolí
-- Rodič vůči dítěti.
-- Adoptivní rodič, pěstoun.
-- Učitel vůči žáku v pobytovém zařízení.
-- Vychovatel v ústavu.
-- Vedoucí dětského tábora.
-- Pečovatel v domově pro seniory / v ústavu pro postižené.
+Chráněna je fyzická a psychická integrita osob, které jsou v péči nebo výchově pachatele (nejčastěji dětí). Vyšší sazba než u § 199 odráží zvýšenou bezbrannost svěřených osob.
 
-### Pojem „týrání"
-Judikatura NS (sp. zn. Tpjn 304/2014):
-- **Hrubé, citelné, opakované** ubližování (fyzické i psychické).
-- **Vyšší intenzita** než jednotlivý akt ublížení.
-- **Trvalejší charakter** (ale nemusí být dlouhodobé — i krátké období intenzivního týrání postačí).
+### C. Výklad znaků
 
-Mohlo by zahrnovat:
-- Bití, kopání, údery.
-- Hladovění, dehydratace záměrná.
-- **Psychické týrání** (zastrašování, ponižování, izolace).
-- Sexuální zneužívání (vedle § 187).
-- Vystavení **chladu, teplu** nepřiměřenému.
+**Vztah péče nebo výchovy.** U dětí jde o péči a výchovu rodičů představovanou rodičovskou odpovědností (§ 858 o. z.); dále o pěstouny, vychovatele, učitele, pečovatele v zařízeních.
 
-### Kvalifikované formy (odst. 2—3)
-- **2—8 let**: surovým/trýznivým způsobem, těžká újma, z nenávistné pohnutky, 2+ osob, po **delší dobu**.
-- **5—12 let**: těžká újma 2+ osob, **smrt**.
+**Týrání.** Zlé nakládání se svěřenou osobou, které se vyznačuje vyšším stupněm hrubosti a bezcitnosti a určitou trvalostí a které tato osoba pociťuje jako těžké příkoří. Trvalost se posuzuje podle intenzity; nevyžaduje se soustavnost ani delší doba [ta je samostatnou okolností podle odst. 2 písm. e)]. Týrat lze i opomenutím (např. odpíráním lékařské péče nebo stravy).
+
+**Výchovné důvody.** Nejsou omluvou, pokud použité prostředky přesahují pro dítě únosnou hranici a znamenají fyzické utrpení nebo psychické strádání spojené s ponižováním. Ne každé přísné výchovné opatření je však týráním.
+
+**Zavinění.** Úmysl; postačí nepřímý.
+
+**Kvalifikace (od 1. 1. 2026).** Odst. 2: zvlášť surový nebo trýznivý způsob (a), těžká újma na zdraví (b), **nově** předsudečný motiv (c), nejméně dvě osoby (d), delší doba (e). Odst. 3: těžká újma na zdraví nejméně dvou osob nebo smrt.
+
+### D. Vazby a vývoj
+
+- **Novela č. 270/2025 Sb.:** vloženo nové písm. c) v odst. 2 (předsudečná pohnutka); dosavadní písm. c) a d) se staly písm. d) a e). Rozhodnutí do 31. 12. 2025 citují „odst. 2 písm. c), d)“ ve významu dnešních písm. d), e).
+- **Vztah k § 199:** § 198 je speciální, je-li oběť zároveň svěřenou osobou i osobou žijící ve společném obydlí.
+- **Vztah k § 201:** souběh je možný, pokud týrání zároveň ohrožuje vývoj dítěte.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 196 návrhu; § 196 návrhu = dnešní § 198):
+
+> U trestného činu týrání svěřené osoby (§ 196) osnova doplňuje jen některé zvlášť přitěžující okolnosti, které vedle přísnějšího postihu těžších následků na životě nebo zdraví charakterizují způsob spáchání tohoto trestného činu, a to je-li páchán nejméně na dvou osobách.
+
+**Důvodová zpráva k novele č. 270/2025 Sb.** ([sněmovní tisk 861/0, PSP 9. VO](https://www.psp.cz/sqw/historie.sqw?o=9&T=861), k bodům 39 až 41, 43, 44, 47 až 54, 58, 86 až 88, 91 a 96 — předsudečná pohnutka):
+
+> Jedním z dlouhodobě uplatňovaných požadavků je požadavek na zajištění rovnocenné trestně právní ochrany poškozených, kteří jsou napadeni či je nich spáchán trestný čin z důvodu věku, zdravotního postižení, pohlaví či z důvodu své sexuální orientace, popř. z důvodu jejich příslušnosti k určité sociální skupině, neboť předsudečný motiv zde není adekvátně zohledňován. V těchto případech tedy soudce ukládá trest za spáchání trestného činu v základní skutkové podstatě (nejdou-li naplněny jiné znaky kvalifikované skutkové podstaty) a pohybuje se tak jen v základní trestní sazbě, což nemusí vždy umožňovat adekvátní postih daného skutku. Trestní právo tak nechrání výše vymezené skupiny rovným způsobem.
+> Aby došlo k doopravdy rovnocenné ochraně osob napadených z předsudečných důvodů, navrhuje se přihlížet k jako okolnosti podmiňující použití vyšší trestní sazby ke spáchání trestného činu na jiném pro jeho skutečnou nebo domnělou příslušnost k jakékoli skupině osob (skupině osob, které spojuje určitý sjednocující prvek). Příklady takovýchto skupin, resp. diskriminačních pohnutek opřených právě o tento sjednocující prvek, obsažené dnes v trestním zákoníku (nejčastěji diskriminace na základě rasy, příslušnosti k etnické skupině, národnosti, politického přesvědčení, vyznání nebo absence vyznání) se tak doplňují o další příklady – výčet předsudečných pohnutek se rozšiřuje výslovně o pohnutku založenou na věku, na zdravotním postižení, sexuální orientaci, na pohlaví a na příslušnosti k určité sociální skupině (osoby bez domova aj.).
+
+### E. Judikatura
+
+- *NS* [8 Tdo 679/2019](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/82EE1F813BA0E1F9C12588AF004C5F97/$file/8 tdo 679_2019.pdf?openElement) (ECLI:CZ:NS:2019:8.TDO.679.2019.1), usnesení ze dne 17. 7. 2019, kategorie A (rozhodnutí určené k publikaci ve Sbírce). U dítěte rozhoduje povaha, důraznost a intenzita výchovných metod; výchovný motiv nevylučuje týrání. Karta: [judikatura/NS/NS-8-Tdo-679-2019.md](judikatura/NS/NS-8-Tdo-679-2019.md)
+  > **Právní věta:** „U trestného činu týrání svěřené osoby podle § 198 tr. zákoníku, je-li týranou osobou dítě, je pro naplnění znaku „týrání“ třeba vždy posuzovat konkrétní povahu a důraznost použitých opatření a výchovných metod, intenzitu, s níž je působeno na fyzickou nebo psychickou integritu dítěte. Pokud užité prostředky a opatření přesahují pro dítě únosnou hranici a znamenají jeho fyzické utrpení nebo psychické strádání a jsou spojené s jeho ponižováním, čímž je ohroženo jeho blaho a tělesné nebo duševní zdraví, není podstatné, že pachatel trestá dítě z výchovných důvodů.“
+- *NS* [6 Tdo 659/2018](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/C2A90A7B5F1D7CEFC12588AF0045C392/$file/6 tdo 659_2018.pdf?openElement) (ECLI:CZ:NS:2018:6.TDO.659.2018.1), usnesení ze dne 30. 5. 2018. Týrání je zlé nakládání s vyšším stupněm hrubosti a bezcitnosti a určitou trvalostí; soustavnost se nevyžaduje a týrat lze i opomenutím. Karta: [judikatura/NS/NS-6-Tdo-659-2018.md](judikatura/NS/NS-6-Tdo-659-2018.md)
+  > **Z odůvodnění:** „Týráním je zlé nakládání se svěřenou osobou, vyznačující se vyšším stupněm hrubosti a bezcitnosti a určitou trvalostí, které tato osoba pociťuje jako těžké příkoří. K tomu je třeba uvést, že trvalost pachatelova jednání je nutno posuzovat v závislosti na intenzitě zlého nakládání. Nevyžaduje se, aby šlo o jednání soustavné nebo delší dobu trvající [srov. § 198 odst. 2 písm. d)]. Lze podle okolností činu dovodit, že týrání svěřené osoby ve smyslu znaků trestného činu podle § 198 se může stát i opomenutím povinné péče, k níž byl pachatel povinen, jestliže svěřená osoba vzhledem ke svému věku nebyla schopna sama se o sebe starat, například zanedbáním osobní hygieny dítěte, neposkytováním přiměřené stravy. Může jít o zlé nakládání působením fyzických útrap, ale i o zlé nakládání v oblasti psychické. Nevyžaduje se, aby u svěřené osoby vznikly následky na zdraví, ale musí jít o jednání, které týraná osoba pro jeho krutost, bezohlednost nebo bolestivost pociťuje jako těžké příkoří (srov. rozhodnutí Nejvyššího soudu ze dne 3. 6. 1983, sp. zn. 5 Tz 14/1983, publikované pod č. 20/1984 Sb. […]“
+- *NS* [8 Tdo 751/2025](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/747EB97B8F1FFC87C1258D34002C279E/$file/8 tdo 751_2025.pdf?openElement) (ECLI:CZ:NS:2025:8.TDO.751.2025.1), usnesení ze dne 24. 9. 2025. Ne každé přísné výchovné opatření je týráním, ale přísný „výchovný režim“ s nepřiměřenými tresty jím být může. Karta: [judikatura/NS/NS-8-Tdo-751-2025.md](judikatura/NS/NS-8-Tdo-751-2025.md)
+  > **Z odůvodnění:** „Z uvedeného plyne, že nikoliv každé přísné výchovné opatření proti dítěti musí být považováno za týrání. Obviněnou uplatněná obhajoba, že se z její strany jednalo pouze o přísnější výchovný režim (s občasnými excesy), který si vytvořila na základě osobní zkušenosti ze svého dětství a výchovy, z důvodu čehož jí chyběl potřebný náhled na nepřiměřenost jejích reakcí, které do jisté míry brala jako normu, však nemůže obstát. Posoudí-li se skutečnosti plynoucí ze skutkových zjištění, zejména v bodě týkajícím se nezletilých CCCCC a BBBBB, vůči nimž zejména obviněná v dovolání brojila, je nutné zdůraznit, že z nich je zjevné, že obviněná tyto nezletilé zcela nepřiměřeně trestala proto, že od nich vyžadovala preciznost a dobré výsledky ve škole, k čemuž ovšem používala prostředky a způsoby, které nebyly adekvátní chování dětí ani jakkoli akceptovatelné nebo omluvitelné, protože vedly k příkoří a trýzni obou poškozených. Z učiněných skutkových zjištění vyplynulo, že ve skutku popsané chování k dětem výrazně překročilo meze běžných výchovných metod. Podle § 884 odst. 2 obč. […]“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Vychovatel V. v dětském domově po dobu několika měsíců opakovaně tělesně i psychicky trestal svěřené děti: bil je vařečkou přes ruce, nutil je za trest stát hodiny v koutě, odpíral jim jídlo a před ostatními je ponižoval. Jedno dítě utrpělo opakované hematomy. Účastníci: V. (osoba mající svěřené děti ve výchově — institucionální pečovatelská role), poškozené děti (svěřené osoby), ředitel zařízení, OSPOD. Důkazy: lékařské zprávy o poraněních, výpovědi dětí a kolegů, záznamy zařízení, znalecký posudek k psychickým následkům.
+**1. Skutkový stav.** Otec po dobu jednoho roku trestá desetiletého syna za pomočování studenou sprchou, zavíráním na balkon a ponižováním před sourozenci.
 
-**2. Právní otázka.** Naplnil V. znak „týrání" podle § 198, anebo šlo o jednotlivé excesy v rámci (nepřípustných) výchovných metod nedosahující intenzity týrání?
+**2. Otázka.** Jde o týrání svěřené osoby, nebo o nevhodnou výchovu?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 198 odst. 1 — týrání osoby v péči nebo výchově pachatele; sazba 1—5 let.
-- *Související ustanovení téhož zákona:* § 199 (týrání osoby ve společném obydlí — častá kumulace u rodiče); § 195 (opuštění); § 145, § 146 (těžké/prosté ublížení na zdraví při samostatném posouzení); § 187 (pohlavní zneužití); § 198 odst. 2, 3 (kvalifikace — surovost, delší doba, těžká újma, smrt).
-- *Související předpisy:* § 857—858 OZ (povinnosti při výchově); zákon č. 359/1999 Sb. (sociálně-právní ochrana dětí); čl. 19 Úmluvy o právech dítěte (ochrana před násilím).
-- *Judikatura:* NS sp. zn. Tpjn 304/2014 — týrání je hrubé, citelné, opakované ubližování (fyzické i psychické) vyšší intenzity než jednotlivý akt, trvalejšího charakteru, byť i kratšího období. Dále nosný závěr citovaný v komentáři (NS 8 Tdo 564/2022): fyzické tresty na dětech zasahují tělesnou integritu a lidskou důstojnost a nelze je tolerovat.
+**3. Úvaha.** Opatření přesahují únosnou hranici, způsobují fyzické utrpení a psychické strádání spojené s ponižováním a trvají dlouho; výchovný motiv je nerozhodný.
 
-**4. Subsumpce.** Svěření do výchovy: vychovatel v domově — institucionální role naplněna. Týrání: opakovanost, hrubost, fyzická i psychická složka, vyšší intenzita a trvání několik měsíců — znaky týrání naplněny. Kvalifikace odst. 2: „po delší dobu" (měsíce) a případně „surovým způsobem" připadají v úvahu. Sporné: hranice mezi nepřípustnou výchovnou metodou a týráním — zde překročena soustavností a následky.
-
-**5. Řešení.** V. naplnil § 198 odst. 1, s ohledem na trvání pravděpodobně i kvalifikaci podle odst. 2 (delší doba). Jednotlivé akty se neposuzují izolovaně, nýbrž jako celek soustavného jednání. Procesně: kumulovat výpovědi dětí (s ohledem na zvláštní výslech nezletilých), lékařské a znalecké posudky. Pouhá nepřípustnost fyzických trestů sama o sobě nestačí — rozhoduje intenzita a soustavnost. Riziko/alternativa: kdyby šlo o jediný exces, posuzoval by se podle § 146 (ublížení na zdraví), nikoli jako týrání.
-
-**6. Varianty.** (a) Jednorázový pohlavek bez následků v afektu — nedosahuje týrání, nanejvýš přestupek či § 146. (b) Týrání vyústilo v těžkou újmu na zdraví u dvou a více dětí nebo ve smrt — kvalifikace podle odst. 2, resp. odst. 3 s výrazně vyšší sazbou.
+**4. Řešení.** Zločin týrání svěřené osoby podle § 198 odst. 1, 2 písm. e) TZ (páchání po delší dobu; u skutku do 31. 12. 2025 tehdejší písm. d).
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Šlo o (přísné) výchovné metody, ne o týrání." Neutralizace: judikatura (Tpjn 304/2014, NS 8 Tdo 564/2022) vymezuje týrání intenzitou a soustavností; fyzické tresty zasahující důstojnost a tělesnou integritu se netolerují.
-- *Protiargument:* „Každý skutek zvlášť je jen drobné ublížení." Neutralizace: týrání je souhrnné jednání — jednotlivé akty se hodnotí ve vzájemné souvislosti, nikoli izolovaně.
-- Slabé místo: dokazování psychického týrání a věrohodnost výpovědí nezletilých; nutnost znaleckého posudku a šetrného výslechu.
+- **„Šlo o výchovu.“** Neutralizace: rozhoduje intenzita a dopad na dítě, ne motiv.
+- **„Okolí si ničeho nevšimlo.“** Neutralizace: týrání probíhá typicky v soukromí; rozhodují výpovědi dětí a znalecké posudky.
+- **Riziko pro obžalobu:** jednotlivé ojedinělé excesy bez trvalosti nemusí dosáhnout intenzity týrání; zvážit § 201 nebo přestupek.
 
 ### H. Praktický závěr
 
-§ 198 chrání osoby svěřené do péče/výchovy (děti, klienti ústavů, senioři v zařízeních). Týrání = hrubé, citelné, opakované ubližování vyšší intenzity, posuzované jako celek. Klíčové je odlišit je od jednotlivého excesu a doložit soustavnost a intenzitu.
+**Pro obhajobu:** zpochybňovat trvalost a intenzitu, nikoli jen věrohodnost dětí.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Doložit svěření oběti do péče/výchovy pachatele (institucionální role).
-- [ ] Prokázat soustavnost, hrubost a intenzitu jednání (nikoli jediný akt).
-- [ ] Zahrnout fyzickou i psychickou složku týrání (znalecký posudek).
-- [ ] Posoudit kvalifikační okolnosti (surovost, delší doba, těžká újma, více osob, smrt).
-- [ ] Zajistit šetrný výslech nezletilých a součinnost OSPOD.
+**Pro poškozeného (opatrovníka dítěte):** zajistit znalecký posudek z pedopsychologie a zprávy OSPOD.
 
-**Typicky rozhodné důkazy / podklady:** lékařské zprávy o poraněních, znalecké posudky (psychika), výpovědi obětí a svědků, záznamy zařízení, dokumentace OSPOD.
+**Pro soud:** pečlivě rozlišit číslování písmen v odst. 2 podle doby spáchání činu.
+
 
 ---
 
-## § 199 — Týrání osoby žijící ve společném obydlí (klíčový TČ proti domácímu násilí)
+## § 199 — Týrání osoby žijící ve společném obydlí
 
-### Pojem
-**Týrání osoby blízké nebo jiné osoby žijící s pachatelem ve společném obydlí**.
+### A. Znění
 
-Sazba: **6 měsíců — 4 roky** (základ).
+> (1) Kdo týrá osobu blízkou nebo jinou osobu žijící s ním ve společném obydlí, bude potrestán odnětím svobody na šest měsíců až čtyři léta.
+> (2) Odnětím svobody na dvě léta až osm let bude pachatel potrestán,
+> a) spáchá-li čin uvedený v odstavci 1 zvlášť surovým nebo trýznivým způsobem,
+> b) způsobí-li takovým činem těžkou újmu na zdraví,
+> c) spáchá-li takový čin na jiném pro jeho skutečnou nebo domnělou rasu, příslušnost k etnické nebo sociální skupině, národnost, věk, pohlaví, sexuální orientaci, zdravotní postižení, politické přesvědčení, vyznání nebo proto, že je skutečně nebo domněle bez vyznání, anebo pro jeho skutečnou nebo domnělou příslušnost k jiné skupině osob,
+> d) spáchá-li takový čin nejméně na dvou osobách, nebo
+> e) páchá-li takový čin po delší dobu.
+> (3) Odnětím svobody na pět až dvanáct let bude pachatel potrestán, způsobí-li činem uvedeným v odstavci 1
+> a) těžkou újmu na zdraví nejméně dvou osob, nebo
+> b) smrt.
 
-### Klíčový TČ proti domácímu násilí
-**§ 199 je hlavním právním nástrojem** v boji proti **domestic violence** v ČR:
-- Mezi partnery (i bez sňatku — druh/družka).
-- Mezi rodičem a dospělým dítětem žijícím ve společné domácnosti.
-- Mezi sourozenci žijícími spolu.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_199), ověřeno 28. 12. 2026.*
 
-### Klíčové odlišení od § 198 (týrání svěřené)
-- **§ 198** = pachatel má **institucionální péči** o oběť (právní povinnost pečovat).
-- **§ 199** = pachatel **žije s obětí ve společném obydlí**, ale není nezbytně její pečující.
+### B. Účel a chráněný zájem
 
-Často **kumulace** obou: rodič týrá vlastní dítě → § 198 (svěření) + § 199 (společné obydlí).
+Chráněnými zájmy jsou zdraví a důstojnost osob blízkých a jiných osob, které s pachatelem žijí ve společném obydlí. Ustanovení reaguje na specifickou závislost mezi spolužijícími osobami a na jejich ztíženou možnost obydlí opustit.
 
-### Pojem „týrání"
-Stejný jako u § 198 — opakované, hrubé, citelné ubližování psychické nebo fyzické.
+### C. Výklad znaků
 
-### Kvalifikované formy (odst. 2—3)
-Identická konstrukce jako u § 198:
-- **2—8 let**: surovost, těžká újma, nenávistná pohnutka, 2+ osob, **po delší dobu**.
-- **5—12 let**: těžká újma 2+ osob nebo **smrt**.
+**Oběť.** Osoba blízká (§ 125) nebo jiná osoba, která s pachatelem fakticky sdílí obydlí. Nevyžaduje se, aby týrání probíhalo jen v obydlí; rozhoduje faktické soužití.
 
-### Klíčová judikatura
-- **NS sp. zn. 3 Tdo 440/2023** — k pojmu „týrání" u § 199.
-- **NS sp. zn. 8 Tdo 1094/2019** — k odlišení týrání od jednotlivých skutků ublížení.
-- **ESLP věc Kontrová proti SR** — povinnost státu chránit oběti domácího násilí.
+**Týrání.** Zlé nakládání vyznačující se vyšším stupněm hrubosti, necitelnosti a bezohlednosti a určitou trvalostí, které oběť pociťuje jako těžké příkoří. Může jít i o psychické útrapy bez zranění. Nestačí, že se chování vymykalo běžnému soužití nebo že docházelo k ojedinělým atakům menší intenzity.
 
-### Vztah k institutu vykázání
-**§ 199 + civilní zákony**:
-- **Zákon o policii ČR (§ 44 a násl.)** — vykázání pachatele z bydliště na 10 dní (administrativní).
-- **OZ (§ 751)** — soudní vykázání pachatele domácího násilí.
+**Domácí násilí a týrání.** Nejde o totožné pojmy: domácí násilí je pojem širší a v některém ohledu užší. Ne každé týrání podle § 199 má znaky domácího násilí a naopak.
 
-Tyto **civilní/administrativní** nástroje se používají souběžně se stíháním podle § 199.
+**Zavinění.** Úmysl.
+
+**Kvalifikace (od 1. 1. 2026).** Shodné s § 198 odst. 2 a 3, včetně nového písm. c) (předsudečný motiv) a přečíslování písm. d) a e).
+
+**Sazba.** Odst. 1: šest měsíců až čtyři léta (mírnější než u § 198).
+
+### D. Vazby a vývoj
+
+- **Vývoj:** předchůdce § 215a tr. zák. (účinný od 1. 6. 2004).
+- **Novela č. 270/2025 Sb.:** nové písm. c) v odst. 2, přečíslování písm. d) a e) (viz § 198).
+- **Vazby:** § 198 (speciální), § 354 (nebezpečné pronásledování), vykázání podle § 44 zákona o policii.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 197 návrhu; § 197 návrhu = dnešní § 199):
+
+> V souladu s již v minulosti předloženými a projednávanými návrhy na úpravu tzv. domácího násilí osnova upravuje také týrání osoby žijící ve společném obydlí (§ 197), neboť je třeba vyjádřit specifický znak tohoto trestného činu, že pachatelé, kteří týrají jiné osoby, tak činí vůči osobám blízkým a dalším osobám žijícím s nimi ve společném obydlí, v důsledku čehož je u nich dána specifická forma vzájemné závislosti vyplývající ze skutečnosti, že tyto osoby obývají společné obydlí, a proto jsou mezi nimi vytvořeny zvláštní vztahy vyplývající ze společného bydliště a zpravidla též mají ztíženou možnost toto společné obydlí opustit. Týrání se bude podle osnovy týkat jak osob blízkých (§ 123), tak i jiných osob žijících ve společném obydlí. Pod pojmem „týrání“ soudní praxe rozumí zlé nakládání s osobou žijící s pachatelem ve společné domácnosti, vyznačující se vyšším stupněm hrubosti a bezcitnosti a určitou trvalostí, které tato osoba pociťuje jako těžké příkoří (může jít o bití, pálení či jiné tělesné poškozování, ale i psychické a sexuální násilí, vydírání nebo zneužívání, vyhrožování, nucení k ponižujícím úsluhám, k žebrotě nebo činnostem, které týranou osobu neúměrně fyzicky nebo psychicky zatěžují apod.). K tomu je třeba uvést, že trvalost pachatelova jednání je nutno posuzovat v závislosti na intenzitě zlého nakládání. Nevyžaduje se, aby šlo o jednání soustavné nebo delší dobu trvající [srov. odstavec 2 písm. d)]. Může jít, jak již bylo naznačeno, o zlé nakládání působením fyzických útrap, ale i o zlé nakládání v oblasti psychické. […]
+
+**Důvodová zpráva k novele č. 270/2025 Sb.** ([sněmovní tisk 861/0, PSP 9. VO](https://www.psp.cz/sqw/historie.sqw?o=9&T=861), k bodům 39 až 41, 43, 44, 47 až 54, 58, 86 až 88, 91 a 96 — předsudečná pohnutka):
+
+> Jedním z dlouhodobě uplatňovaných požadavků je požadavek na zajištění rovnocenné trestně právní ochrany poškozených, kteří jsou napadeni či je nich spáchán trestný čin z důvodu věku, zdravotního postižení, pohlaví či z důvodu své sexuální orientace, popř. z důvodu jejich příslušnosti k určité sociální skupině, neboť předsudečný motiv zde není adekvátně zohledňován. V těchto případech tedy soudce ukládá trest za spáchání trestného činu v základní skutkové podstatě (nejdou-li naplněny jiné znaky kvalifikované skutkové podstaty) a pohybuje se tak jen v základní trestní sazbě, což nemusí vždy umožňovat adekvátní postih daného skutku. Trestní právo tak nechrání výše vymezené skupiny rovným způsobem.
+> Aby došlo k doopravdy rovnocenné ochraně osob napadených z předsudečných důvodů, navrhuje se přihlížet k jako okolnosti podmiňující použití vyšší trestní sazby ke spáchání trestného činu na jiném pro jeho skutečnou nebo domnělou příslušnost k jakékoli skupině osob (skupině osob, které spojuje určitý sjednocující prvek). Příklady takovýchto skupin, resp. diskriminačních pohnutek opřených právě o tento sjednocující prvek, obsažené dnes v trestním zákoníku (nejčastěji diskriminace na základě rasy, příslušnosti k etnické skupině, národnosti, politického přesvědčení, vyznání nebo absence vyznání) se tak doplňují o další příklady – výčet předsudečných pohnutek se rozšiřuje výslovně o pohnutku založenou na věku, na zdravotním postižení, sexuální orientaci, na pohlaví a na příslušnosti k určité sociální skupině (osoby bez domova aj.).
+
+### E. Judikatura
+
+- *NS* [7 Tdo 119/2025](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/0843CD68E03E0F46C1258D01000A5823/$file/7 tdo 119_2025.pdf?openElement) (ECLI:CZ:NS:2025:7.TDO.119.2025.1), rozsudek ze dne 30. 4. 2025, kategorie B. Týrání podle § 199 se liší od § 198 tím, že oběť není pachateli svěřena; pojmy týrání a domácí násilí nejsou totožné. Karta: [judikatura/NS/NS-7-Tdo-119-2025.md](judikatura/NS/NS-7-Tdo-119-2025.md)
+  > **Z odůvodnění:** „Zásadní rozdíl od trestného činu týrání svěřené osoby spočívá v tom, že poškozený není osobou svěřenou péči pachatele, tedy jakkoli pachateli primárně podrobenou, nýbrž osobou, která se do pozice oběti dostala na základě obývání společného obydlí s pachatelem a dalších okolností. V tomto směru existují podstatné rozdíly podle konkrétní situace – může jít o týrání seniorů, ale také jiných příbuzných, dále tělesně či mentálně postižených osob aj., nejčastěji ale jde o manželku, družku či partnerku pachatele, která je svéprávná a není nijak významně tělesně ani duševně postižena. Rozdíl od trestného činu týrání svěřené osoby je tudíž diametrální. Nicméně znak „týrání“ je zde judikaturou vykládán shodně, takže je k dispozici judikaturní výklad dlouhodobě ustálený.“
+- *NS* [7 Tdo 725/2024](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8C5A03045E4C92C7C1258C83001B8D5E/$file/7 Tdo 725_2024.pdf?openElement) (ECLI:CZ:NS:2025:7.TDO.725.2024.1), rozsudek ze dne 5. 3. 2025. Týrání nevyžaduje zranění; může spočívat i v psychických útrapách, vyšší stupeň hrubosti se posuzuje u jednání jako celku. Karta: [judikatura/NS/NS-7-Tdo-725-2024.md](judikatura/NS/NS-7-Tdo-725-2024.md)
+  > **Z odůvodnění:** „Týráním se rozumí takové zlé nakládání s osobou blízkou žijící s pachatelem ve společném obydlí, které se vyznačuje vyšším stupněm hrubosti, necitelnosti a bezohlednosti a též určitou trvalostí, které tato osoba pociťuje jako těžké příkoří (srov. např. rozhodnutí uveřejněné pod č. 20/2006 Sb. rozh. tr.). Není nutné, aby u týrané osoby vznikly nějaké následky na zdraví v podobě zranění či jiné obdobné újmy. Souvisí to s tím, že týrání nemusí mít nutně jen povahu fyzického násilí, ale může spočívat i v působení psychických útrap. Vyšší stupeň hrubosti a bezcitnosti je požadavek, který se vztahuje k jednání pachatele jako celku. Jednotlivé dílčí akty jednání pachatele, jsou-li posuzovány izolovaně samy o sobě, nemusí být nutně příliš závažné. Podstatné je, že vyššího stupně hrubosti a bezcitnosti dosahují v kontextu daném konkrétními okolnostmi, za nichž k nim dochází, svou povahou, návazností, četností, opakováním, stupňováním, charakterem vzájemného vztahu pachatele a týrané osoby apod. […]“
+- *NS* [3 Tdo 262/2026](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/1378CE3F564A3FB2C1258E2A001BB572/$file/3 Tdo 262_2026.pdf?openElement) (ECLI:CZ:NS:2026:3.TDO.262.2026.1), usnesení ze dne 13. 5. 2026. Rozhoduje faktické sdílení společného obydlí, nikoli místo, kde k týrání dochází. Karta: [judikatura/NS/NS-3-Tdo-262-2026.md](judikatura/NS/NS-3-Tdo-262-2026.md)
+  > **Z odůvodnění:** „Objektem trestného činu týrání osoby žijící ve společném obydlí je zájem společnosti na ochraně osob před tzv. domácím násilím, tedy na ochraně osob, které jsou ve vztahu k pachateli osobami blízkými či jinými osobami žijícími s pachatelem ve společném obydlí. Objektivní stránka spočívá v tom, že pachatel týrá osobu, která s ním žije ve společném obydlí, ať už se jedná o osobu jemu blízkou, nebo jinou osobu, která společně s ním příslušné obydlí obývá. Pro naplnění znaků skutkové podstaty není zapotřebí, aby k násilnostem či jiným formám týrání docházelo výhradně ve společném obydlí pachatele a poškozeného, rozhodující je, zda spolu fakticky společné obydlí obývají, nikoli to, kde se pachatel týrání dopouští.“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Manžel M. po dobu několika let opakovaně psychicky i fyzicky napadá manželku Ž., s níž žije ve společné domácnosti: pravidelně ji uráží a ponižuje, kontroluje její pohyb a kontakty, několikrát ji udeřil, vyhrožuje jí; eskalace vede k tomu, že Ž. žije v trvalém strachu. Účastníci: M. (pachatel žijící ve společném obydlí s obětí), Ž. (osoba blízká), Policie ČR (vykázání), civilní soud (předběžné opatření). Důkazy: lékařské zprávy o poraněních, záznamy o předchozích zásazích policie, výpovědi sousedů, znalecký posudek k psychickému stavu oběti, případně audio/SMS doklady výhrůžek.
+**1. Skutkový stav.** Druh po dobu dvou let ponižuje družku, kontroluje jí telefon, vyhrožuje jí bitím, rozbíjí věci a příležitostně jí dá facku. Zranění nevznikla.
 
-**2. Právní otázka.** Naplnilo jednání M. znak „týrání osoby žijící ve společném obydlí" podle § 199, a jak se vztahuje k institutu vykázání a souběhu s ublížením na zdraví?
+**2. Otázka.** Je dán zločin podle § 199 odst. 1, 2 písm. e)?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 199 odst. 1 — týrání osoby blízké nebo jiné osoby žijící s pachatelem ve společném obydlí; sazba 6 měsíců — 4 roky; klíčový nástroj proti domácímu násilí.
-- *Související ustanovení téhož zákona:* § 198 (týrání svěřené — častá kumulace, týrá-li pachatel zároveň osobu ve své péči); § 145, § 146 (ublížení na zdraví); § 353, § 354 (nebezpečné vyhrožování a pronásledování); § 199 odst. 2, 3 (kvalifikace — surovost, delší doba, těžká újma, smrt).
-- *Související předpisy:* § 44 a násl. zákona č. 273/2008 Sb. o Policii ČR (vykázání na 10 dní); § 751—753 OZ (soudní vykázání pachatele domácího násilí); § 400 a násl. ZŘS (předběžná opatření ve věci ochrany proti domácímu násilí).
-- *Judikatura:* NS sp. zn. 3 Tdo 440/2023 (pojem týrání u § 199) a NS 8 Tdo 1094/2019 (odlišení týrání od jednotlivých skutků ublížení); ESLP věc Kontrová proti SR — pozitivní povinnost státu chránit oběti domácího násilí.
+**3. Úvaha.** Psychické útrapy, stupňující se zastrašování a dlouhodobost naplňují vyšší stupeň hrubosti a trvalost; následky na zdraví se nevyžadují.
 
-**4. Subsumpce.** Společné obydlí / osoba blízká: manželé v jedné domácnosti — naplněno. Týrání: dlouhodobost (roky), opakovanost, kombinace fyzického a psychického násilí, kontrola a izolace — vyšší intenzita než jednotlivý skutek, znaky týrání naplněny. Kvalifikace odst. 2: „po delší dobu" naplněno; surovost dle konkrétní intenzity. Sporné: rozlišení dílčích útoků a jejich pojetí jako jednoho pokračujícího týrání.
-
-**5. Řešení.** M. naplnil § 199 odst. 1, s ohledem na dobu trvání pravděpodobně i kvalifikaci podle odst. 2. Trestní stíhání běží souběžně s administrativním vykázáním (§ 44 zákona o policii) a civilním soudním vykázáním (§ 751 OZ, předběžné opatření). Vykázání chrání oběť okamžitě; trestní postih řeší odpovědnost. Procesně: zajistit bezpečí oběti, dokumentovat eskalaci, využít znalecký posudek. Souběh s § 145/§ 146 jen u samostatně závažnějšího ublížení; nebezpečné vyhrožování (§ 353) může být konzumováno týráním. Riziko/alternativa: ojedinělé hádky bez soustavnosti by nedosáhly týrání.
-
-**6. Varianty.** (a) Jediný incident fyzického napadení v afektu bez soustavnosti — § 146 (ublížení na zdraví), nikoli § 199. (b) Pachatel týrá ve společném obydlí zároveň své nezletilé dítě, které má v péči — kumulace § 199 + § 198 (svěřená osoba).
+**4. Řešení.** Zločin týrání osoby žijící ve společném obydlí podle § 199 odst. 1, 2 písm. e).
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Šlo o běžné manželské konflikty, ne o týrání." Neutralizace: judikatura (3 Tdo 440/2023, 8 Tdo 1094/2019) vymezuje týrání jako soustavné jednání vyšší intenzity; rozhoduje dlouhodobost, opakovanost a dopad na oběť.
-- *Protiargument:* „Postačí civilní vykázání, trestní represe je nepřiměřená." Neutralizace: vykázání a trestní postih plní odlišné funkce a uplatňují se souběžně; stát má dle ESLP (Kontrová) pozitivní povinnost oběť chránit.
-- Slabé místo: důkazní nouze u násilí „za zavřenými dveřmi" — závislost na výpovědi oběti, riziko jejího odvolání; nutné komplexně dokumentovat eskalaci a opřít se o znalecké posouzení.
+- **„Byly to běžné hádky.“** Neutralizace: posuzuje se jednání jako celek, jeho stupňování a dopad na oběť.
+- **„Nežili jsme spolu.“** Neutralizace: rozhoduje faktické soužití; přerušované bydlení může stačit. Riziko pro obžalobu: krátkodobá setkání bez soužití nestačí.
+- **Riziko:** závislost obvinění na výpovědi oběti; zajistit podpůrné důkazy (zprávy lékařů, záznamy policie, svědci).
 
 ### H. Praktický závěr
 
-§ 199 je hlavním trestněprávním nástrojem proti domácímu násilí: postihuje soustavné týrání osoby blízké nebo spolubydlící. Odlišuje se od § 198 (tam jde o institucionální péči). Uplatňuje se souběžně s vykázáním podle zákona o policii a s civilním soudním vykázáním (§ 751 OZ).
+**Pro obhajobu:** zkoumat intenzitu a trvalost, faktické soužití a věrohodnost.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Doložit společné obydlí / status osoby blízké.
-- [ ] Prokázat soustavnost a intenzitu týrání (fyzické i psychické), nikoli jednotlivý skutek.
-- [ ] Dokumentovat eskalaci a předchozí zásahy (policie, lékaři, svědci).
-- [ ] Zajistit okamžitou ochranu oběti (vykázání podle zákona o policii, předběžné opatření, § 751 OZ).
-- [ ] Posoudit kvalifikaci (delší doba, surovost, těžká újma, smrt) a souběh s § 145/§ 146/§ 353.
+**Pro poškozeného:** využít vykázání, předběžné opatření podle o. s. ř. a postavení zvlášť zranitelné oběti.
 
-**Typicky rozhodné důkazy / podklady:** lékařské a znalecké zprávy, záznamy o předchozích policejních zásazích a vykázáních, výpovědi oběti a svědků, SMS/audio doklady výhrůžek, dokumentace předběžných opatření.
+**Pro soud:** rozlišit týrání od pouhého konfliktního soužití a od samostatných činů (§ 146, § 354).
+
 
 ---
 
-## § 200 — Únos dítěte a osoby s duševní poruchou
+## § 200 — Únos dítěte a osoby stižené duševní poruchou
 
-### Pojem (odst. 1)
-**Odnětí dítěte nebo osoby s duševní poruchou z opatrování** osoby s pečovatelskou povinností (rodič, opatrovník, ústav).
+### A. Znění
 
-Sazba: **až 3 roky**.
+> (1) Kdo dítě nebo osobu stiženou duševní poruchou odejme z opatrování toho, kdo má podle jiného právního předpisu nebo podle úředního rozhodnutí povinnost o ně pečovat, bude potrestán odnětím svobody až na tři léta.
+> (2) Odnětím svobody na jeden rok až pět let bude pachatel potrestán,
+> a) spáchá-li čin uvedený v odstavci 1 v úmyslu opatřit sobě nebo jinému majetkový prospěch, nebo
+> b) ohrozí-li takovým činem mravní vývoj unesené osoby.
+> (3) Odnětím svobody na dvě léta až osm let bude pachatel potrestán,
+> a) spáchá-li čin uvedený v odstavci 1 jako člen organizované skupiny,
+> b) způsobí-li činem uvedeným v odstavci 1 těžkou újmu na zdraví, nebo
+> c) získá-li takovým činem pro sebe nebo pro jiného značný prospěch.
+> (4) Odnětím svobody na tři léta až deset let bude pachatel potrestán,
+> a) způsobí-li činem uvedeným v odstavci 1 smrt, nebo
+> b) získá-li takovým činem pro sebe nebo pro jiného prospěch velkého rozsahu.
+> (5) Příprava je trestná.
 
-### Klíčové uplatnění
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_200), ověřeno 28. 12. 2026.*
 
-**Rodičovské únosy:**
-- Rozvedený rodič **odveze dítě** druhému rodiči, který má dítě v péči.
-- Klíčové po rozhodnutí soudu o péči (§§ 906—907 OZ).
-- **Mezinárodní rozměr** — Haagská úmluva o občanskoprávních aspektech mezinárodních únosů dětí (č. 34/1998 Sb.).
+### B. Účel a chráněný zájem
 
-**Únosy duševně postižených:**
-- Pachatel odveze imobilního seniora s demencí z domova důchodců.
-- Specifické únosy za účelem vykořisťování / dědictví / pojistných podvodů.
+Chráněno je právo a povinnost osob pečujících o dítě nebo osobu stiženou duševní poruchou tuto péči vykonávat a zájem chráněné osoby na nerušené péči.
 
-### Kvalifikované formy
-- 1—5 let (odst. 2): majetkový prospěch, ohrožení mravního vývoje.
-- 2—8 let (odst. 3): organizovaná skupina, těžká újma, značný prospěch.
-- 3—10 let (odst. 4): smrt, velkého rozsahu.
+### C. Výklad znaků
 
-### Příprava trestná (odst. 5)
+**Odejmutí z opatrování.** Zásah, kterým se znemožní další péče oprávněné osoby: odvedení, odnesení, odvezení nebo zadržení. Nerozhoduje, zda trvale, nebo jen přechodně.
+
+**Rodič jako pachatel.** Pachatelem může být i rodič, jemuž dítě nebylo svěřeno. Odmítne-li však rodič vrátit dítě po styku uskutečněném na základě dohody nebo soudní úpravy, postupuje se nejprve civilními prostředky (výkon rozhodnutí); trestní odpovědnost podle § 200 tu zpravidla nepřichází v úvahu.
+
+**Kvalifikace.** Úmysl opatřit prospěch nebo ohrožení mravního vývoje (odst. 2); organizovaná skupina, těžká újma na zdraví, značný prospěch (odst. 3); smrt nebo prospěch velkého rozsahu (odst. 4). Příprava je trestná (odst. 5).
+
+### D. Vazby a vývoj
+
+- **Novela č. 270/2025 Sb.:** v odst. 1 vypuštěna alternativa peněžitého trestu (peněžitý trest lze nadále ukládat podle obecné úpravy).
+- **Vazby:** § 170, § 171 (omezování osobní svobody), § 168 (obchodování s lidmi); civilní výkon rozhodnutí podle z. ř. s.; Haagská úmluva o mezinárodních únosech dětí.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 198 návrhu; § 198 návrhu = dnešní § 200):
+
+> U trestného činu únosu dítěte a osoby stižené duševní poruchou (§ 198) vychází osnova v podstatě z platného znění této skutkové podstaty, když upřesňuje pouze její název vzhledem k jejímu obsahu. Dále u tohoto trestného činu zpřísňuje trestní postih kvalifikovaných skutkových podstat při zavedení dalších okolností podmiňujících použití vyšší trestní sazby, které se vážou na těžší následky zejména na zdraví a životě (těžká újma na zdraví a smrt), a na získání značného prospěchu nebo prospěchu velkého rozsahu.
+
+**Důvodová zpráva k novele č. 270/2025 Sb.** ([sněmovní tisk 861/0, PSP 9. VO](https://www.psp.cz/sqw/historie.sqw?o=9&T=861), k bodům 42, 45, 46 a 84 — vypuštění peněžitého trestu ze sazeb):
+
+
+
+### E. Judikatura
+
+- *NS* [11 Tdo 424/2018](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/8C787E1F91937969C12588AE0078E5EF/$file/11 tdo 424_2018.pdf?openElement) (ECLI:CZ:NS:2018:11.TDO.424.2018.1), usnesení ze dne 31. 10. 2018. Odejmutím z opatrování je zásah znemožňující další péči; při nevrácení dítěte po styku je nutné postupovat nejprve civilně. Karta: [judikatura/NS/NS-11-Tdo-424-2018.md](judikatura/NS/NS-11-Tdo-424-2018.md)
+  > **Z odůvodnění:** „[…] odpovědnost podle § 200 tr. zákoníku však nepřichází v úvahu tehdy, jestliže rodič odmítá vrátit dítě druhému rodiči, kterému bylo dítě svěřeno soudem do výchovy, po návštěvě dítěte uskutečněné na základě dohody rodičů nebo na základě soudní úpravy styku rodiče s dítětem. V takovém případě je totiž nutno postupovat nejprve podle příslušných opatření občanskoprávního charakteru směřujících k výkonu rozhodnutí soudu nebo soudem schválené dohody o výchově nezletilých dětí, včetně úpravy styku s dítětem a jen když tato opatření zůstala bezvýsledná, přichází v úvahu odpovědnost za trestný čin maření výkonu úředního rozhodnutí a vykázání podle § 337 odst. 4 tr. zákoníku (viz rozhodnutí Nejvyššího soudu publikované pod č. 53/1980 Sb. rozh. tr.).“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Rozvedený otec O., jemuž soud nesvěřil dceru D. (8 let) do péče (péče přiznána matce podle § 907 OZ), vyzvedne dceru z předem dohodnutého styku, ale místo vrácení matce ji bez jejího souhlasu odveze do zahraničí s úmyslem tam s ní trvale žít a znemožnit matce kontakt. Účastníci: O. (rodič bez práva určit místo pobytu dítěte), D. (unesené dítě), matka (osoba mající dítě v péči), ústřední orgán pro mezinárodní únosy (ÚMPOD). Důkazy: rozsudek o svěření do péče, doklad o vycestování (letenka, hraniční záznam), komunikace O. o úmyslu zůstat v zahraničí, oznámení matky.
+**1. Skutkový stav.** Otec, jehož styk s dítětem upravuje soud, si dítě na víkend vyzvedne a matce je nevrátí. Odjede s ním k příbuzným.
 
-**2. Právní otázka.** Naplnil O. § 200 odst. 1 (odnětí dítěte z opatrování osoby, která o ně má pečovat), ačkoli je sám rodičem s rodičovskou odpovědností?
+**2. Otázka.** Jde o únos dítěte?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 200 odst. 1 — odnětí dítěte (nebo osoby s duševní poruchou) z opatrování toho, kdo má podle zákona nebo rozhodnutí povinnost o ně pečovat; sazba až 3 roky; příprava trestná (odst. 5).
-- *Související ustanovení téhož zákona:* § 200 odst. 2—4 (kvalifikace — majetkový prospěch, ohrožení vývoje, organizovaná skupina, smrt); § 201 (ohrožování výchovy — odlišení); § 337 odst. 1 (maření výkonu úředního rozhodnutí — souběh při porušení rozsudku o péči).
-- *Související předpisy:* § 906—907 OZ (rozhodování o péči); Haagská úmluva o občanskoprávních aspektech mezinárodních únosů dětí (č. 34/1998 Sb.); nařízení Brusel II ter; zákon č. 359/1999 Sb. (ÚMPOD jako ústřední orgán).
-- *Judikatura:* nosně — pachatelem § 200 může být i rodič, nemá-li právo určovat místo pobytu dítěte a odejme je tomu, komu bylo svěřeno; rozhodující je narušení faktického opatrování oprávněné osoby, nikoli existence rodičovské vazby.
+**3. Úvaha.** Dítě bylo převzato oprávněně v rámci styku; prvotním prostředkem je výkon rozhodnutí. Jiná situace by nastala, kdyby otec dítě odvedl ze školy nebo z bytu matky bez jejího vědomí.
 
-**4. Subsumpce.** Dítě v opatrování oprávněné osoby: matka má dceru svěřenu rozsudkem — naplněno. Odnětí: O. dítě po styku nevrátil a odvezl mimo dosah matky — naplněno. Pachatel: rodič bez práva určit pobyt — způsobilý pachatel. Kvalifikace odst. 2 (ohrožení mravního/citového vývoje) připadá v úvahu při odtržení od matky a prostředí. Sporné: úmysl trvale znemožnit péči vs. dočasné prodloužení styku.
-
-**5. Řešení.** O. naplnil § 200 odst. 1; rodičovství jej nevylučuje, neboť nemá právo určovat pobyt dítěte a zasáhl do péče svěřené matce. Mezinárodní rozměr aktivuje Haagskou úmluvu (č. 34/1998 Sb.) — návrat dítěte se řeší civilně přes ÚMPOD, souběžně s trestním stíháním. Možný souběh s § 337 (maření výkonu rozhodnutí o péči). Procesně: urychleně zajistit návrat dítěte (priorita zájmu dítěte), doložit úmysl trvalého odnětí. Riziko/alternativa: pokud O. dítě po krátkém prodlení vrátil a nešlo o vytržení z péče, může jít spíše o přestupek/maření styku než o únos.
-
-**6. Varianty.** (a) O. má dítě ve střídavé péči a odveze je v rámci své části styku — chybí odnětí z opatrování oprávněného, není § 200. (b) Pachatel odveze imobilního seniora s demencí z domova pro seniory za účelem zmocnit se jeho majetku — § 200 (osoba s duševní poruchou), s kvalifikací podle odst. 2/3 (majetkový prospěch).
+**4. Řešení.** Zpravidla nejde o § 200; matka má podat návrh na výkon rozhodnutí. Při mezinárodním prvku se postupuje podle Haagské úmluvy.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Jako rodič mám k dítěti rodičovskou odpovědnost, nemohu spáchat únos vlastního dítěte." Neutralizace: pachatelem § 200 je i rodič, nemá-li právo určovat pobyt dítěte a odejme je tomu, komu bylo svěřeno; chráněno je faktické opatrování oprávněné osoby.
-- *Protiargument:* „Šlo jen o překročení doby styku, ne o únos." Neutralizace: rozhodující je úmysl vytrhnout dítě z péče oprávněného a znemožnit kontakt, nikoli krátké zpoždění; zde doloženo vycestováním a úmyslem zůstat.
-- Slabé místo: prokázání úmyslu trvalého odnětí (vs. dočasné); mezinárodní prvek komplikuje dosažitelnost pachatele a důkazů — nutná součinnost ÚMPOD.
+- **„Jsem rodič, nemohu unést vlastní dítě.“** Neutralizace: pachatelem může být i rodič, kterému dítě nebylo svěřeno.
+- **Riziko pro poškozeného:** trestní cesta je při nevrácení po styku zpravidla neúspěšná; účinnější je civilní výkon.
+- **Riziko pro obhajobu:** opakované nevracení a skrývání dítěte může přerůst v odejmutí z opatrování.
 
 ### H. Praktický závěr
 
-§ 200 postihuje i rodičovské únosy: pachatelem je i rodič, který nemá právo určit pobyt dítěte a odejme je tomu, komu bylo svěřeno. U mezinárodního rozměru se návrat dítěte řeší podle Haagské úmluvy (č. 34/1998 Sb.) přes ÚMPOD souběžně s trestním stíháním; příprava je trestná (odst. 5).
+**Pro poškozeného:** nejprve výkon rozhodnutí a předběžné opatření, trestní oznámení jen při skutečném odnětí.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit, komu bylo dítě svěřeno do péče / kdo má povinnost pečovat (rozsudek, zákon).
-- [ ] Prokázat odnětí z opatrování a úmysl narušit/znemožnit péči.
-- [ ] Při mezinárodním prvku aktivovat Haagskou úmluvu a součinnost ÚMPOD.
-- [ ] Posoudit souběh s § 337 a kvalifikaci podle odst. 2—4.
-- [ ] Upřednostnit urychlený návrat dítěte (nejlepší zájem dítěte).
+**Pro soud:** zkoumat, zda šlo o oprávněné převzetí, nebo o zásah do péče.
 
-**Typicky rozhodné důkazy / podklady:** rozsudek o péči/styku, hraniční a cestovní záznamy, komunikace pachatele o úmyslu, oznámení oprávněné osoby, dokumentace ÚMPOD.
 
 ---
 
 ## § 201 — Ohrožování výchovy dítěte
 
-### Pojem (odst. 1)
-**Ohrožení rozumového, citového nebo mravního vývoje dítěte** (kdokoli může být pachatel — nejen rodič) některým z těchto způsobů:
-- a) **Svádění k zahálčivému nebo nemravnému životu**.
-- b) **Umožnění** vést zahálčivý/nemravný život.
-- c) **Umožnění opatřovat prostředky trestnou činností** nebo zavrženíhodným způsobem.
-- d) **Závažné porušení rodičovské zodpovědnosti** / pečovatelské povinnosti.
+### A. Znění
 
-Sazba: **až 2 roky**.
+> (1) Kdo, byť i z nedbalosti, ohrozí rozumový, citový nebo mravní vývoj dítěte tím, že
+> a) svádí ho k zahálčivému nebo nemravnému životu,
+> b) umožní mu vést zahálčivý nebo nemravný život,
+> c) umožní mu opatřovat pro sebe nebo pro jiného prostředky trestnou činností nebo jiným zavrženíhodným způsobem, nebo
+> d) závažným způsobem poruší svou povinnost o ně pečovat nebo jinou svou důležitou povinnost vyplývající z rodičovské zodpovědnosti,
+> bude potrestán odnětím svobody až na dvě léta.
+> (2) Kdo umožní, byť i z nedbalosti, dítěti hru na výherním hracím přístroji, který je vybaven technickým zařízením, které ovlivňuje výsledek hry a které poskytuje možnost peněžité výhry, bude potrestán odnětím svobody až na jeden rok nebo zákazem činnosti.
+> (3) Odnětím svobody na šest měsíců až pět let bude pachatel potrestán,
+> a) spáchá-li čin uvedený v odstavci 1 nebo 2 ze zavrženíhodné pohnutky,
+> b) pokračuje-li v páchání takového činu po delší dobu,
+> c) spáchá-li takový čin opětovně, nebo
+> d) získá-li takovým činem pro sebe nebo pro jiného značný prospěch.
 
-### Konstrukce
-**I z nedbalosti** — pachatel mohl/měl vědět o riziku pro dítě.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_201), ověřeno 28. 12. 2026.*
 
-### Odst. 2 — Hazard
-**Umožnění dítěti** hru na **výherním hracím přístroji**. Sazba: **až 1 rok**.
+### B. Účel a chráněný zájem
 
-### Kvalifikované formy (odst. 3)
-- **6 měsíců — 5 let**: zavrženíhodná pohnutka, po delší dobu, opětovně, značný prospěch.
+Chráněn je řádný rozumový, citový a mravní vývoj dítěte. Jde o ohrožovací trestný čin: postačí ohrožení vývoje, porucha se nevyžaduje.
 
-### Praktické uplatnění
-- Rodiče, kteří **zanedbávají** docházku do školy (záškoláctví).
-- Rodiče, kteří **nutí dítě žebrat** nebo krást.
-- Trenéři/učitelé, kteří **vystavují děti drogám/alkoholu**.
-- Provozovatel herny, který pouští **mladistvé k automatům**.
+### C. Výklad znaků
 
-### Vztah k OSPOD
-**Orgán sociálně-právní ochrany dětí** (§§ 6 a násl. z. č. 359/1999 Sb.) — primárně řeší administrativně. Trestní stíhání **u nejzávažnějších případů**.
+**Formy jednání (odst. 1).** Svádění k zahálčivému nebo nemravnému životu (a), umožnění takového života (b), umožnění opatřovat prostředky trestnou činností nebo jinak zavrženíhodně (c), závažné porušení povinnosti pečovat o dítě nebo jiné důležité povinnosti z rodičovské odpovědnosti (d).
+
+**Písm. d).** Závažným porušením je významné porušení povinností podle § 858 o. z. Může jít i o to, že dítě je přítomno opakovanému nebo dlouhodobému násilí mezi rodiči. Každé porušení rodičovských povinností však trestní odpovědnost nezakládá; musí být prokázáno, že v jeho důsledku byl ohrožen vývoj dítěte, a skutková věta to musí konkrétně vyjádřit.
+
+**Zavinění.** Postačí nedbalost („byť i z nedbalosti“).
+
+**Odst. 2.** Umožnění hry dítěte na výherním hracím přístroji.
+
+**Kvalifikace (odst. 3).** Zavrženíhodná pohnutka, páchání po delší dobu, opětovnost, značný prospěch.
+
+### D. Vazby a vývoj
+
+- **Novela č. 270/2025 Sb.:** v odst. 2 vypuštěna alternativa peněžitého trestu.
+- **Vazby:** § 198 (souběh možný), § 858 o. z.; méně závažné případy řeší orgán sociálně-právní ochrany dětí.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 199 návrhu; § 199 návrhu = dnešní § 201):
+
+> U trestného činu ohrožování výchovy dítěte (§ 199) vychází v odstavci 1 osnova v podstatě z platného znění této skutkové podstaty, s tím že se odstraňuje archaický výraz „zpustnutí“ a upřesňují se jeho formy.
+
+**Důvodová zpráva k novele č. 270/2025 Sb.** ([sněmovní tisk 861/0, PSP 9. VO](https://www.psp.cz/sqw/historie.sqw?o=9&T=861), k bodům 42, 45, 46 a 84 — vypuštění peněžitého trestu ze sazeb):
+
+
+
+### E. Judikatura
+
+- *NS* [8 Tdo 1231/2019](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/85371C7EB141458AC12588AF004869BC/$file/8 tdo 1231_2019.pdf?openElement) (ECLI:CZ:NS:2019:8.TDO.1231.2019.1), usnesení ze dne 30. 10. 2019, kategorie A (rozhodnutí určené k publikaci ve Sbírce). Závažným porušením je významné porušení rodičovské odpovědnosti, i přítomnost dítěte násilí mezi rodiči; vždy musí dojít k ohrožení vývoje dítěte. Karta: [judikatura/NS/NS-8-Tdo-1231-2019.md](judikatura/NS/NS-8-Tdo-1231-2019.md)
+  > **Právní věta:** „Zákonný znak přečinu ohrožování výchovy dítěte podle § 201 odst. 1 písm. d) tr. zákoníku spočívající v tom, že pachatel závažným způsobem poruší svou povinnost pečovat o dítě, je naplněn tehdy, pokud významnou měrou porušil povinnosti plynoucí z rodičovské zodpovědnosti (§ 858 o. z.). O takové jednání může jít i tehdy, jestliže pachatel způsobil, že dítě bylo přítomno opakovanému nebo dlouhodobému slovnímu či fyzickému napadání mezi jeho rodiči či jinými osobami jemu blízkými nebo jinému, byť i krátkodobému, velmi závažnému či hrubému jednání. Přitom je nezbytné, aby v důsledku tohoto jednání došlo k ohrožení rozumového, citového nebo mravního vývoje dítěte.“
+- *NS* [7 Tdo 53/2026](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/6EEE3C2E506481A3C1258DE1001BA1E6/$file/7 Tdo 53_2026.pdf?openElement) (ECLI:CZ:NS:2026:7.TDO.53.2026.1), rozsudek ze dne 4. 3. 2026. Skutková zjištění musí konkrétně prokazovat ohrožení vývoje; hodnotící formulace ve výroku nestačí. Karta: [judikatura/NS/NS-7-Tdo-53-2026.md](judikatura/NS/NS-7-Tdo-53-2026.md)
+  > **Z odůvodnění:** „Podoby rozhodných skutkových zjištění určujících pro naplnění znaků trestného činu ohrožování výchovy dítěte mohla nabýt ta zjištění, která se týkají nedostatečného materiálního zabezpečení poškozeného, konkrétně nezajištění dostatečné a kvalitní stravy a čistého, přiměřeného ošacení. Zjištění o nezajištění dostatečné a kvalitní stravy tak, jak je uvedeno ve výroku odsuzujícího rozsudku, ale jednak vykazuje opět znaky spíše hodnotícího úsudku, jednak je i v částečném rozporu s obsahem provedených důkazů. Stravováním poškozeného se nalézací soud poměrně podrobně zabýval zejména v odst. 47 a 48 odůvodnění rozsudku. Dospěl zde k závěru, že nebylo prokázáno tvrzení obžaloby, že obvinění nezajistili pro poškozeného do školy svačiny, byť v některých případech svačiny nebyly dostatečně kvalitní. Nebylo však upřesněno, zda tomu tak bylo ve větším počtu případů nebo alespoň orientačně v jakém procentu případů nebyly svačiny dostatečně kvalitní. […]“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Rodiče R. soustavně neposílají třináctiletého syna do školy (za pololetí přes 200 neomluvených hodin), nechávají ho přes den bez náplně a vědomě tolerují, že se pohybuje v partě, kde se drobně krade; otec ho navíc bere s sebou, když „shání" peníze drobnými krádežemi. OSPOD opakovaně bezvýsledně intervenoval. Účastníci: R. (rodiče — nositelé rodičovské odpovědnosti), nezletilý syn (ohrožené dítě), OSPOD, škola. Důkazy: evidence absencí, zprávy školy a OSPOD, výpovědi k zapojení dítěte do krádeží, případně předchozí přestupkové/správní řízení.
+**1. Skutkový stav.** Matka posílá osmiletého syna každé ráno před šestou hodinou do družiny bez snídaně, kde tráví celý den. Dítě je unavené, ve škole však prospívá.
 
-**2. Právní otázka.** Naplnili R. § 201 odst. 1 (ohrožení rozumového a mravního vývoje dítěte umožněním zahálčivého života a závažným porušením rodičovské zodpovědnosti), když dítě nikam aktivně „nesvádějí", jen zanedbávají péči?
+**2. Otázka.** Je dán přečin podle § 201 odst. 1 písm. d)?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 201 odst. 1 písm. b) a d) — umožnění vést zahálčivý/nemravný život a závažné porušení povinnosti pečovat o dítě; odst. 2 (hazard); sazba až 2 roky; lze i z nedbalosti.
-- *Související ustanovení téhož zákona:* § 200 (únos — odlišení), § 202, § 204 (jiné delikty proti dětem), § 207 nepřichází v úvahu; § 201 odst. 3 (kvalifikace — delší doba, opětovně, zavrženíhodná pohnutka).
-- *Související předpisy:* § 855, § 858, § 884 OZ (rodičovská odpovědnost a péče o výchovu); zákon č. 359/1999 Sb. o sociálně-právní ochraně dětí (§ 6 a násl. — primárně administrativní řešení); zákon č. 561/2004 Sb. školský zákon (povinná školní docházka).
-- *Judikatura:* nosně — k ohrožení vývoje postačí vznik reálného nebezpečí (ohrožovací delikt), nemusí dojít ke skutečné újmě; soustavné záškoláctví a tolerování delikvence dítěte naplňuje znak ohrožení mravního a rozumového vývoje.
+**3. Úvaha.** Jednání je výchovně nevhodné, ale bez konkrétních zjištění o ohrožení rozumového, citového nebo mravního vývoje znak není naplněn.
 
-**4. Subsumpce.** Dítě: nezletilý do 18 let — naplněno. Jednání: umožnění zahálčivého života (záškoláctví, absence náplně) a závažné porušení rodičovské zodpovědnosti (odst. 1 písm. b, d), navíc zatažení do krádeží. Ohrožení vývoje: reálné nebezpečí pro rozumový a mravní vývoj — naplněno. Zavinění: postačí nedbalost; zde spíše úmysl (vědomé tolerování, zapojení do krádeží). Možná kvalifikace odst. 3 (po delší dobu).
-
-**5. Řešení.** R. naplnili § 201 odst. 1, pravděpodobně s kvalifikací podle odst. 3 (delší doba). Jde o ohrožovací delikt — postačí vznik nebezpečí pro vývoj dítěte. Trestní postih nastupuje u nejzávažnějších případů poté, co administrativní nástroje OSPOD (§ 6 a násl. zákona č. 359/1999 Sb.) selhaly nebo nepostačují; subsidiarita trestní represe (§ 12 odst. 2) zde ustupuje vzhledem k intenzitě a zapojení dítěte do trestné činnosti. Souběh možný s § 201 odst. 2 jen u hazardu. Riziko/alternativa: ojedinělé výchovné selhání bez soustavnosti by zůstalo v rovině OSPOD/přestupku.
-
-**6. Varianty.** (a) Rodiče řeší občasné záškoláctví ve spolupráci s OSPOD a školou, dítě není zataženo do delikvence — věc zůstává administrativní, není TČ. (b) Rodiče umožní dítěti pravidelnou hru na výherním hracím přístroji — naplněn odst. 2 (hazard), sazba až 1 rok.
+**4. Řešení.** Trestný čin není dán; v úvahu přichází opatření OSPOD nebo přestupek.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Šlo jen o zanedbání, ne o aktivní svádění dítěte." Neutralizace: § 201 odst. 1 písm. b) a d) postihuje i pasivní umožnění a závažné porušení rodičovské zodpovědnosti; lze spáchat i z nedbalosti.
-- *Protiargument:* „Věc patří OSPOD, ne trestnímu soudu (subsidiarita)." Neutralizace: u nejzávažnějších případů (soustavnost, zapojení do krádeží, selhání administrativních nástrojů) trestní represe nastupuje; subsidiarita ji nevylučuje.
-- Slabé místo: prokázání příčinné souvislosti mezi jednáním rodičů a ohrožením vývoje; nutné doložit reálnost nebezpečí a soustavnost (zprávy školy, OSPOD).
+- **„Šlo o spor rodičů o výchovu.“** Neutralizace: rodičovské spory samy o sobě nestačí; obžaloba musí prokázat ohrožení vývoje.
+- **Riziko pro obžalobu:** paušální formulace („zanedbával péči“) bez faktických okolností vedou ke zrušení.
+- **Pro poškozeného:** přítomnost dítěte domácímu násilí je typickým případem písm. d).
 
 ### H. Praktický závěr
 
-§ 201 je ohrožovací delikt se širokým katalogem (záškoláctví, tolerování delikvence, žebrání, hazard). Postačí vznik reálného nebezpečí pro vývoj dítěte; lze i z nedbalosti. Primárně řeší OSPOD administrativně, trestní postih u nejzávažnějších případů.
+**Pro obhajobu:** zkoumat, zda skutková věta obsahuje konkrétní projevy ohrožení vývoje.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Doložit, že jde o dítě (do 18 let) a vymezit ohrožený aspekt vývoje (rozumový/citový/mravní).
-- [ ] Subsumovat jednání pod konkrétní písmeno odst. 1 (a—d) nebo odst. 2 (hazard).
-- [ ] Prokázat vznik reálného nebezpečí (ohrožovací delikt) a jeho soustavnost.
-- [ ] Doložit součinnost/selhání OSPOD a posoudit subsidiaritu.
-- [ ] Zvážit formu zavinění a kvalifikaci podle odst. 3 (delší doba, opětovně, pohnutka).
+**Pro soud:** opřít závěr o znalecký posudek nebo zprávu OSPOD o stavu dítěte.
 
-**Typicky rozhodné důkazy / podklady:** evidence školní docházky, zprávy školy a OSPOD, spisy o předchozích intervencích, výpovědi k zapojení dítěte do závadového jednání, znalecké posouzení vývoje dítěte.
 
 ---
 
 ## § 202 — Svádění k pohlavnímu styku
 
-### Pojem
-**Nabídnutí, slib nebo poskytnutí úplaty/výhody** za pohlavní styk s **dítětem** (do 18 let).
+### A. Znění
 
-Sazba: **až 2 roky** (základ).
+> (1) Kdo nabídne, slíbí nebo poskytne dítěti nebo jinému za pohlavní styk s dítětem, pohlavní sebeukájení dítěte, jeho obnažování nebo jiné srovnatelné chování za účelem pohlavního uspokojení úplatu, výhodu nebo prospěch, bude potrestán odnětím svobody až na dvě léta.
+> (2) Stejně bude potrestán, kdo vykoná pohlavní styk s dítětem nebo se účastní jeho pohlavního sebeukájení, obnažování nebo jiného srovnatelného chování za účelem vlastního pohlavního uspokojení, jestliže tomuto dítěti nebo jinému byla za to nabídnuta, slíbena nebo poskytnuta úplata, výhoda nebo prospěch.
+> (3) Odnětím svobody na šest měsíců až pět let bude pachatel potrestán,
+> a) spáchá-li čin uvedený v odstavci 1 nebo 2 na dítěti mladším patnácti let,
+> b) spáchá-li takový čin ze zavrženíhodné pohnutky,
+> c) pokračuje-li v páchání takového činu po delší dobu, nebo
+> d) spáchá-li takový čin opětovně.
 
-### Dva pachatelé (odst. 1—2)
-- **Odst. 1**: pachatel **nabízí/slibuje/poskytuje** dítěti (nebo jinému) za pohlavní styk s dítětem.
-- **Odst. 2**: pachatel **sám se účastní** pohlavního styku s dítětem, **za který bylo dáno** (nebo slíbeno) úplata/výhoda.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_202), ověřeno 28. 12. 2026.*
 
-### Klíčové: dětská prostituce
-**TČ trestá KLIENTY dětské prostituce** — ne dítě (§ 203).
+### B. Účel a chráněný zájem
 
-### Kvalifikované formy (odst. 3)
-- **6 měsíců — 5 let**: na dítěti < 15 (zvlášť přísné), zavrženíhodná pohnutka, po delší dobu, opětovně.
+Chráněn je řádný mravní a sexuální vývoj dítěte (osoby mladší osmnácti let) proti jeho komercializaci. Na rozdíl od § 187 nejde o věkovou hranici patnácti let, ale o postih úplaty.
+
+### C. Výklad znaků
+
+**Odst. 1.** Nabídnutí, slib nebo poskytnutí úplaty, výhody nebo prospěchu dítěti nebo jinému za pohlavní styk s dítětem, jeho pohlavní sebeukájení, obnažování nebo srovnatelné chování za účelem pohlavního uspokojení.
+
+**Odst. 2.** Vykonání pohlavního styku nebo účast na jednání dítěte, jestliže za ně byla úplata nabídnuta, slíbena nebo poskytnuta (i jinou osobou).
+
+**Účel pohlavního uspokojení.** Vylučuje postih např. umělecké tvorby (důvodová zpráva).
+
+**Kvalifikace (odst. 3).** Dítě mladší patnácti let, zavrženíhodná pohnutka, delší doba, opětovnost.
+
+**Vztah k dalším činům.** S § 187 (pohlavní zneužití) je souběh možný u dítěte mladšího patnácti let; s § 186 je vztah dán podle užitého prostředku.
+
+### D. Vazby a vývoj
+
+- **Vazby:** § 203 (beztrestnost dítěte), § 190 (prostituce ohrožující mravní vývoj dětí), § 193b (navazování nedovolených kontaktů s dítětem).
+- **Novela č. 270/2025 Sb.:** v odst. 1 vypuštěna alternativa peněžitého trestu.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 200 a 201 návrhu; § 200 návrhu = dnešní § 202):
+
+> U trestného činu svádění k pohlavnímu styku (§ 200), který byl včetně beztrestnosti dítěte (§ 201) nově upraven v souvislosti s přijetím zákona o soudnictví ve věcech mládeže, vychází osnova v podstatě z platného znění této skutkové podstaty. U trestného činu svádění k pohlavnímu styku osnova upřesňuje skutkovou podstatu tak, aby v souladu s formálním pojetím trestného činu směřovala k postihu takového jednání za účelem pohlavního uspokojení (nikoli např. k postihu malířů nebo sochařů při vytváření uměleckých děl). Vzhledem k nutnosti implementace rámcového rozhodnutí Rady EU 2004/68/JHA o boji proti sexuálnímu zneužívání dětí a dětské pornografii se do odstavce 2 doplňuje nová okolnost podmiňující použití vyšší trestní sazby, a to spáchání tohoto činu na dítěti mladším patnácti let [srov. čl. 2 písm. c) ii) a čl. 5 odst. 2 písm. c)].
+
+**Důvodová zpráva k novele č. 270/2025 Sb.** ([sněmovní tisk 861/0, PSP 9. VO](https://www.psp.cz/sqw/historie.sqw?o=9&T=861), k bodům 42, 45, 46 a 84 — vypuštění peněžitého trestu ze sazeb):
+
+
+
+### E. Judikatura
+
+V databázi SLV nebylo k 28. 12. 2026 nalezeno rozhodnutí Nejvyššího soudu, které by toto ustanovení nosně vykládalo.
+
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Dospělý K. kontaktoval prostřednictvím internetu šestnáctiletou dívku D. a nabídl jí peníze a značkové oblečení výměnou za pohlavní styk; následně se s ní za slíbenou úplatu sešel a k pohlavnímu styku došlo. Účastníci: K. (pachatel — klient dětské prostituce), D. (dítě do 18 let — oběť, sama beztrestná podle § 203), případně zprostředkovatel. Důkazy: komunikace (chaty, převody peněz, doklady o předání věcí), výpověď poškozené, ověření jejího věku, případné záznamy o schůzce.
+**1. Skutkový stav.** Muž nabídne šestnáctileté dívce přes sociální síť 2 000 Kč za zaslání fotografií, na kterých se obnažuje.
 
-**2. Právní otázka.** Naplnil K. § 202 (odst. 1 nabídka/slib úplaty a odst. 2 účast na styku za úplatu) ve vztahu k dítěti, a jak se posoudí přísnější kvalifikace s ohledem na věk oběti?
+**2. Otázka.** Je dán přečin podle § 202 odst. 1?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 202 odst. 1 (nabídnutí, slíbení nebo poskytnutí úplaty/výhody za pohlavní styk s dítětem) a odst. 2 (vlastní účast na takovém styku); sazba až 2 roky, odst. 3 (6 měsíců — 5 let, zejm. dítě < 15 let).
-- *Související ustanovení téhož zákona:* § 203 (beztrestnost dítěte — oběť není pachatelem); § 187 (pohlavní zneužití — souběh, je-li oběť < 15 let); § 189 (kuplířství); § 168 (obchodování s lidmi); § 201 (ohrožování výchovy).
-- *Související předpisy:* Lanzarotská úmluva (Úmluva Rady Evropy o ochraně dětí proti sexuálnímu vykořisťování a zneužívání, 2007); Úmluva o právech dítěte (čl. 34).
-- *Judikatura:* nosně — chráněn je mravní vývoj dítěte; trestá se výhradně klient (a zprostředkovatel), nikoli dítě; věk oběti pod 15 let zakládá přísnější kvalifikaci a typicky souběh s § 187.
+**3. Úvaha.** Úplata byla nabídnuta za obnažování dítěte za účelem pohlavního uspokojení. Souběžně je třeba posoudit § 192 (dětská pornografie) a § 193b.
 
-**4. Subsumpce.** Dítě (do 18 let): D. má 16 let — naplněno. Nabídka/slib/poskytnutí úplaty: peníze a oblečení za styk — odst. 1 naplněn. Vlastní účast na styku za úplatu: K. se styku účastnil — odst. 2 naplněn. Kvalifikace odst. 3: věk 16 let nezakládá hranici < 15, ale „opětovně/po delší dobu/zavrženíhodná pohnutka" by ji mohly založit. Sporné: vědomost K. o věku oběti (omyl o věku).
-
-**5. Řešení.** K. naplnil § 202 odst. 1 i odst. 2. Trestá se klient, nikoli dítě (§ 203). Kdyby bylo dítě mladší 15 let, šlo by o přísnější kvalifikaci podle odst. 3 a zpravidla o souběh s § 187 (pohlavní zneužití). Procesně: doložit komunikaci a finanční toky, ověřit věk oběti a subjektivní vědomost pachatele. Riziko/alternativa: skutkový omyl o věku (pachatel důvodně považoval oběť za zletilou) může vyloučit zavinění u znaku „dítě"; proto je třeba prokázat, že o věku věděl nebo být srozuměn.
-
-**6. Varianty.** (a) Oběť byla ve skutečnosti zletilá (18+) — § 202 se neuplatní, jde nanejvýš o jiné jednání mimo ochranu dětí. (b) Oběť byla mladší 15 let — přísnější kvalifikace podle odst. 3 a souběh s § 187.
+**4. Řešení.** Přečin svádění k pohlavnímu styku podle § 202 odst. 1 v souběhu s přečinem podle § 192; čin je dokonán již nabídkou.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Domníval jsem se, že je zletilá." Neutralizace: posoudí se skutkový omyl o věku; pachatel však odpovídá, věděl-li o věku či byl-li srozuměn — nutné prokázat okolnosti (vzhled, komunikace, kontext seznámení).
-- *Protiargument:* „Šlo o dobrovolný styk, oběť souhlasila a peníze žádala sama." Neutralizace: souhlas dítěte nevylučuje trestnost klienta; chráněn je mravní vývoj dítěte, dítě je vždy oběť (§ 203).
-- Slabé místo: dokazování poskytnutí/slibu úplaty a vědomosti o věku; věrohodnost a ochrana poškozeného nezletilého při výslechu.
+- **„Úplatu jsem neposkytl.“** Neutralizace: postačí nabídka nebo slib.
+- **„Nevěděl jsem, že je jí méně než osmnáct.“** Neutralizace: postačí nepřímý úmysl; neověření věku při zjevných známkách nezletilosti.
+- **Riziko:** důkazní nouze u ústních nabídek; zajistit komunikaci.
 
 ### H. Praktický závěr
 
-§ 202 trestá klienty (a zprostředkovatele) dětské prostituce — nikdy dítě (to je beztrestné dle § 203). Postihuje nabídku/slib/poskytnutí úplaty za pohlavní styk s dítětem i vlastní účast na něm. U oběti mladší 15 let nastupuje přísnější kvalifikace a souběh s § 187.
+**Pro poškozeného:** zajistit komunikaci a platby; dítě je podle § 203 beztrestné.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit věk oběti (dítě do 18 let; zvlášť hranice < 15 let).
-- [ ] Doložit nabídku, slib nebo poskytnutí úplaty/výhody za pohlavní styk (odst. 1) a/nebo účast na styku (odst. 2).
-- [ ] Prokázat vědomost pachatele o věku oběti (vyloučit/zvážit skutkový omyl).
-- [ ] Posoudit kvalifikaci podle odst. 3 a souběh s § 187/§ 189/§ 168.
-- [ ] Zajistit šetrný výslech nezletilé oběti.
+**Pro soud:** posoudit souběh s § 192 a § 193b.
 
-**Typicky rozhodné důkazy / podklady:** elektronická komunikace, doklady o finančních převodech a předání věcí, ověření věku oběti, výpověď poškozené, znalecké posouzení.
 
 ---
 
 ## § 203 — Beztrestnost dítěte
 
-### Pojem
-**Dítě** (do 18 let), které žádá nebo přijme úplatu za pohlavní styk, sebeukájení atd., **NENÍ TRESTNÉ** — ani jako návodce/pomocník.
+### A. Znění
 
-### Význam
-**Klíčová ochrana dětí** — TZ vyžaduje, aby dítě nebylo viděno jako **pachatel** (např. „dětský prostitut"), ale jako **oběť**. Trestá se výhradně klient.
+> Dítě, které žádá nebo přijme za pohlavní styk s ním, své pohlavní sebeukájení, obnažování nebo jiné srovnatelné chování úplatu nebo jinou výhodu či prospěch, není pro takový čin trestné, a to ani podle ustanovení o návodci nebo pomocníkovi.
+
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_203), ověřeno 28. 12. 2026.*
+
+### B. Účel a chráněný zájem
+
+Ustanovení vylučuje trestní odpovědnost dítěte, které o úplatu za sexuální jednání žádá nebo ji přijme. Dítě je obětí, ne spolupachatelem.
+
+### C. Výklad znaků
+
+**Rozsah.** Beztrestnost se vztahuje na čin podle § 202 i na formy účastenství (návod, pomoc).
+
+**Hranice.** Nevztahuje se na jiné trestné činy dítěte (např. vydírání nebo šíření pornografie jiných dětí).
+
+### D. Vazby a vývoj
+
+- **Novela č. 270/2025 Sb.:** beze změny.
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 200 a 201 návrhu; § 201 návrhu = dnešní § 203):
+
+> U trestného činu svádění k pohlavnímu styku (§ 200), který byl včetně beztrestnosti dítěte (§ 201) nově upraven v souvislosti s přijetím zákona o soudnictví ve věcech mládeže, vychází osnova v podstatě z platného znění této skutkové podstaty. U trestného činu svádění k pohlavnímu styku osnova upřesňuje skutkovou podstatu tak, aby v souladu s formálním pojetím trestného činu směřovala k postihu takového jednání za účelem pohlavního uspokojení (nikoli např. k postihu malířů nebo sochařů při vytváření uměleckých děl). Vzhledem k nutnosti implementace rámcového rozhodnutí Rady EU 2004/68/JHA o boji proti sexuálnímu zneužívání dětí a dětské pornografii se do odstavce 2 doplňuje nová okolnost podmiňující použití vyšší trestní sazby, a to spáchání tohoto činu na dítěti mladším patnácti let [srov. čl. 2 písm. c) ii) a čl. 5 odst. 2 písm. c)].
+
+### E. Judikatura
+
+V databázi SLV nebylo k 28. 12. 2026 nalezeno rozhodnutí Nejvyššího soudu, které by toto ustanovení nosně vykládalo.
+
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Sedmnáctiletá V., která se opakovaně za úplatu účastnila pohlavního styku s dospělými klienty, je orgány činnými v trestním řízení vyšetřována. Vyvstává otázka, zda lze i ji stíhat — např. jako návodkyni či pomocnici klienta, který za styk platil, případně proto, že úplatu sama požadovala. Účastníci: V. (dítě do 18 let nabízející/přijímající úplatu za pohlavní styk), klienti (pachatelé podle § 202), případný kuplíř. Důkazy: stejné jako u § 202 (komunikace, převody), ale směřující k posouzení postavení dítěte.
+**1. Skutkový stav.** Patnáctiletá dívka sama nabídne dospělému muži sexuální styk za peníze.
 
-**2. Právní otázka.** Lze dítě, které žádá nebo přijme úplatu za pohlavní styk, trestně stíhat — byť jen jako účastníka (návodce/pomocníka) trestného činu klienta?
+**2. Otázka.** Odpovídá dívka jako návodkyně k § 202?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 203 — dítě, které žádá nebo přijme úplatu za pohlavní styk, sebeukájení apod., není pro takový čin trestné, a to ani jako návodce nebo pomocník.
-- *Související ustanovení téhož zákona:* § 202 (trestnost klienta — protějšek); § 24 (účastenství — návod, pomoc, jež se na dítě neuplatní); § 187, § 189 (pohlavní zneužití, kuplířství — postih dospělých pachatelů); § 168 (obchodování s lidmi).
-- *Související předpisy:* Úmluva o právech dítěte (čl. 34, 36); Lanzarotská úmluva (2007) — pojetí dítěte jako oběti sexuálního vykořisťování.
-- *Judikatura:* nosně — dítě v sexuálním obchodě je vždy obětí, nikoli pachatelem; účastenství dítěte na činu klienta je beztrestné, aby nedocházelo k sekundární viktimizaci a kriminalizaci obětí.
+**3. Úvaha.** § 203 výslovně vylučuje trestnost i podle ustanovení o návodci a pomocníkovi.
 
-**4. Subsumpce.** Dítě (do 18 let): V. má 17 let — naplněno. Jednání: žádost/přijetí úplaty za pohlavní styk — typově spadá pod § 203. Důsledek: vylučuje trestnost dítěte včetně účastenství (§ 24 se neuplatní). Naopak klienti naplňují § 202. Žádný znak nepřipouští stíhání dítěte.
-
-**5. Řešení.** V. není trestná podle § 203, a to ani jako návodkyně či pomocnice klienta — i kdyby úplatu sama požadovala. Orgány nesmí dítě stíhat; naopak jej vedou jako oběť a poskytují ochranu (OSPOD, zvláštní režim výslechu). Trestní postih směřuje výhradně proti klientům (§ 202), kuplířům (§ 189) a obchodníkům (§ 168). Riziko/alternativa: jediná situace, kdy by dítě mohlo být stíháno, se týká zcela jiného jednání (např. násilná trestná činnost vůči třetí osobě), nikoli samotné účasti na placeném styku.
-
-**6. Varianty.** (a) „Dítě" je ve skutečnosti zletilé (18+) — § 203 se neuplatní; posouzení účastenství se řídí obecnými pravidly. (b) Dítě nutí mladší dítě k prostituci — vůči vlastní účasti zůstává beztrestné dle § 203, avšak za nátlak na jiné dítě může odpovídat podle obecných ustanovení (např. § 189, § 168), jde-li o samostatné jednání mimo dosah § 203.
+**4. Řešení.** Dívka trestně neodpovídá; muž odpovídá podle § 202 odst. 2. Je namístě opatření OSPOD.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Dítě úplatu samo požadovalo a iniciovalo styk, mělo by tedy odpovídat alespoň jako návodce." Neutralizace: § 203 výslovně vylučuje trestnost dítěte i jako návodce nebo pomocníka; smyslem je chránit oběť, nikoli ji kriminalizovat.
-- *Protiargument:* „Beztrestnost motivuje zneužívání ze strany dětí." Neutralizace: ochrana dítěte jako oběti je mezinárodním standardem (Lanzarotská úmluva); represe se soustředí na klienty a organizátory, kde je preventivní účinek namístě.
-- Slabé místo: hraniční situace, kdy dítě samo organizuje vykořisťování jiných — nutné odlišit vlastní (beztrestnou) účast od jednání vůči třetím osobám.
+- **Pro obhajobu dospělého:** iniciativa dítěte jeho odpovědnost nevylučuje, může se projevit nanejvýš ve výměře trestu.
+- **Riziko:** beztrestnost dítěte neznamená nečinnost orgánů sociálně-právní ochrany.
 
 ### H. Praktický závěr
 
-§ 203 stanoví absolutní beztrestnost dítěte za účast na placeném pohlavním styku — včetně účastenství. Dítě je vždy oběť; trestá se výhradně klient (§ 202) a organizátoři (§ 189, § 168). Orgány vedou dítě v ochranném, nikoli represivním režimu.
+**Pro orgány činné v trestním řízení:** dítě vždy považovat za oběť a postupovat podle zákona o obětech.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit, že jde o dítě (do 18 let) — pak vyloučit jakékoli stíhání za účast na placeném styku, včetně účastenství.
-- [ ] Zaměřit řízení na klienty (§ 202), kuplíře (§ 189) a obchodníky (§ 168).
-- [ ] Zajistit dítěti postavení oběti (OSPOD, šetrný výslech, ochrana).
-- [ ] Odlišit (beztrestnou) vlastní účast dítěte od případného samostatného jednání vůči třetím osobám.
-
-**Typicky rozhodné důkazy / podklady:** ověření věku dítěte, komunikace a finanční toky směřující proti klientům/organizátorům, dokumentace OSPOD, znalecké posouzení.
 
 ---
 
-## § 204 — Podání alkoholu, psychomodulační nebo psychoaktivní látky dítěti
+## § 204 — Podání alkoholu, psychomodulační látky nebo zařazené psychoaktivní látky dítěti
 
-### Pojem (odst. 1)
-**Prodej, podání, poskytnutí** alkoholu nebo specifikovaných látek dítěti (do 18 let) — **ve větší míře** NEBO **opakovaně**.
+### A. Znění
 
-Sazba: **až 1 rok**.
+> (1) Kdo ve větší míře nebo opakovaně prodá, podá nebo poskytne dítěti alkohol, psychomodulační látku nebo zařazenou psychoaktivní látku, bude potrestán odnětím svobody až na jeden rok.
+> (2) Odnětím svobody na šest měsíců až pět let bude pachatel potrestán, spáchá-li čin uvedený v odstavci 1 na dítěti mladším patnácti let.
 
-### Odst. 2 — Dítě pod 15 let
-**Zvláštní kvalifikace** pro dítě mladší 15 let: **6 měsíců — 5 let**.
+*Zdroj: [e-Sbírka, zákon č. 40/2009 Sb., znění účinné od 1. 1. 2026](https://e-sbirka.gov.cz/sb/2009/40/2026-01-01#par_204), ověřeno 28. 12. 2026.*
 
-### Vztah k jiným předpisům
-- **Zákon č. 65/2017 Sb.** o ochraně zdraví před škodlivými účinky návykových látek — zakazuje prodej alkoholu/tabáku mladistvým (do 18 let).
-- **Přestupek** podle § 36 z. č. 65/2017 Sb. — pokud nejde o „větší míru" nebo „opakovaně", trestnost je řešena přestupkem (subsidiárně).
-- **§ 204 TZ** — pro **větší míru** nebo **opakovanost**.
+### B. Účel a chráněný zájem
 
-### Praktické uplatnění
-- Prodejce v obchodě/restauraci.
-- Pořadatel akce, kde se podává alkohol nezletilým.
-- Rodič, který pravidelně dává dítěti alkohol.
+Chráněno je zdraví a řádný vývoj dětí proti škodlivým účinkům alkoholu a dalších psychoaktivních látek.
+
+### C. Výklad znaků
+
+**Jednání.** Prodej, podání nebo poskytnutí alkoholu, psychomodulační látky nebo zařazené psychoaktivní látky dítěti, a to ve větší míře nebo opakovaně.
+
+**Větší míra.** Množství, které může vyvolat stav opilosti nebo ohrozit zdraví dítěte; prodej láhve vodky 0,5 l znak naplňuje.
+
+**Zavinění.** Úmysl, postačí nepřímý: pachatel věděl, že osoba může být mladší osmnácti let, a byl s tím srozuměn. Zavinění musí pokrývat i to, že alkohol bude požit dítětem, kterému byl podán; následné předání třetímu dítěti bez vědomí pachatele mu nelze přičítat.
+
+**Kvalifikace (odst. 2).** Dítě mladší patnácti let.
+
+### D. Vazby a vývoj
+
+- **Vývoj:** pojmy „psychomodulační látka“ a „zařazená psychoaktivní látka“ byly doplněny s účinností od 1. 1. 2025 (proto rozhodnutí odkazují na znění „platné do 31. 12. 2024“) [DOPLNIT — číslo novely ověřit v e-Sbírce].
+- **Vazby:** zákon č. 65/2017 Sb. (ochrana zdraví před škodlivými účinky návykových látek) — přestupky prodejců; § 287 (šíření toxikomanie).
+
+**Důvodová zpráva** ([sněmovní tisk 410/0, PSP 5. VO](https://www.psp.cz/sqw/historie.sqw?o=5&t=410), k § 202 návrhu; § 202 návrhu = dnešní § 204):
+
+> Trestný čin podání alkoholu dítěti (§ 202) osnova upřesňuje v tom směru, aby postihla již opakované jednání (nikoli jen soustavné) spočívající v prodání, podání, ale i poskytnutí alkoholu k požívání, kdy pachatel dítěti jen úmyslně umožňuje požívat alkohol, aniž by mu ho přímo prodával nebo podával - a to i jen jedinému dítěti. Současně osnova také odstraňuje formulační nepřesnosti, které praxe musela překlenovat výkladem (např. záměna alkoholických nápojů za alkohol – viz § 128). Současně tím bylo znění dáno do souladu s vymezením § 202. Důvodová zpráva k hlavě V – Trestné činy proti majetku – § 203 až 230: Hlava pátá upravuje trestné činy proti majetku, které tvoří základ trestněprávního postihu, neboť jde o nejčastěji páchané a z tohoto důvodu také trestané činy. Tyto trestné činy byly v období od roku 1990 poměrně často novelizované a tyto novelizace prošly z hlediska jejich účinnosti i náležitým ověřením v praxi, a proto bylo možné je v převážné většině, pokud jde o základní skutkové podstaty, zařadit bez podstatnějších změn do osnovy nového trestního zákoníku. Určitá upřesnění některých skutkových podstat (např. trestného činu zpronevěry, úvěrového podvodu, pojistného podvodu, subvenčního podvodu, poškozování věřitele, zvýhodňování věřitele, způsobení úpadku – dřívějšího předlužení apod.) navazují na praktické zkušenosti z jejich aplikace. […]
+
+### E. Judikatura
+
+- *NS* [7 Tdo 1056/2018](https://rozhodnuti.nsoud.cz/Judikatura/att.nsf/at/B4687D519776545AC12588AF0046011B/$file/7 tdo 1056_2018.pdf?openElement) (ECLI:CZ:NS:2018:7.TDO.1056.2018.1), usnesení ze dne 28. 11. 2018. Postačí nepřímý úmysl ohledně věku; zavinění musí pokrýt i to, komu je alkohol podán. Karta: [judikatura/NS/NS-7-Tdo-1056-2018.md](judikatura/NS/NS-7-Tdo-1056-2018.md)
+  > **Z odůvodnění:** „Trestného činu podání alkoholu dítěti podle § 204 tr. zákoníku se dopustí, kdo ve větší míře nebo opakovaně prodá, podá nebo poskytne dítěti alkohol. K naplnění znaků trestného činu podávání alkoholu dítěti podle § 204 tr. zákoníku se u pachatele vyžaduje zaviněné jednání ve formě úmyslu, přičemž postačí i úmysl nepřímý. Stačí tedy, že pachatel vzhledem k okolnostem věděl, že osoba, jíž alkoholické nápoje prodává, podává či poskytuje, může být mladší osmnácti let a pro případ, že tomu tak je, s tím byl srozuměn. Obecně objektivní stránka trestného činu je charakterizována jednáním, jeho následkem a příčinným vztahem mezi nimi. Zavinění musí zahrnovat všechny znaky charakterizující objektivní stránku trestného činu, tedy i příčinný vztah mezi jednáním pachatele a následkem trestného činu.“
 
 ### F. Kazuistika
 
-**1. Modelová situace.** Provozovatel baru, resp. jeho obsluha B., opakovaně (po více večerů) prodával a podával alkoholické nápoje skupině šestnáctiletých, mezi nimiž byl i jeden čtrnáctiletý; věk nijak neověřoval a alkohol jim naléval ve značném množství. Účastníci: B. (prodejce/podávající), nezletilí konzumenti (mj. dítě < 15 let), provozovatel podniku. Důkazy: kamerové záznamy, účtenky, svědectví hostů, kontrolní zjištění (např. ČOI/policie), ověření věku konzumentů, případně výsledky dechové zkoušky u nezletilých.
+**1. Skutkový stav.** Prodavačka prodá šestnáctiletému chlapci láhev vodky, aniž by ověřila jeho věk. Chlapec ji před prodejnou předá dvanáctileté sestře.
 
-**2. Právní otázka.** Naplnil B. § 204 (prodej/podání alkoholu dítěti „ve větší míře" nebo „opakovaně"), nebo jde jen o přestupek podle zákona č. 65/2017 Sb.; a jak působí přítomnost dítěte mladšího 15 let?
+**2. Otázka.** Odpovídá prodavačka podle § 204 odst. 2?
 
-**3. Použitelné právo.**
-- *Komentované ustanovení:* § 204 odst. 1 — prodej, podání nebo poskytnutí alkoholu (nebo specifikovaných látek) dítěti ve větší míře nebo opakovaně; sazba až 1 rok; odst. 2 (dítě < 15 let) 6 měsíců — 5 let.
-- *Související ustanovení téhož zákona:* § 201 (ohrožování výchovy — souběh u rodiče), § 187 nepřichází; § 274 (ohrožení pod vlivem — u jiných osob), § 12 odst. 2 (subsidiarita/odlišení od přestupku).
-- *Související předpisy:* zákon č. 65/2017 Sb. o ochraně zdraví před škodlivými účinky návykových látek (zákaz prodeje alkoholu/tabáku do 18 let; § 36 — přestupek); zákon č. 379/2005 Sb. (dřívější úprava, dle účinnosti).
-- *Judikatura:* nosně — trestní postih nastupuje při „větší míře" nebo „opakovanosti"; jednorázové či bagatelní podání řeší přestupkové právo (subsidiarita). Věk pod 15 let zakládá přísnější kvalifikaci.
+**3. Úvaha.** Vůči chlapci je naplněn odst. 1 (větší míra, nepřímý úmysl). Následné předání sestře bez vědomí prodavačky jí nelze přičítat.
 
-**4. Subsumpce.** Dítě (do 18 let): konzumenti nezletilí — naplněno. Jednání: prodej/podání alkoholu naplněno. Kvalifikační znak odst. 1: „opakovaně" (více večerů) i „ve větší míře" (značné množství) — naplněno, tedy nikoli pouhý přestupek. Odst. 2: přítomnost čtrnáctiletého (< 15 let) zakládá přísnější kvalifikaci. Zavinění: nejméně srozumění s mladistvostí konzumentů (neověřování věku). Sporné: prokázání věku jednotlivých konzumentů a vědomosti B.
-
-**5. Řešení.** B. naplnil § 204 odst. 1 (opakovaně/ve větší míře) a ve vztahu k dítěti mladšímu 15 let kvalifikaci podle odst. 2. Hranice vůči přestupku (§ 36 zákona č. 65/2017 Sb.) je dána právě znaky „větší míra/opakovaně" — bez nich by šlo jen o přestupek (subsidiarita, § 12 odst. 2). Procesně: doložit opakovanost a množství, ověřit věk konzumentů a vědomost prodávajícího. Odpovědnost provozovatele lze řešit i podle zákona o trestní odpovědnosti právnických osob. Riziko/alternativa: jednorázové podání jednomu mladistvému bez „větší míry" → pouze přestupek.
-
-**6. Varianty.** (a) Obsluha jednorázově prodala jedno pivo jednomu sedmnáctiletému bez znaku opakovanosti/větší míry — přestupek podle § 36 zákona č. 65/2017 Sb., nikoli § 204. (b) Rodič pravidelně dává malému dítěti (< 15 let) alkohol doma — § 204 odst. 2, případně v souběhu s § 201 (ohrožování výchovy).
+**4. Řešení.** Přečin podle § 204 odst. 1 vůči chlapci; kvalifikace podle odst. 2 není dána.
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Jde jen o přestupek podle zákona č. 65/2017 Sb." Neutralizace: trestnost nastupuje při „větší míře" nebo „opakovanosti"; zde naplněno (více večerů, značné množství), takže přestupkový režim ustupuje trestnímu.
-- *Protiargument:* „Nevěděl jsem, že jsou nezletilí." Neutralizace: neověření věku při zjevné mladistvosti zakládá nejméně srozumění; lze doložit vzhledem, prostředím, kontrolními zjištěními.
-- Slabé místo: dokazování přesného věku jednotlivých konzumentů a množství podaného alkoholu; nutné kontrolní a svědecké podklady.
+- **„Vypadal dospěle.“** Neutralizace: zjevné známky nezletilosti a neověření věku zakládají nepřímý úmysl.
+- **Riziko pro obžalobu:** nutno prokázat množství a osobu, které byl alkohol podán.
+- **Pro provozovatele:** sankce za přestupek podle zákona č. 65/2017 Sb. trestní odpovědnost obsluhy nevylučuje.
 
 ### H. Praktický závěr
 
-§ 204 postihuje prodej/podání alkoholu (a vyjmenovaných látek) dítěti ve větší míře nebo opakovaně; jednorázové bagatelní jednání zůstává přestupkem (§ 36 zákona č. 65/2017 Sb.). Přítomnost dítěte mladšího 15 let zakládá přísnější kvalifikaci (odst. 2). Typičtí pachatelé: prodejci, pořadatelé akcí, rodiče.
+**Pro obhajobu:** zkoumat množství, zavinění vůči věku a příčinnou souvislost.
 
-**Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Ověřit věk konzumentů (do 18 let; zvlášť hranice < 15 let pro odst. 2).
-- [ ] Posoudit naplnění znaku „větší míra" nebo „opakovaně" (odlišení od přestupku).
-- [ ] Doložit vědomost/srozumění pachatele s mladistvostí (neověření věku).
-- [ ] Zvážit souběh s § 201 (rodič) a odpovědnost provozovatele (i právnické osoby).
-- [ ] Při absenci kvalifikačních znaků postoupit věc jako přestupek podle zákona č. 65/2017 Sb.
+**Pro soud:** posoudit zákaz činnosti (prodej alkoholu) jako přiměřený trest.
 
-**Typicky rozhodné důkazy / podklady:** kamerové záznamy a účtenky, kontrolní protokoly (ČOI/policie), ověření věku konzumentů, výsledky dechových zkoušek nezletilých, svědecké výpovědi.
 
 ---
 
 ## Shrnutí Hlavy IV
 
-| TČ | Specifikum | Sazba |
+| § | Trestný čin | Základní sazba |
 |---|---|---|
-| **§ 194 Bigamie** | Vzácný TČ, ochrana monogamie | až 2 roky |
-| **§ 195 Opuštění** | Pachatel s pečovatelskou povinností | 6 m — 3 r / až 10 let |
-| **§ 196 Zanedbání výživy** | Nejčastěji stíhaný TČ hlavy; > 4 měsíce neplnění | až 2 roky |
-| **§ 196a Zákaz řízení** | „No pay, no drive" |  |
-| **§ 197 Účinná lítost** | Zaplacení do rozsudku → zánik trestnosti |  |
-| **§ 198 Týrání svěřené** | Institucionální péče (rodič, pečovatel) | 1—5 let / až 12 let |
-| **§ 199 Týrání ve společném obydlí** | **Klíčový TČ domácího násilí** | 6 m — 4 r / až 12 let |
-| **§ 200 Únos dítěte/duševně postižené** | Vč. rodičovských únosů | až 3 r / až 10 let |
-| **§ 201 Ohrožování výchovy** | Široký katalog (záškoláctví, hazard, krádeže dětí) | až 2 r / až 5 let |
-| **§ 202 Svádění k pohl. styku** | Trestá klienty dětské prostituce | až 2 r / až 5 let |
-| **§ 203 Beztrestnost dítěte** | Dítě = oběť, nikdy pachatel |  |
-| **§ 204 Alkohol/drogy dítěti** | Větší míra / opakovaně | až 1 r / až 5 let |
+| 194 | Dvojí manželství a partnerství | až 2 léta |
+| 195 | Opuštění dítěte nebo svěřené osoby | 6 měsíců až 3 léta |
+| 196 | Zanedbání povinné výživy (jen s nebezpečím nouze) | až 2 léta |
+| 198 | Týrání svěřené osoby | 1 rok až 5 let |
+| 199 | Týrání osoby žijící ve společném obydlí | 6 měsíců až 4 léta |
+| 200 | Únos dítěte a osoby stižené duševní poruchou | až 3 léta |
+| 201 | Ohrožování výchovy dítěte | až 2 léta |
+| 202 | Svádění k pohlavnímu styku | až 2 léta |
+| 204 | Podání alkoholu, psychomodulační látky nebo zařazené psychoaktivní látky dítěti | až 1 rok |
 
-**Mezinárodní rámec:**
-- **Istanbulská úmluva (2011)** — pro § 199.
-- **Lanzarotská úmluva (2007)** — pro §§ 202, 204.
-- **Haagská úmluva (1980)** — pro § 200.
+§ 196a, § 197 a § 203 jsou zvláštní ustanovení o trestání, účinné lítosti a beztrestnosti.
 
-Pokračování v souboru 12 — Hlava V (Trestné činy proti majetku, § 205—232) — krádeže, podvody, zpronevěry, lichva.
+Pokračování v souboru 12 — Hlava V (Trestné činy proti majetku, § 205–232).
