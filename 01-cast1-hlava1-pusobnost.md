@@ -47,7 +47,6 @@ Z § 1 plyne implicitně i **zákaz extenzivní analogie v neprospěch pachatele
 
 ### Klíčová judikatura
 - **ÚS sp. zn. Pl. ÚS 21/96** — historický nález k otázce kontinuity trestního zákonodárství (případ ČSSR/ČR).
-- **NS sp. zn. 7 Tz 251/2001** — nemožnost dovodit trestnost ze samotného textu mezinárodní smlouvy bez vnitrostátní transpozice.
 - **ESLP věc Kononov proti Lotyšsku, č. 36376/04** — výjimka z čl. 7 pro válečné zločiny podle obyčejového mezinárodního práva.
 
 ### F. Kazuistika
