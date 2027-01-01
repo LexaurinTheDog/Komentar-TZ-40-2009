@@ -24,7 +24,7 @@
 Jde o pozitivně vyjádřený princip *nullum crimen, nulla poena sine lege* z čl. 39 LZPS. Co § 1 TZ formuluje jako zákaz retroaktivity, § 12 odst. 1 formuluje jako **pozitivní výlučnost zákona**: trestné činy a sankce mohou být stanoveny **pouze trestním zákonem** (§ 110 TZ — co je „trestní zákon": TZ + ZSVM + TOPO + v relevantním rozsahu i jiné zákony stanovící trestnost konkrétních jednání, jako je tomu např. v trestněprávních ustanoveních zákona o sankčním režimu). Vyhláška, nařízení vlády, opatření obecné povahy nebo obyčej **nemohou** stanovit trestnost ani sankci.
 
 **Důsledky:**
-- Trestní normy musí být v zákoně formulovány **dostatečně určitě** (zásada *lex certa*) — viz nález ÚS sp. zn. Pl. ÚS 6/2003.
+- Trestní normy musí být v zákoně formulovány **dostatečně určitě** (zásada *lex certa*) — viz nález ÚS sp. zn. II. ÚS 2258/14 (N 230/75 SbNU 567), bod 21.
 - Tzv. **blanketní skutkové podstaty** (např. § 240 TZ — zkrácení daně, odkazuje na daňové předpisy) jsou ústavně přípustné, pokud doplňující norma je dostupná a předvídatelná.
 
 #### Odst. 2 — Zásada subsidiarity trestní represe (*ultima ratio*)
