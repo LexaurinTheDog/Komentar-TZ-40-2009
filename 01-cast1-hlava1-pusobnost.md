@@ -100,7 +100,7 @@ V praxi § 1 funguje jako vstupní filtr: dříve než se zkoumá vina, je nutn�
 ### Pravidlo pozdější mírnější úpravy (odst. 1)
 „Mírnější zákon" se posuzuje **komplexně** — nikoli jen sazba trestu, ale celý komplex: skutková podstata (zda čin vůbec zůstává trestný), formy zavinění, kvalifikované skutkové podstaty, sankční rozpětí, vedlejší tresty a ochranná opatření, podmínky promlčení atd. Pokud podle pozdějšího zákona čin **přestal být trestným**, soud zastaví trestní stíhání (§ 11 odst. 1 písm. b) TŘ).
 
-**Aplikační test mírnosti** — provádí se podle nálezu ÚS sp. zn. III. ÚS 1748/08:
+**Aplikační test mírnosti** — provádí se podle judikatury [DOPLNIT ověřenou sp. zn.]:
 1. Posoudit, zda je čin trestný podle obou zákonů.
 2. Pokud ano, určit konkrétní sankce, které by byly uloženy podle každého ze zákonů (s přihlédnutím ke všem polehčujícím a přitěžujícím okolnostem).
 3. Použít zákon, podle kterého vyjde **konkrétně mírnější výsledek**, **nikoli abstraktně** (např. abstraktní rozpětí 1—5 let může být v konkrétním případě méně příznivé než rozpětí 2—8 let, pokud podle prvního zákona spadá konkrétní jednání pod zostřující kvalifikovanou skutkovou podstatu).
@@ -122,7 +122,6 @@ To má dopad i na běh **promlčecích lhůt** (§ 34 TZ — počítá se od dok
 ### Klíčová judikatura
 - **NS sp. zn. Tpjn 301/2012** (stanovisko velkého senátu) — k aplikaci mírnějšího zákona po novele TZ.
 - **NS sp. zn. 8 Tdo 1430/2010** — zákaz „rozparcelovávání" zákonů (nelze kombinovat skutkovou podstatu jednoho a sankci jiného).
-- **ÚS sp. zn. III. ÚS 1748/08** — ústavněprávní rozměr pravidla *lex mitior*.
 
 ### F. Kazuistika
 
@@ -134,11 +133,11 @@ To má dopad i na běh **promlčecích lhůt** (§ 34 TZ — počítá se od dok
 - *Komentované ustanovení:* § 2 odst. 1 TZ — trestnost se posuzuje podle zákona účinného v době činu; podle pozdějšího jen, je-li pro pachatele příznivější (*lex mitior*).
 - *Související ustanovení téhož zákona:* § 1 TZ (zákaz retroaktivity); § 3 TZ (druh trestu podle zákona účinného v době rozhodování); § 34 TZ (promlčení jako součást testu mírnosti).
 - *Související předpisy:* § 11 odst. 1 písm. b) TŘ (zastavení stíhání, není-li čin trestný); čl. 40 odst. 6 LZPS.
-- *Judikatura:* ÚS III. ÚS 1748/08 (test konkrétní mírnosti); NS 8 Tdo 1430/2010 (zákaz „škatulkového" míchání zákonů); NS Tpjn 301/2012 (stanovisko k aplikaci mírnějšího zákona po novele).
+- *Judikatura:* NS 8 Tdo 1430/2010 (zákaz „škatulkového" míchání zákonů); NS Tpjn 301/2012 (stanovisko k aplikaci mírnějšího zákona po novele).
 
 **4. Subsumpce.** Čin je trestný podle obou zákonů (znak trestnosti splněn). Sporný je výběr příznivějšího zákona: nutno určit konkrétní sankci podle každého zákona jako celku. Snížená sazba nového zákona (1—5 let) hovoří ve prospěch jeho aplikace, avšak nově povinný peněžitý trest může konkrétní výsledek zhoršit. Rozhodující je celkové srovnání in concreto, nikoli izolované rozpětí.
 
-**5. Řešení.** Soud provede test podle ÚS III. ÚS 1748/08: (1) čin je trestný podle obou; (2) vypočte konkrétní sankce podle každého zákona se zohledněním všech okolností; (3) použije zákon s konkrétně mírnějším výsledkem; (4) aplikuje jej jako celek bez kombinování. Riziko: nesprávné abstraktní srovnání jen podle horní hranice sazby. Praktický krok: do odůvodnění výslovně uvést srovnávací výpočet obou variant.
+**5. Řešení.** Soud provede test konkrétní mírnosti: (1) čin je trestný podle obou; (2) vypočte konkrétní sankce podle každého zákona se zohledněním všech okolností; (3) použije zákon s konkrétně mírnějším výsledkem; (4) aplikuje jej jako celek bez kombinování. Riziko: nesprávné abstraktní srovnání jen podle horní hranice sazby. Praktický krok: do odůvodnění výslovně uvést srovnávací výpočet obou variant.
 
 **6. Varianty.** (a) Pokud by podle pozdějšího zákona čin přestal být trestným, soud trestní stíhání zastaví podle § 11 odst. 1 písm. b) TŘ. (b) Šlo-li by o pokračující TČ dokončený až po novele, použil by se zákon účinný při dokončení jednání (§ 2 odst. 2), a teprve při dalších změnách zákon nejmírnější (§ 2 odst. 3).
 

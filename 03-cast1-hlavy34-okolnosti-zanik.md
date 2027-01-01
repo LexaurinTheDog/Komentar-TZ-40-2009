@@ -765,10 +765,9 @@ Klíčové ustanovení pro **vyrovnání s totalitní minulostí**. Podmínky:
 **Praktické příklady:** stíhání bývalých příslušníků StB za mučení vyslýchaných osob; stíhání důstojníků Pohraniční stráže za zastřelení uprchlíků; stíhání prokurátorů za politické procesy 50. let.
 
 #### Ústavní rozměr
-Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovaně vyjádřil, že vyloučení promlčení u nejzávažnějších TČ **je v souladu s Ústavou** (Pl. ÚS 14/94 — k aplikaci § 35 staré úpravy na zločiny komunismu, Pl. ÚS 6/99). Stejně tak ESLP nepovažuje vyloučení promlčení za porušení čl. 7 EÚLP, pokud jde o činy, které byly trestné podle obecných zásad práva uznávaných civilizovanými národy už v době spáchání (věc Kolk a Kislyiy proti Estonsku, č. 23052/04).
+Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovaně vyjádřil, že vyloučení promlčení u nejzávažnějších TČ **je v souladu s Ústavou** ([DOPLNIT ověřenou sp. zn.] — k zločinům komunismu, Pl. ÚS 6/99). Stejně tak ESLP nepovažuje vyloučení promlčení za porušení čl. 7 EÚLP, pokud jde o činy, které byly trestné podle obecných zásad práva uznávaných civilizovanými národy už v době spáchání (věc Kolk a Kislyiy proti Estonsku, č. 23052/04).
 
 #### Klíčová judikatura
-- **ÚS sp. zn. Pl. ÚS 14/94** — ústavnost nepromlčitelnosti TČ komunistického režimu.
 - **ÚS sp. zn. Pl. ÚS 6/99** — k aplikaci § 35.
 - **ESLP věc Kolk a Kislyiy proti Estonsku** — mezinárodní obyčejové právo a čl. 7 EÚLP.
 
@@ -782,17 +781,17 @@ Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovan�
 - *Komentované ustanovení:* § 35 — uplynutím promlčecí doby nezaniká trestní odpovědnost za TČ uvedené v písm. a) (TČ proti lidskosti, válečné zločiny, Hlava XIII), písm. b) (vlastizrada, rozvracení republiky, terorismus, teror za okolností válečného zločinu) a písm. c) (TČ totalitního období 1948—1989 za stanovených podmínek).
 - *Související ustanovení téhož zákona:* § 34 (promlčení), jehož účinky § 35 pro vyjmenované TČ vylučuje; § 140 (vražda) jako podstata v sázce; §§ 400—418 (Hlava XIII) a §§ 309—312 pro písm. a) a b).
 - *Související předpisy:* Úmluva OSN o nepromlčitelnosti válečných zločinů a zločinů proti lidskosti (č. 53/1974 Sb.); čl. 29 Římského statutu MTS; čl. 7 EÚLP; zákon č. 198/1993 Sb. o protiprávnosti komunistického režimu (kontext pro písm. c)).
-- *Judikatura:* ÚS sp. zn. Pl. ÚS 14/94 (ústavnost nepromlčitelnosti TČ komunistického režimu); ÚS sp. zn. Pl. ÚS 6/99 (aplikace § 35); ESLP věc Kolk a Kislyiy proti Estonsku (mezinárodní obyčejové právo a čl. 7 EÚLP).
+- *Judikatura:* [DOPLNIT ověřenou sp. zn.] (ústavnost nepromlčitelnosti TČ komunistického režimu); ÚS sp. zn. Pl. ÚS 6/99 (aplikace § 35); ESLP věc Kolk a Kislyiy proti Estonsku (mezinárodní obyčejové právo a čl. 7 EÚLP).
 
 **4. Subsumpce.** Podmínka časového rozpětí — splněna (čin v roce 1985, tj. v období 25. 2. 1948 — 29. 12. 1989). Horní hranice sazby nejméně 10 let — splněna (úmyslné usmrcení). Spáchání veřejným činitelem — splněno (příslušník Pohraniční stráže) a/nebo v souvislosti s politickým pronásledováním (potlačení svobody pohybu, útěk z nesvobodného státu). Nedošlo k pravomocnému rozhodnutí z důvodů neslučitelných se zásadami demokratického právního řádu — splněno, bránil-li tomu dříve sám režim. Sporné/neprokázané: úmysl usmrtit (vs. jen zranit), totožnost a postavení B, a zda absence dřívějšího odsouzení měla onu kvalifikovanou příčinu.
 
-**5. Řešení.** Jsou-li všechny podmínky písm. c) naplněny, TČ se nepromlčuje — trestní odpovědnost B nezanikla a stíhání je přípustné i po desetiletích. Procesně: nutno opřít se o archivní důkazy a postavit najisto všechny kumulativní podmínky § 35 písm. c). Ústavní rozměr je aprobován (Pl. ÚS 14/94), takže nejde o nepřípustnou retroaktivitu. Riziko/alternativa: nepodaří-li se prokázat úmysl usmrtit nebo kvalifikovanou příčinu absence dřívějšího odsouzení, vyloučení z promlčení podle písm. c) neobstojí a uplatní se obecné promlčení podle § 34.
+**5. Řešení.** Jsou-li všechny podmínky písm. c) naplněny, TČ se nepromlčuje — trestní odpovědnost B nezanikla a stíhání je přípustné i po desetiletích. Procesně: nutno opřít se o archivní důkazy a postavit najisto všechny kumulativní podmínky § 35 písm. c). Ústavní rozměr je aprobován [DOPLNIT ověřenou sp. zn.], takže nejde o nepřípustnou retroaktivitu. Riziko/alternativa: nepodaří-li se prokázat úmysl usmrtit nebo kvalifikovanou příčinu absence dřívějšího odsouzení, vyloučení z promlčení podle písm. c) neobstojí a uplatní se obecné promlčení podle § 34.
 
 **6. Varianty.** (a) Kdyby týž čin nedosahoval horní sazby 10 let nebo nebyl spáchán veřejným činitelem ani v souvislosti s pronásledováním, písm. c) by se neuplatnilo a TČ by se promlčel podle § 34. (b) Kdyby šlo o pouhý projev sympatií k hnutí (§ 404) nebo popírání genocidia (§ 405), uplatnila by se výjimka z písm. a) — tyto TČ se promlčují.
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument 1: „Vyloučení z promlčení je nepřípustně retroaktivní a porušuje čl. 7 EÚLP."* Neutralizace: u činů, jež byly trestné podle obecných zásad práva uznávaných civilizovanými národy již v době spáchání, ESLP retroaktivitu neshledává (Kolk a Kislyiy); ÚS ústavnost § 35 ve vztahu ke zločinům režimu opakovaně aproboval (Pl. ÚS 14/94, Pl. ÚS 6/99).
+- *Protiargument 1: „Vyloučení z promlčení je nepřípustně retroaktivní a porušuje čl. 7 EÚLP."* Neutralizace: u činů, jež byly trestné podle obecných zásad práva uznávaných civilizovanými národy již v době spáchání, ESLP retroaktivitu neshledává (Kolk a Kislyiy); ÚS ústavnost § 35 ve vztahu ke zločinům režimu opakovaně aproboval (Pl. ÚS 6/99).
 - *Protiargument 2: „Po tak dlouhé době nelze spravedlivě dokazovat, čin je fakticky promlčen."* Neutralizace: § 35 je vědomou výjimkou z právní jistoty odůvodněnou mimořádnou závažností činů a mezinárodněprávní povinností ČR (č. 53/1974 Sb.); faktická obtíž dokazování nemění nepromlčitelnost, byť zvyšuje důkazní nároky.
 - *Slabé místo:* podmínky písm. c) jsou kumulativní a důkazně náročné (postavení pachatele, kvalifikovaná příčina absence dřívějšího odsouzení, souvislost s pronásledováním); chybí-li archivní podklady nebo prokázání úmyslu, stíhání selže. Odlišení nepromlčitelných TČ od promlčitelných výjimek [§§ 403—405] vyžaduje přesnou kvalifikaci.
 

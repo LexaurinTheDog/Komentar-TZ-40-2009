@@ -164,7 +164,6 @@ Novější doplněk — soud musí přihlédnout k zájmům **obětí TČ**. Kon
 - Adhezní řízení (§ 43 a násl. TŘ) — soud rozhoduje o náhradě škody přímo v trestním rozsudku.
 
 #### Klíčová judikatura
-- **ÚS sp. zn. III. ÚS 1748/08** — přiměřenost trestu jako ústavní požadavek.
 
 #### F. Kazuistika
 
@@ -176,7 +175,7 @@ Novější doplněk — soud musí přihlédnout k zájmům **obětí TČ**. Kon
 - *Komentované ustanovení:* § 38 — tři dimenze přiměřenosti: k povaze a závažnosti TČ (odst. 1), k poměrům pachatele (odst. 1), princip minimální dostatečné sankce (odst. 2) a zájmy poškozeného (odst. 3).
 - *Související ustanovení téhož zákona:* § 12 odst. 2 (subsidiarita trestní represe), § 39 (stanovení druhu a výměry), § 68 (denní sazby peněžitého trestu — vázanost na majetkové poměry), § 41 (polehčující — náhrada škody).
 - *Související předpisy:* zák. č. 45/2013 Sb. o obětech (prohlášení o dopadu TČ), § 43 a násl. TŘ (adhezní řízení).
-- *Judikatura:* ÚS III. ÚS 2731/14 (proporcionalita zásahů do postavení obětí, § 38 odst. 3), ÚS III. ÚS 1748/08 (přiměřenost jako ústavní požadavek).
+- *Judikatura:* ÚS III. ÚS 2731/14 (proporcionalita zásahů do postavení obětí, § 38 odst. 3).
 
 **4. Subsumpce.** Povaha činu (majetkový přečin nižší škody) je v dolním pásmu závažnosti. Poměry pachatele (nemajetnost, vyživovací povinnost) činí vysoký peněžitý trest **nedobytným**, tedy nepřiměřeným podle § 68. Polehčuje částečná náhrada škody (§ 41). Princip minimální dostatečné sankce (odst. 2) vyžaduje volbu mírnější účinné sankce.
 
