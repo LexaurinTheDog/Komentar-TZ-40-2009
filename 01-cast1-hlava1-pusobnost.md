@@ -46,7 +46,7 @@ Z § 1 plyne implicitně i **zákaz extenzivní analogie v neprospěch pachatele
 - Čl. 7 EÚLP
 
 ### Klíčová judikatura
-- **ÚS sp. zn. Pl. ÚS 21/96** — historický nález k otázce kontinuity trestního zákonodárství (případ ČSSR/ČR).
+- **ÚS sp. zn. Pl. ÚS 21/96** — zákaz pravé retroaktivity; výjimka pro pachatele příznivější trestní úpravu (čl. 40 odst. 6 Listiny).
 - **ESLP věc Kononov proti Lotyšsku, č. 36376/04** — výjimka z čl. 7 pro válečné zločiny podle obyčejového mezinárodního práva.
 
 ### F. Kazuistika
@@ -59,7 +59,7 @@ Z § 1 plyne implicitně i **zákaz extenzivní analogie v neprospěch pachatele
 - *Komentované ustanovení:* § 1 TZ — čin je trestný, jen byla-li jeho trestnost stanovena zákonem dříve, než byl spáchán (zákaz pravé retroaktivity, *nullum crimen sine lege praevia*).
 - *Související ustanovení téhož zákona:* § 2 odst. 1 TZ (trestnost se posuzuje podle zákona účinného v době činu); § 2 odst. 4 TZ (definice doby spáchání); §§ 28—32 TZ (kde je přípustná analogie *in bonam partem*).
 - *Související předpisy:* čl. 39 a 40 odst. 6 LZPS; čl. 7 EÚLP.
-- *Judikatura:* NSS 9 A 123/2016 (citováno výše) — zásada *nullum crimen sine lege* a zákaz analogie v neprospěch odpovědné osoby; ÚS Pl. ÚS 21/96 ke kontinuitě trestního zákonodárství; nosný závěr ESLP ve věci Kononov — výjimka z čl. 7 jen pro činy trestné podle obecných zásad mezinárodního práva.
+- *Judikatura:* NSS 9 A 123/2016 (citováno výše) — zásada *nullum crimen sine lege* a zákaz analogie v neprospěch odpovědné osoby; ÚS Pl. ÚS 21/96 k zákazu retroaktivity (čl. 40 odst. 6 Listiny); nosný závěr ESLP ve věci Kononov — výjimka z čl. 7 jen pro činy trestné podle obecných zásad mezinárodního práva.
 
 **4. Subsumpce.** Znak „trestnost stanovena zákonem dříve, než byl čin spáchán" splněn NENÍ — v době jednání P. (2018—2019) skutková podstata neexistovala. Aplikace pozdější novely (2021) na dřívější jednání by byla nepřípustnou pravou retroaktivitou. Sporné by mohlo být pouze určení, zda nejde o jednání trvající či pokračující, jež bylo dokončeno až za účinnosti novely — to však skutkový stav vylučuje.
 
@@ -100,7 +100,7 @@ V praxi § 1 funguje jako vstupní filtr: dříve než se zkoumá vina, je nutn�
 ### Pravidlo pozdější mírnější úpravy (odst. 1)
 „Mírnější zákon" se posuzuje **komplexně** — nikoli jen sazba trestu, ale celý komplex: skutková podstata (zda čin vůbec zůstává trestný), formy zavinění, kvalifikované skutkové podstaty, sankční rozpětí, vedlejší tresty a ochranná opatření, podmínky promlčení atd. Pokud podle pozdějšího zákona čin **přestal být trestným**, soud zastaví trestní stíhání (§ 11 odst. 1 písm. b) TŘ).
 
-**Aplikační test mírnosti** — provádí se podle judikatury [DOPLNIT ověřenou sp. zn.]:
+**Aplikační test mírnosti** — provádí se takto:
 1. Posoudit, zda je čin trestný podle obou zákonů.
 2. Pokud ano, určit konkrétní sankce, které by byly uloženy podle každého ze zákonů (s přihlédnutím ke všem polehčujícím a přitěžujícím okolnostem).
 3. Použít zákon, podle kterého vyjde **konkrétně mírnější výsledek**, **nikoli abstraktně** (např. abstraktní rozpětí 1—5 let může být v konkrétním případě méně příznivé než rozpětí 2—8 let, pokud podle prvního zákona spadá konkrétní jednání pod zostřující kvalifikovanou skutkovou podstatu).

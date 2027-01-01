@@ -59,7 +59,7 @@ Jde o pozitivně vyjádřený princip *nullum crimen, nulla poena sine lege* z �
 - *Komentované ustanovení:* § 12 odst. 1 (zásada zákonnosti — trestnost jen ze zákona) a odst. 2 (subsidiarita trestní represe, *ultima ratio*).
 - *Související ustanovení téhož zákona:* § 13 (formální pojem TČ — nejprve znaky skutkové podstaty), § 209 (podvod — vyžaduje úmysl uvést v omyl od počátku), § 110 (vymezení „trestního zákona").
 - *Související předpisy:* § 172 odst. 2 písm. c) TŘ (zastavení stíhání pro nedostatek společenské škodlivosti), § 1729 a násl. OZ (následky porušení smlouvy), § 2913 OZ (náhrada škody).
-- *Judikatura:* NS sp. zn. Tpjn 301/2012 (stanovisko k aplikaci subsidiarity); ÚS sp. zn. I. ÚS 558/01 (*ultima ratio*).
+- *Judikatura:* NS sp. zn. Tpjn 301/2012 (stanovisko k aplikaci subsidiarity); ÚS sp. zn. I. ÚS 558/01 (*ultima ratio*); ÚS sp. zn. I. ÚS 4/04 (trestněprávní kvalifikace jednání se soukromoprávním základem je krajním prostředkem — *ultima ratio*).
 
 **4. Subsumpce.** Formální znaky podvodu vyžadují úmysl uvést jiného v omyl již v okamžiku vzniku závazku. Zde A. zboží převzal, existuje reálný spor o kvalitu, dosud platil — chybí prokázaný počáteční podvodný úmysl. I kdyby byly formální znaky sporně naplněny, druhý krok testu (NS Tpjn 301/2012) ukazuje na účinnou civilní žalobu a běžný obchodní spor; míra společenské škodlivosti nedosahuje úrovně vyžadující trestní postih.
 

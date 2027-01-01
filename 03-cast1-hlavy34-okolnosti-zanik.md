@@ -182,7 +182,6 @@ Pachatel se mylně domnívá, že je napaden — vystřeluje na osobu, kterou po
 #### Klíčová judikatura
 - **NS sp. zn. 6 Tdo 277/2025** — posuzování přiměřenosti z pohledu obránce.
 - **NS sp. zn. 5 Tdo 162/2007** — exces v nutné obraně.
-- **ÚS sp. zn. I. ÚS 4/04** — ústavní rozměr nutné obrany.
 
 #### F. Kazuistika
 
@@ -194,7 +193,7 @@ Pachatel se mylně domnívá, že je napaden — vystřeluje na osobu, kterou po
 - *Komentované ustanovení:* § 29 — čin odvracející přímo hrozící nebo trvající útok na zájem chráněný TZ není TČ; vyloučen je až exces „zcela zjevně nepřiměřený způsobu útoku".
 - *Související ustanovení téhož zákona:* § 140/§ 141 (vražda/zabití) jako podstaty, jejichž znaky jednání formálně naplňuje; § 41 písm. g) (silné rozrušení jako polehčující okolnost při excesu); § 18 odst. 4 (putativní obrana — omyl o útoku); § 28 (krajní nouze) pro odlišení.
 - *Související předpisy:* zákon č. 119/2002 Sb. o zbraních (legální držba a podmínky použití zbraně civilistou — neposkytuje samostatné oprávnění nad rámec § 29); čl. 7 LZPS (ochrana osobní integrity), čl. 11 (ochrana obydlí).
-- *Judikatura:* NS sp. zn. 6 Tdo 277/2025 (přiměřenost se posuzuje z pohledu obránce, relevantní jsou strach a tíseň); NS sp. zn. 5 Tdo 162/2007 (exces); ÚS sp. zn. I. ÚS 4/04 (ústavní rozměr). Citovaný rozsudek NS 30 Cdo 3094/2014 zdůrazňuje, že čelil-li poškozený protiprávnímu útoku v mezích nutné obrany, nejde mu to k tíži.
+- *Judikatura:* NS sp. zn. 6 Tdo 277/2025 (přiměřenost se posuzuje z pohledu obránce, relevantní jsou strach a tíseň); NS sp. zn. 5 Tdo 162/2007 (exces). Citovaný rozsudek NS 30 Cdo 3094/2014 zdůrazňuje, že čelil-li poškozený protiprávnímu útoku v mezích nutné obrany, nejde mu to k tíži.
 
 **4. Subsumpce.** „Útok" — splněn (úmyslné protiprávní jednání ozbrojeného B). „Přímo hrozící nebo trvající" — splněno, vedl-li A ránu za postupu/útoku B, nikoli poté, co B utíkal. „Zájem chráněný TZ" — život a zdraví A i domácích. Negativní podmínka (proporcionalita): klíč je, zda obrana byla „zcela zjevně nepřiměřená" — vzhledem k nožnímu útoku, fyzické převaze útočníka a slabosti seniora použití palné zbraně zpravidla zjevně nepřiměřené není. Sporné/neprokázané: okamžik výstřelu vůči fázi útoku (rozhodující pro vyloučení extenzivního excesu), zda A nemohl útok odvrátit méně razantně bez ohrožení vlastního života.
 
@@ -765,7 +764,7 @@ Klíčové ustanovení pro **vyrovnání s totalitní minulostí**. Podmínky:
 **Praktické příklady:** stíhání bývalých příslušníků StB za mučení vyslýchaných osob; stíhání důstojníků Pohraniční stráže za zastřelení uprchlíků; stíhání prokurátorů za politické procesy 50. let.
 
 #### Ústavní rozměr
-Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovaně vyjádřil, že vyloučení promlčení u nejzávažnějších TČ **je v souladu s Ústavou** ([DOPLNIT ověřenou sp. zn.] — k zločinům komunismu, Pl. ÚS 6/99). Stejně tak ESLP nepovažuje vyloučení promlčení za porušení čl. 7 EÚLP, pokud jde o činy, které byly trestné podle obecných zásad práva uznávaných civilizovanými národy už v době spáchání (věc Kolk a Kislyiy proti Estonsku, č. 23052/04).
+Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovaně vyjádřil, že vyloučení promlčení u nejzávažnějších TČ **je v souladu s Ústavou** (Pl. ÚS 19/93 — k nezapočítávání doby od 25. 2. 1948 do 29. 12. 1989 do promlčecí doby podle § 5 zákona č. 198/1993 Sb.; Pl. ÚS 6/99). Stejně tak ESLP nepovažuje vyloučení promlčení za porušení čl. 7 EÚLP, pokud jde o činy, které byly trestné podle obecných zásad práva uznávaných civilizovanými národy už v době spáchání (věc Kolk a Kislyiy proti Estonsku, č. 23052/04).
 
 #### Klíčová judikatura
 - **ÚS sp. zn. Pl. ÚS 6/99** — k aplikaci § 35.
@@ -781,11 +780,11 @@ Nepromlčitelnost je výjimkou z obecné zásady právní jistoty. ÚS opakovan�
 - *Komentované ustanovení:* § 35 — uplynutím promlčecí doby nezaniká trestní odpovědnost za TČ uvedené v písm. a) (TČ proti lidskosti, válečné zločiny, Hlava XIII), písm. b) (vlastizrada, rozvracení republiky, terorismus, teror za okolností válečného zločinu) a písm. c) (TČ totalitního období 1948—1989 za stanovených podmínek).
 - *Související ustanovení téhož zákona:* § 34 (promlčení), jehož účinky § 35 pro vyjmenované TČ vylučuje; § 140 (vražda) jako podstata v sázce; §§ 400—418 (Hlava XIII) a §§ 309—312 pro písm. a) a b).
 - *Související předpisy:* Úmluva OSN o nepromlčitelnosti válečných zločinů a zločinů proti lidskosti (č. 53/1974 Sb.); čl. 29 Římského statutu MTS; čl. 7 EÚLP; zákon č. 198/1993 Sb. o protiprávnosti komunistického režimu (kontext pro písm. c)).
-- *Judikatura:* [DOPLNIT ověřenou sp. zn.] (ústavnost nepromlčitelnosti TČ komunistického režimu); ÚS sp. zn. Pl. ÚS 6/99 (aplikace § 35); ESLP věc Kolk a Kislyiy proti Estonsku (mezinárodní obyčejové právo a čl. 7 EÚLP).
+- *Judikatura:* ÚS sp. zn. Pl. ÚS 19/93 (ústavnost § 5 zákona č. 198/1993 Sb. — nezapočítávání doby komunistického režimu do promlčecí doby); ÚS sp. zn. Pl. ÚS 6/99 (aplikace § 35); ESLP věc Kolk a Kislyiy proti Estonsku (mezinárodní obyčejové právo a čl. 7 EÚLP).
 
 **4. Subsumpce.** Podmínka časového rozpětí — splněna (čin v roce 1985, tj. v období 25. 2. 1948 — 29. 12. 1989). Horní hranice sazby nejméně 10 let — splněna (úmyslné usmrcení). Spáchání veřejným činitelem — splněno (příslušník Pohraniční stráže) a/nebo v souvislosti s politickým pronásledováním (potlačení svobody pohybu, útěk z nesvobodného státu). Nedošlo k pravomocnému rozhodnutí z důvodů neslučitelných se zásadami demokratického právního řádu — splněno, bránil-li tomu dříve sám režim. Sporné/neprokázané: úmysl usmrtit (vs. jen zranit), totožnost a postavení B, a zda absence dřívějšího odsouzení měla onu kvalifikovanou příčinu.
 
-**5. Řešení.** Jsou-li všechny podmínky písm. c) naplněny, TČ se nepromlčuje — trestní odpovědnost B nezanikla a stíhání je přípustné i po desetiletích. Procesně: nutno opřít se o archivní důkazy a postavit najisto všechny kumulativní podmínky § 35 písm. c). Ústavní rozměr je aprobován [DOPLNIT ověřenou sp. zn.], takže nejde o nepřípustnou retroaktivitu. Riziko/alternativa: nepodaří-li se prokázat úmysl usmrtit nebo kvalifikovanou příčinu absence dřívějšího odsouzení, vyloučení z promlčení podle písm. c) neobstojí a uplatní se obecné promlčení podle § 34.
+**5. Řešení.** Jsou-li všechny podmínky písm. c) naplněny, TČ se nepromlčuje — trestní odpovědnost B nezanikla a stíhání je přípustné i po desetiletích. Procesně: nutno opřít se o archivní důkazy a postavit najisto všechny kumulativní podmínky § 35 písm. c). Ústavní rozměr je aprobován (srov. Pl. ÚS 19/93 k § 5 zákona č. 198/1993 Sb.), takže nejde o nepřípustnou retroaktivitu. Riziko/alternativa: nepodaří-li se prokázat úmysl usmrtit nebo kvalifikovanou příčinu absence dřívějšího odsouzení, vyloučení z promlčení podle písm. c) neobstojí a uplatní se obecné promlčení podle § 34.
 
 **6. Varianty.** (a) Kdyby týž čin nedosahoval horní sazby 10 let nebo nebyl spáchán veřejným činitelem ani v souvislosti s pronásledováním, písm. c) by se neuplatnilo a TČ by se promlčel podle § 34. (b) Kdyby šlo o pouhý projev sympatií k hnutí (§ 404) nebo popírání genocidia (§ 405), uplatnila by se výjimka z písm. a) — tyto TČ se promlčují.
 
