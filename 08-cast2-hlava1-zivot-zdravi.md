@@ -60,13 +60,12 @@ Příprava k vraždě je výslovně trestná podle § 20 TZ.
 - **Vražda** = úmysl směřuje na **smrt** (alespoň nepřímý).
 - **§ 145/3** = úmysl směřuje na **těžkou újmu**, smrt nastala **z nedbalosti**.
 
-Klíčové rozhodnutí: NS sp. zn. 7 Tdo 425/2014 — kritéria pro odlišení.
+Kritéria pro odlišení vyplývají z ustálené praxe [NEOVĚŘENO – judikatura k tvrzení nedohledána].
 
 **Vražda × zabití (§ 141):** přítomnost **silného rozrušení** ze strachu, úleku, zmatku nebo jiného omluvitelného hnutí mysli, nebo v důsledku **zavrženíhodného jednání poškozeného** → zabití, ne vražda.
 
 **Klíčová judikatura:**
 - NS sp. zn. Tpjn 301/2002 — k rozlišení dolus eventualis a vědomá nedbalost.
-- NS sp. zn. 7 Tdo 425/2014 — vražda × těžké ublížení s nedbalostně způsobenou smrtí.
 - NS sp. zn. 3 Tdo 193/2013 — premeditace u § 140 odst. 2.
 
 #### F. Kazuistika
@@ -79,7 +78,7 @@ Klíčové rozhodnutí: NS sp. zn. 7 Tdo 425/2014 — kritéria pro odlišení.
 - *Komentované ustanovení:* § 140 — kdo jiného úmyslně usmrtí; odst. 2 zostřuje za rozmysl/předchozí uvážení, odst. 3 za kvalifikované okolnosti.
 - *Související ustanovení téhož zákona:* § 15 (úmysl, vč. nepřímého), § 13 odst. 2 (k TČ je třeba úmyslného zavinění), § 141 (zabití v silném rozrušení / po zavrženíhodném jednání oběti), § 145 odst. 3 (těžké ublížení s nedbalostní smrtí), § 21 (pokus), § 20 + § 140 odst. 4 (trestnost přípravy), § 54 odst. 3 (výjimečný trest jen za odst. 3).
 - *Související předpisy:* tr. řád (č. 141/1961 Sb.) — dokazování, znalecké posudky; zákon o znalcích.
-- *Judikatura:* NS sp. zn. Tpjn 301/2002 (rozlišení dolus eventualis vs. vědomá nedbalost), NS sp. zn. 7 Tdo 425/2014 (vražda × § 145 odst. 3), NS sp. zn. 3 Tdo 193/2013 (premeditace). Nosný závěr: o nepřímém úmyslu usmrtit svědčí bodnutí značnou silou nožem do míst, kde jsou uloženy životně důležité orgány.
+- *Judikatura:* NS sp. zn. Tpjn 301/2002 (rozlišení dolus eventualis vs. vědomá nedbalost), NS sp. zn. 3 Tdo 193/2013 (premeditace). Nosný závěr: o nepřímém úmyslu usmrtit svědčí bodnutí značnou silou nožem do míst, kde jsou uloženy životně důležité orgány.
 
 **4. Subsumpce.** Znak „jiného" — P. je jiná osoba. Znak „usmrtí" — nastala smrt, příčinná souvislost s bodnutím je dána (pitva). Sporný je znak zavinění: bodnutí nožem značnou silou do hrudníku v oblasti srdce zpravidla zakládá nejméně srozumění se smrtelným následkem (dolus eventualis) → § 140 odst. 1. Rozmysl/předchozí uvážení (odst. 2) zde chybí — útok vzešel z náhlé hádky. Kvalifikační okolnosti odst. 3 nejsou patrné.
 
@@ -377,7 +376,7 @@ Sazba **8—16 let** — **smrt poškozeného**. Klíč: pachatel úmyslně cht�
 - *Komentované ustanovení:* § 145 — úmyslné způsobení těžké újmy na zdraví (odst. 1: 3—10 let; odst. 2: 5—12 let kvalifikace; odst. 3: 8—16 let při smrti).
 - *Související ustanovení téhož zákona:* § 122 odst. 2 (definice těžké újmy — zde poškození smyslového ústrojí/ztráta orgánu), § 146 a § 146a (mírnější/privilegované formy), § 15 (úmysl), § 17 písm. a) (kvalifikační následek smrti i z nedbalosti — odst. 3), § 20 + odst. 4 (trestnost přípravy).
 - *Související předpisy:* tr. řád — znalecké dokazování o povaze a trvalosti újmy.
-- *Judikatura:* NS sp. zn. 7 Tdo 425/2014 (odlišení vraždy od § 145 odst. 3 — k čemu směřoval úmysl); ustálená praxe k pojmu těžké újmy dle § 122 odst. 2.
+- *Judikatura:* ustálená praxe k pojmu těžké újmy dle § 122 odst. 2.
 
 **4. Subsumpce.** Znak „těžká újma na zdraví" — ztráta zraku na jedno oko je poškozením smyslového ústrojí / ztrátou orgánu dle § 122 odst. 2: splněno. Úmysl: úder lahví do obličeje značnou silou zakládá nejméně srozumění s těžkou újmou (dolus eventualis) → § 145 odst. 1. Sporné může být, zda A. nesměřoval rovnou ke smrti (pak § 140) nebo naopak jen k prostému ublížení (pak § 146 s nedbalostním těžkým následkem dle odst. 3).
 

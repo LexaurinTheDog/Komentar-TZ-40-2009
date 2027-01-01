@@ -421,7 +421,6 @@ Univerzalitní princip vychází z **mezinárodněprávní povinnosti** (či mo�
 - **Mezinárodní úmluva o potlačování padělání peněz (1929)** — padělání měny.
 
 ### Klíčová judikatura
-- **NS sp. zn. 4 Tz 27/2008** — k zásadě univerzality při stíhání mučení.
 
 ### F. Kazuistika
 
@@ -433,7 +432,6 @@ Univerzalitní princip vychází z **mezinárodněprávní povinnosti** (či mo�
 - *Komentované ustanovení:* § 7 odst. 1 TZ (pravá univerzalita pro taxativně vyjmenované TČ — mj. mučení § 149, padělání peněz § 233, terorismus § 311, genocidium § 400, válečné zločiny) — bez podmínky oboustranné trestnosti; § 7 odst. 2 TZ (zásada ochrany — TČ proti občanu ČR, je-li trestný i v místě spáchání nebo místo nepodléhá žádné trestní pravomoci).
 - *Související ustanovení téhož zákona:* § 6 TZ (aktivní personalita); § 8 TZ (subsidiární univerzalita); § 9 TZ (mezinárodní smlouva); § 11 TZ.
 - *Související předpisy:* Úmluva OSN proti mučení (1984); Římský statut MTS; čl. 7 odst. 2 EÚLP.
-- *Judikatura:* NS 4 Tz 27/2008 (univerzalita při stíhání mučení) — citováno výše.
 
 **4. Subsumpce.** (a) Mučení je uvedeno ve výčtu § 7 odst. 1 → ČR jurisdikci má bez ohledu na občanství X, místo spáchání i oboustrannou trestnost; postačí, že jde o čin z taxativního katalogu. (b) Čin Y byl spáchán proti občanu ČR a je trestný i v místě spáchání → splněna podmínka § 7 odst. 2; jurisdikce ČR dána (alternativně by stačilo, že místo nepodléhá žádné trestní pravomoci).
 

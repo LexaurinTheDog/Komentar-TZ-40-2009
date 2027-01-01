@@ -630,7 +630,6 @@ Typicky: vražda (§ 140), terorismus (§ 311), padělání peněz velkého rozs
 
 #### Klíčová judikatura
 - **NS sp. zn. 8 Tdo 1171/2014** — odlišení přípravy a pokusu.
-- **NS sp. zn. 8 Tdo 1280/2015** — k dobrovolnému upuštění od přípravy.
 
 #### F. Kazuistika
 
@@ -642,7 +641,7 @@ Typicky: vražda (§ 140), terorismus (§ 311), padělání peněz velkého rozs
 - *Komentované ustanovení:* § 20 odst. 1 (příprava ZZZ jen je-li výslovně stanovena a nedošlo-li k pokusu), odst. 2 (trestnost podle sazby ZZZ), odst. 3 (zánik odpovědnosti — dobrovolné upuštění + odstranění nebezpečí nebo oznámení), odst. 4 (více osob), odst. 5 (souběh s jiným dokonaným TČ).
 - *Související ustanovení téhož zákona:* § 14 odst. 3 (ZZZ), § 21 (pokus — má přednost), § 24 (účastenství — návod/pomoc), § 140 (vražda — výslovná trestnost přípravy), § 279 (nedovolené ozbrojování — možný dokonaný TČ z opatření zbraně).
 - *Související předpisy:* § 158 a násl. TŘ (oznámení a postup OČTŘ).
-- *Judikatura:* NS sp. zn. 8 Tdo 1171/2014 (odlišení přípravy a pokusu); NS sp. zn. 8 Tdo 1280/2015 (dobrovolné upuštění od přípravy).
+- *Judikatura:* NS sp. zn. 8 Tdo 1171/2014 (odlišení přípravy a pokusu).
 
 **4. Subsumpce.** Vražda je ZZZ (sazba 10—18 let) a trestnost přípravy je u ní výslovně stanovena. Opatření zbraně, plánu a klíčů je úmyslným vytvářením podmínek (§ 20 odst. 1) — typické přípravné jednání, dosud bez fáze pokusu. A. dobrovolně (ze strachu, nikoli z odhalení) upustil, odstranil nebezpečí (zlikvidoval zbraň) i učinil včasné oznámení → zánik jeho odpovědnosti za přípravu (odst. 3). Odst. 4: zánik se týká jen A.; B. zůstává odpovědný za přípravu, pokračoval-li nezávisle.
 
@@ -654,7 +653,7 @@ Typicky: vražda (§ 140), terorismus (§ 311), padělání peněz velkého rozs
 
 - *„Příprava je trestná u každého závažnějšího TČ."* Neutralizace: § 20 odst. 1 omezuje trestnost přípravy výhradně na ZZZ a navíc jen tam, kde je u konkrétní skutkové podstaty **výslovně** stanovena; jinak je beztrestná.
 - *„Oznámení policii vždy zbavuje odpovědnosti všechny pachatele."* Neutralizace: odst. 4 zužuje účinek zániku jen na toho, kdo upustil/oznámil; ostatní odpovídají, je-li čin dokonán nezávisle na jeho dřívějším přispění nebo přes jeho oznámení.
-- Slabé místo: „dobrovolnost" upuštění a „včasnost" oznámení jsou skutkově sporné (NS 8 Tdo 1280/2015); upuštění z obavy z odhalení dobrovolné není. Rovněž odlišení přípravy od pokusu (NS 8 Tdo 1171/2014) bývá hraniční.
+- Slabé místo: „dobrovolnost" upuštění a „včasnost" oznámení jsou skutkově sporné; upuštění z obavy z odhalení dobrovolné není. Rovněž odlišení přípravy od pokusu (NS 8 Tdo 1171/2014) bývá hraniční.
 
 #### H. Praktický závěr
 
@@ -764,8 +763,6 @@ Analogická úprava jako u přípravy: dobrovolné upuštění + odstranění ne
 **3. Pachatel se zvláštní vlastností** (druhá věta odst. 2): pokud má skutková podstata znak vyžadující zvláštní vlastnost (např. „úřední osoba"), může být pachatelem jen ten, kdo tuto vlastnost má. Pokud pachatel využije „lidský nástroj", který tuto vlastnost nemá, vzniká specifická situace — fyzicky jednající osoba pak může odpovídat za **jiný TČ**, který svým jednáním spáchala (typicky obecný TČ, nikoli speciální delikt vyžadující zvláštní subjekt).
 
 #### Klíčová judikatura
-- **NS sp. zn. 8 Tdo 1248/2010** — pachatelství skrze nepříčetnou osobu.
-- **NS sp. zn. 5 Tdo 832/2017** — pachatelství u trestných činů úředních osob.
 
 #### F. Kazuistika
 
@@ -777,18 +774,17 @@ Analogická úprava jako u přípravy: dobrovolné upuštění + odstranění ne
 - *Komentované ustanovení:* § 22 odst. 1 (přímý pachatel — kdo sám naplní znaky), odst. 2 (pachatelství skrze jiného — užití trestně neodpovědné osoby; věta druhá — zvláštní vlastnost pachatele).
 - *Související ustanovení téhož zákona:* § 25 (věk — neodpovědnost X.), § 18 (omyl — neodpovědnost Z.), § 26 (nepříčetnost), §§ 28—32 (okolnosti vylučující protiprávnost), § 23 (spolupachatel — odlišení), § 24 (účastník — odlišení), § 205 (krádež), § 145 (těžké ublížení na zdraví).
 - *Související předpisy:* zák. č. 218/2003 Sb. (ZSVM — opatření vůči dítěti X.).
-- *Judikatura:* NS sp. zn. 8 Tdo 1248/2010 (pachatelství skrze nepříčetnou osobu); NS sp. zn. 5 Tdo 832/2017 (pachatelství u TČ úředních osob — zvláštní subjekt).
 
 **4. Subsumpce.** X. je pro nedostatek věku trestně neodpovědný (§ 25) — slouží jako „lidský nástroj"; pachatelem krádeže je D., který děj ovládal a inicioval (§ 22 odst. 2). Z. jedná v omylu (nevěděla o škodlivém obsahu) — neodpovídá; pachatelem ublížení na zdraví je L., který situaci připravil. Naplnění znaků skutkové podstaty se přičítá „režisérovi", nikoli fyzicky jednající neodpovědné osobě.
 
 **5. Řešení.** D. odpovídá jako pachatel krádeže (§ 205) skrze X.; vůči X. lze uplatnit pouze opatření podle ZSVM. L. odpovídá jako pachatel těžkého ublížení na zdraví (§ 145) skrze Z. Procesní krok: prokázat, že přímo jednající osoba byla trestně neodpovědná a že „režisér" děj ovládal a měl úmysl odpovídající skutkové podstatě. Riziko: pokud by X. byl ve skutečnosti starší 15 let a jednal s vlastním úmyslem, nešlo by o pachatelství skrze jiného, ale o spolupachatelství/účastenství (D. jako návodce/organizátor).
 
-**6. Varianty.** (a) Skutková podstata vyžaduje zvláštní vlastnost (úřední osoba) a „nástroj" ji nemá — uplatní se věta druhá odst. 2: fyzicky jednající osoba může odpovídat za jiný (obecný) TČ, který svým jednáním spáchala (NS 5 Tdo 832/2017). (b) X. by byl trestně odpovědný (přes 15 let) a jednal po domluvě s D. — D. už není pachatel skrze jiného, nýbrž organizátor/návodce (§ 24) nebo spolupachatel (§ 23).
+**6. Varianty.** (a) Skutková podstata vyžaduje zvláštní vlastnost (úřední osoba) a „nástroj" ji nemá — uplatní se věta druhá odst. 2: fyzicky jednající osoba může odpovídat za jiný (obecný) TČ, který svým jednáním spáchala. (b) X. by byl trestně odpovědný (přes 15 let) a jednal po domluvě s D. — D. už není pachatel skrze jiného, nýbrž organizátor/návodce (§ 24) nebo spolupachatel (§ 23).
 
 #### G. Protiargumenty a rizika
 
-- *„Pachatelem je vždy ten, kdo fyzicky jednal."* Neutralizace: § 22 odst. 2 výslovně činí pachatelem i toho, kdo k provedení užil osoby trestně neodpovědné (věk, nepříčetnost, omyl, okolnost vylučující protiprávnost); fyzické jednání není podmínkou pachatelství (NS 8 Tdo 1248/2010).
-- *„Bez zvláštní vlastnosti nelze nikoho stíhat za speciální delikt."* Neutralizace: u deliktů se zvláštním subjektem sice „režisér" bez vlastnosti není pachatelem speciálního TČ, fyzicky jednající osoba však může odpovídat za obecný TČ (věta druhá odst. 2, NS 5 Tdo 832/2017).
+- *„Pachatelem je vždy ten, kdo fyzicky jednal."* Neutralizace: § 22 odst. 2 výslovně činí pachatelem i toho, kdo k provedení užil osoby trestně neodpovědné (věk, nepříčetnost, omyl, okolnost vylučující protiprávnost); fyzické jednání není podmínkou pachatelství (§ 22 odst. 2).
+- *„Bez zvláštní vlastnosti nelze nikoho stíhat za speciální delikt."* Neutralizace: u deliktů se zvláštním subjektem sice „režisér" bez vlastnosti není pachatelem speciálního TČ, fyzicky jednající osoba však může odpovídat za obecný TČ (věta druhá odst. 2).
 - Slabé místo: rozhraničení pachatelství skrze jiného od spolupachatelství a účastenství závisí na (ne)odpovědnosti a úmyslu přímo jednající osoby; chybné posouzení mění jak osobu pachatele, tak právní kvalifikaci.
 
 #### H. Praktický závěr
